@@ -1,0 +1,15 @@
+[package]
+name = "rust_drain_baseline"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+drain3 = "=0.4.0"
+logdrain = "=0.3.2"
+regex = "1"
+pcre2 = "0.2"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1

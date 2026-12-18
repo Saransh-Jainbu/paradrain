@@ -1,0 +1,5 @@
+serial, 1 P-core	4.600	0.000	8.5668	526
+2 threads, P-cores	4.569	0.000	4.4198	270
+6 threads, P-cores	3.200	0.000	2.1545	127
+8 threads, E-cores	0.000	3.289	2.2184	138
+20 threads, all	2.500	2.290	1.4859	166

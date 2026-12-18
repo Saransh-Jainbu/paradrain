@@ -1,0 +1,2000 @@
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+Thermal pressure state: <*> Memory pressure state: 0
+FA||Url||taskID[2019352994] dealloc
+ARPT: <*> AirPort_Brcm43xx::syncPowerState: WWEN[enabled]
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+mDNS_DeregisterInterface: Frequent transitions for interface <*> <*>
+ARPT: <*> IOPMPowerSource Information: onSleep, SleepType: Normal Sleep, 'ExternalConnected': <*> 'TimeRemaining': <*>
+ARPT: <*> wl0: wl_update_tcpkeep_seq: Original Seq: <*> Ack: <*> Win size: 4096
+ARPT: <*> ARPT: Wake Reason: Wake on Scan offload
+__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL
+__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+ARPT: <*> wl0: MDNS: 0 SRV Recs, 0 TXT Recs
+AppleCamIn::systemWakeCall - messageType = <*>
+setting hostname to <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+CCIOReporterFormatter::addRegistryChildToChannelDictionary streams 7
+<*> <<<< CRABS >>>> crabsFlumeHostAvailable: [0x7f961cf08cf0] Byte flume reports host available again.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL
+AirPort: Link Down on awdl0. Reason 1 (Unspecified).
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+PM response took <*> ms (54, powerd)
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: Roamed or switched channel, reason <*> bssid <*> last RSSI <*>
+ARPT: <*> IOPMPowerSource Information: onSleep, SleepType: Normal Sleep, 'ExternalConnected': <*> 'TimeRemaining': <*>
+ARPT: <*> wl0: wl_update_tcpkeep_seq: Original Seq: <*> Ack: <*> Win size: 4096
+nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from <*> to <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+IO80211AWDLPeerManager::setAwdlSuspendedMode() Suspending AWDL, enterQuietMode(true)
+network_reachability_changed : network is not reachable, netbiosd is shutting down
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+Thermal pressure state: <*> Memory pressure state: 0
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*> deny network-outbound /private/var/run/mDNSResponder
+IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+AirPort: Link Up on <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+mDNS_DeregisterInterface: Frequent transitions for interface <*> <*>
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[enable]
+AirPort: Link Up on <*>
+AppleCamIn::systemWakeCall - messageType = <*>
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+mDNS_DeregisterInterface: Frequent transitions for interface <*> <*>
+AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = <*>
+ARPT: <*> wl0: wl_update_tcpkeep_seq: Updated seq/ack/win from UserClient Seq <*> Ack <*> Win size <*>
+ARPT: <*> AirPort_Brcm43xx::syncPowerState: WWEN[enabled]
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+en0::IO80211Interface::postMessage bssid changed
+ARPT: <*> ARPT: Wake Reason: Wake on Scan offload
+__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Thermal pressure state: <*> Memory pressure state: 0
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AppleThunderboltNHIType2::waitForOk2Go2Sx - intel_rp = 1 dlla_reporting_supported = 0
+IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL
+mDNS_RegisterInterface: Frequent transitions for interface <*> <*>
+AppleCamIn::wakeEventHandlerThread
+AirPort: Link Up on <*>
+Thermal pressure state: <*> Memory pressure state: 0
+ARPT: <*> wl0: setup_keepalive: Local port: <*> Remote port: <*>
+__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from <*> to <*>
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[enable]
+-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) <*> <*> +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319)
+en0: channel changed to <*>
+ARPT: <*> AQM agg results 0x8001 len hi/lo: 0x0 <*> BAbitmap(0-3) 0 0 0 0
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+Unrecognized attribute value: t:AbchPersonItemType
+AppleCamIn::systemWakeCall - messageType = <*>
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain=<*> Code=1035 "Account identity not set" UserInfo={NSDescription=Account identity not set}
+CFPasteboardRef CFPasteboardCreate(CFAllocatorRef, CFStringRef) : failed to create global data
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+<*> deny network-outbound /private/var/run/mDNSResponder
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+<*> : BTLE scanner Powered On
+button report: 0x8002be0
+<*> deny network-outbound /private/var/run/mDNSResponder
+11:20:51.293 : BTLE discovered device with hash <01faa200 00000000 0000>
+securityd_xpc_dictionary_handler cloudd[326] copy_matching Error Domain=NSOSStatusErrorDomain Code=-50 "query missing class name" (paramErr: error in user parameter list) UserInfo={NSDescription=query missing class name}
+Location icon should now be in state <*>
+ARPT: <*> wl0: setup_keepalive: interval <*> retry_interval 30, retry_count 10
+ARPT: <*> wl0: MDNS: IPV4 Addr: <*>
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+en0::IO80211Interface::postMessage bssid changed
+__42-[NETClientConnection evaluateCrazyIvan46]_block_invoke CI46 - Hit by torpedo! <*> <*> <*>
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+Setting BTCoex Config: enable_2G:1, profile_2g:0, enable_5G:1, profile_5G:0
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+IO80211AWDLPeerManager::setAwdlSuspendedMode() Suspending AWDL, enterQuietMode(true)
+Captive: [CNInfoNetworkActive:1748] en0: SSID 'CalVisitor' making interface primary (cache indicates network not captive)
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+en0::IO80211Interface::postMessage bssid changed
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+AppleCamIn::systemWakeCall - messageType = <*>
+11:46:19.229 : Finished generating hashes
+Captive: CNPluginHandler en0: <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> ARPT: Wake Reason: Wake on Scan offload
+Unrecognized attribute value: t:AbchPersonItemType
+PM response took <*> ms (54, powerd)
+tcp_connection_destination_perform_socket_connect <*> connectx to <*> failed: [50] Network is down
+AirPort: Link Down on en0. Reason 8 (Disassociated because station leaving).
+<*> : BTLE scanner Powered On
+USBMSC Identifier (non-unique): 000000000820 0x5ac 0x8406 0x820, 3
+__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+CCXPCService::setStreamEventHandler Registered for notification callback.
+<*> Failed to read DnsConfig.
+Saw change in network reachability <*>
+[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (0x01)
+en0: BSSID changed to <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+Setting BTCoex Config: enable_2G:1, profile_2g:0, enable_5G:1, profile_5G:0
+-[NETClientConnection effectiveBundleID] using process name <*> as bundle ID (this is expected for daemons without bundle ID
+AirPort: Link Down on en0. Reason 8 (Disassociated because station leaving).
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: wl_update_tcpkeep_seq: Updated seq/ack/win from UserClient Seq <*> Ack <*> Win size <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AppleCamIn::systemWakeCall - messageType = <*>
+SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain=<*> Code=1035 "Account identity not set" UserInfo={NSDescription=Account identity not set}
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+RTC: Maintenance 2017/7/1 <*> sleep 2017/7/1 <*>
+AppleCamIn::wakeEventHandlerThread
+en0: channel changed to <*>
+ARPT: <*> wl0: setup_keepalive: interval <*> retry_interval 30, retry_count 10
+AirPort: Link Up on <*>
+<*> : BTLE scanner Powered On
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+<*> deny network-outbound /private/var/run/mDNSResponder
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+RTC: PowerByCalendarDate setting ignored
+Thermal pressure state: <*> Memory pressure state: 0
+Location icon should now be in state <*>
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+en0: 802.11d country code set to <*>
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+en0: channel changed to <*>
+USBMSC Identifier (non-unique): 000000000820 0x5ac 0x8406 0x820, 3
+ARPT: <*> wl0: setup_keepalive: Seq: <*> Ack: <*> Win size: 4096
+AppleCamIn::systemWakeCall - messageType = <*>
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+ARPT: <*> ARPT: Wake Reason: Wake on Scan offload
+QQ(10018) deny mach-lookup <*>
+Thermal pressure state: <*> Memory pressure state: 0
+RTC: Maintenance 2017/7/1 <*> sleep 2017/7/1 <*>
+[HID] [MT] AppleMultitouchDevice::willTerminate entered
+[BluetoothHIDDeviceController] EventServiceDisconnectedCallback
+PMStats: Hibernate read took 197 ms
+SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain=<*> Code=1035 "Account identity not set" UserInfo={NSDescription=Account identity not set}
+dnssd_clientstub ConnectToServer: connect() failed path:/var/run/mDNSResponder Socket:4 Err:-1 Errno:1 Operation not permitted
+pages 1471315, wire 491253, act 449877, inact 3, cleaned 0 spec 5, zf 23, throt 0, compr 345876, xpmapped 40000
+VDCAssistant: Found a camera (0x1430000005ac8290) , but was not able to start it up (0x0 -- (os/kern) successful)
+handle_will_sleep_auth_and_shield_windows: Reordering authw 0x7fa823a04400(2004) (lock state: 3)
+__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+button report: 0x8002bdf
+2017-07-01 19:46:26.133 GoogleSoftwareUpdateAgent[31702/0x7000002a0000] [lvl=2] -[KSAgentApp(KeystoneThread) runKeystonesInThreadWithArg:] Checking with local engine: <KSUpdateEngine:0x100259c60 ticketStore=<KSPersistentTicketStore:0x100253770 store=<KSKeyedPersistentStore:0x100254d10 path="/Users/xpc/Library/Google/GoogleSoftwareUpdate/TicketStore/Keystone.ticketstore" lockFile=<KSLockFile:0x100254d80 path="/Users/xpc/Library/Google/GoogleSoftwareUpdate/TicketStore/<*>" locked=NO > >> processor=<KSActionProcessor:0x100259e70 delegate=<KSUpdateEngine:0x100259c60> isProcessing=NO actionsCompleted=0 progress=0.00 errors=0 currentActionErrors=0 events=0 currentActionEvents=0 actionQueue=( ) > delegate=(null) serverInfoStore=<KSServerPrivateInfoStore:0x1002594d0 path="/Users/xpc/Library/Google/GoogleSoftwareUpdate/Servers"> errors=0 >
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+Error returned from iconservicesagent: (null)
+tcp_connection_tls_session_error_callback_imp <*> __tcp_connection_tls_session_callback_write_block_invoke.434 error 22
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+Error returned from iconservicesagent: (null)
+SecOSStatusWith error:[-50] Error Domain=NSOSStatusErrorDomain Code=-50 "query missing class name" (paramErr: error in user parameter list) UserInfo={NSDescription=query missing class name}
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+WARNING: Type1 font data isn't in the correct format required by the Adobe Type 1 Font Format specification.
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+Error returned from iconservicesagent: (null)
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+Error returned from iconservicesagent: (null)
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+<*>://DB05755C-483D-44B7-B93B-ED06E57FF420/CalDAVPrincipal/p11: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for 59 seconds. Ignoring.
+device_generate_desktop_screenshot: authw 0x7fa823c89600(2000), shield 0x7fa8258cac00(2001)
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+device_generate_desktop_screenshot: authw 0x7fa823c89600(2000), shield 0x7fa8258cac00(2001)
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+Error returned from iconservicesagent: (null)
+[<*>] [Refusing to parse response to PROPPATCH because of content-type: [text/html; charset=UTF-8].]
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+button report: 0x8002bdf
+ARPT: <*> wl0: wl_update_tcpkeep_seq: Original Seq: <*> Ack: <*> Win size: 4096
+Previous sleep cause: 5
+AirPort: Link Up on <*>
+Wake reason: RTC (Alarm)
+AppleThunderboltNHIType2::prePCIWake - power up complete - took <*> us
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+<*> : BTLE scanner Powered On
+network changed: <*> <*> DNS! Proxy SMB
+dnssd_clientstub ConnectToServer: connect() failed path:/var/run/mDNSResponder Socket:4 Err:-1 Errno:1 Operation not permitted
+hibernate_page_list_setall found pageCount <*>
+[HID] [ATC] [Error] AppleDeviceManagementHIDEventService::start Could not make a string from out connection notification key
+en0: BSSID changed to <*>
+[IOBluetoothFamily][staticBluetoothTransportShowsUp] -- Received Bluetooth Controller register service notification -- 0x7000
+nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from <*> to <*>
+FA||Url||taskID[2019353117] dealloc
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+2017-07-02 10:40:07.676 GoogleSoftwareUpdateAgent[32012/0x7000002a0000] [lvl=2] -[KSAgentApp updateProductWithProductID:usingEngine:] Checking for updates for "<*>" using engine <KSUpdateEngine:0x100313e70 ticketStore=<KSPersistentTicketStore:0x100332a60 store=<KSKeyedPersistentStore:0x100315fa0 path="/Users/xpc/Library/Google/GoogleSoftwareUpdate/TicketStore/Keystone.ticketstore" lockFile=<KSLockFile:0x1003176d0 path="/Users/xpc/Library/Google/GoogleSoftwareUpdate/TicketStore/<*>" locked=NO > >> processor=<KSActionProcessor:0x1003143e0 delegate=<KSUpdateEngine:0x100313e70> isProcessing=NO actionsCompleted=0 progress=0.00 errors=0 currentActionErrors=0 events=0 currentActionEvents=0 actionQueue=( ) > delegate=(null) serverInfoStore=<KSServerPrivateInfoStore:0x100311a10 path="/Users/xpc/Library/Google/GoogleSoftwareUpdate/Servers"> errors=0 >
+<*> <*> | I | VoipWrapper | DAVEngineImpl.cpp:1400:Close | close video chat. llFriendUIN = <*>
+ARPT: <*> IOPMPowerSource Information: onSleep, SleepType: Normal Sleep, 'ExternalConnected': <*> 'TimeRemaining': <*>
+Previous sleep cause: 5
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+ARPT: <*> ARPT: Wake Reason: Wake on Scan offload
+PM response took <*> ms (54, powerd)
+Bluetooth -- LE is supported - Disable LE meta event
+<*> : Discoverable mode changed to Off
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+Captive: CNPluginHandler en0: <*>
+ARPT: <*> wl0: setup_keepalive: Local IP: <*>
+Location icon should now be in state <*>
+AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = <*>
+AirPort: Link Down on awdl0. Reason 1 (Unspecified).
+AppleCamIn::systemWakeCall - messageType = <*>
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+dnssd_clientstub ConnectToServer: connect() failed path:/var/run/mDNSResponder Socket:4 Err:-1 Errno:1 Operation not permitted
+Previous sleep cause: 5
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+Unrecognized attribute value: t:AbchPersonItemType
+TBT W (2): 0x0040 [x]
+network changed: DNS* Proxy
+ARPT: <*> wl0: MDNS: 0 SRV Recs, 0 TXT Recs
+IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL
+-[NETClientConnection effectiveBundleID] using process name <*> as bundle ID (this is expected for daemons without bundle ID
+__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+mDNS_RegisterInterface: Frequent transitions for interface <*> <*>
+AppleThunderboltNHIType2::prePCIWake - power up complete - took <*> us
+QQ(10018) deny mach-lookup <*>
+IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[enable]
+Location icon should now be in state <*>
+Location icon should now be in state <*>
+tcp_connection_tls_session_error_callback_imp <*> __tcp_connection_tls_session_callback_write_block_invoke.434 error 22
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+Location icon should now be in state <*>
+ASL Sender Statistics
+AppleCamIn::systemWakeCall - messageType = <*>
+SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain=<*> Code=1035 "Account identity not set" UserInfo={NSDescription=Account identity not set}
+2017-07-02 15:46:40.516 GoogleSoftwareUpdateAgent[32432/0x7000002a0000] [lvl=2] -[KSOutOfProcessFetcher(PrivateMethods) launchedHelperTaskForToolPath:error:] KSOutOfProcessFetcher launched '/Users/xpc/Library/Google/GoogleSoftwareUpdate/GoogleSoftwareUpdate.bundle/Contents/MacOS/ksfetch' with process id: 32433
+<*> <*> <*> [lvl=2] -[KSUpdateEngine updateAllExceptProduct:] KSUpdateEngine updating all installed products, except:'<*>'.
+2017-07-02 15:46:41.445 ksfetch[32435/0x7fff79824000] [lvl=2] main() ksfetch fetching URL (<NSMutableURLRequest: 0x1005110b0> { URL: https://<*>/service/update2?cup2hreq=53f725cf03f511fab16f19e789ce64aa1eed72395fc246e9f1100748325002f4&cup2key=7:1132320327 }) to folder:/tmp/KSOutOfProcessFetcher.YH2CjY1tnx/download
+Location icon should now be in state <*>
+FA||Url||taskID[2019353182] dealloc
+Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices/<*>/Contents/MacOS/<*> error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/<*>
+SecOSStatusWith error:[-50] Error Domain=NSOSStatusErrorDomain Code=-50 "query missing class name" (paramErr: error in user parameter list) UserInfo={NSDescription=query missing class name}
+Location icon should now be in state <*>
+tcp_connection_tls_session_error_callback_imp <*> __tcp_connection_tls_session_callback_write_block_invoke.434 error 22
+<*> <<<< IQ-CA >>>> piqca_setUsePreQueue: <*> rejecting report of layer being serviced - IQ has not yet begun to update
+<*> itemasync_SetProperty signalled err=-12785 (kFigBaseObjectError_Invalidated) (invalidated) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/Player/FigPlayer_Async.c line 2306
+KeychainGetICDPStatus: keychain: -25300
+KeychainGetICDPStatus: keychain: -25300
+Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices/<*>/Contents/MacOS/<*> error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/<*>
+KeychainGetICDPStatus: keychain: -25300
+host connection <NSXPCConnection: 0x7fddbbb015c0> connection from pid 30298 invalidated
+Error in CoreDragRemoveReceiveHandler: -1856
+ARPT: <*> wl0: leaveModulePoweredForOffloads: Wi-Fi will stay on.
+__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+ARPT: <*> IOPMPowerSource Information: <*> SleepType: Normal Sleep, 'ExternalConnected': Yes, 'TimeRemaining': 0,
+Thermal pressure state: <*> Memory pressure state: 0
+Location icon should now be in state <*>
+AppleCamIn::systemWakeCall - messageType = <*>
+AppleCamIn::systemWakeCall - messageType = <*>
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*> deny network-outbound /private/var/run/mDNSResponder
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+AppleThunderboltNHIType2::waitForOk2Go2Sx - intel_rp = 1 dlla_reporting_supported = 0
+network changed: <*> <*> DNS! Proxy SMB
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Captive: CNPluginHandler en0: <*>
+CCXPCService::setStreamEventHandler Registered for notification callback.
+Setting BTCoex Config: enable_2G:1, profile_2g:0, enable_5G:1, profile_5G:0
+AppleCamIn::systemWakeCall - messageType = <*>
+in6_unlink_ifa: IPv6 address <*> has no prefix
+network changed: <*> <*> DNS! Proxy SMB
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+ARPT: <*> wl0: MDNS: 0 SRV Recs, 0 TXT Recs
+en0: BSSID changed to <*>
+en0: channel changed to <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+Thermal pressure state: <*> Memory pressure state: 0
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+PBRequester failed with Error Error Domain=NSURLErrorDomain Code=-1001 "The request timed out." <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1001 "The request timed out." <*> <*> _kCFStreamErrorCodeKey=-2102, _kCFStreamErrorDomainKey=4, NSLocalizedDescription=The request timed out.}}, <*> <*> _kCFStreamErrorDomainKey=4, _kCFStreamErrorCodeKey=-2102, NSLocalizedDescription=The request timed out.}
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+AppleThunderboltNHIType2::waitForOk2Go2Sx - intel_rp = 1 dlla_reporting_supported = 0
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Thermal pressure state: <*> Memory pressure state: 0
+Bluetooth -- LE is supported - Disable LE meta event
+AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = <*>
+-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) <*> <*> +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319)
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+AppleCamIn::wakeEventHandlerThread
+-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) <*> <*> +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319)
+device_generate_lock_screen_screenshot: authw <*> 0, 1440, 900] shield <*> dev [1440,900]
+Location icon should now be in state <*>
+<*> <*> <*> [lvl=2] KSHelperReceiveAllData() KSHelperTool read 1926 bytes from stdin.
+<*> FigAgglomeratorSetObjectForKey signalled err=-16020 (kFigStringConformerError_ParamErr) (NULL key) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/LegibleOutput/FigAgglomerator.c line 92
+Location icon should now be in state <*>
+tcp_connection_tls_session_error_callback_imp <*> __tcp_connection_tls_session_callback_write_block_invoke.434 error 22
+ASL Sender Statistics
+<*> : BTLE scanner Powered Off
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+PBRequester failed with Error Error Domain=NSURLErrorDomain Code=-1009 "The Internet connection appears to be offline." <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1009 "The Internet connection appears to be offline." <*> <*> _kCFStreamErrorCodeKey=8, _kCFStreamErrorDomainKey=12, NSLocalizedDescription=The Internet connection appears to be offline.}}, <*> <*> _kCFStreamErrorDomainKey=12, _kCFStreamErrorCodeKey=8, NSLocalizedDescription=The Internet connection appears to be offline.}
+ARPT: <*> AQM agg params 0xfc0 maxlen hi/lo 0x0 0xffff minlen 0x0 adjlen 0x0
+Received Capture Event
+Captive: CNPluginHandler en0: <*>
+Sandbox: QQ(10018) deny(1) mach-lookup <*>
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+Location icon should now be in state <*>
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+AppleCamIn::systemWakeCall - messageType = <*>
+AppleThunderboltNHIType2::prePCIWake - power up complete - took <*> us
+AirPort: Link Down on awdl0. Reason 1 (Unspecified).
+ASL Sender Statistics
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+AppleCamIn::systemWakeCall - messageType = <*>
+SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain=<*> Code=1035 "Account identity not set" UserInfo={NSDescription=Account identity not set}
+Bluetooth -- LE is supported - Disable LE meta event
+AppleCamIn::systemWakeCall - messageType = <*>
+tcp_connection_tls_session_error_callback_imp <*> __tcp_connection_tls_session_callback_write_block_invoke.434 error 22
+sigio_handler: sigio_handler_active != <*>
+############################## _getSysMsgList
+Configuration Notice: ASL Module "<*>" claims selected messages. Those messages may not appear in standard system log files or in the ASL database.
+ARPT: <*> IOPMPowerSource Information: onSleep, SleepType: Normal Sleep, 'ExternalConnected': <*> 'TimeRemaining': <*>
+Wake reason: ?
+en0: channel changed to <*>
+<*> : Scanning mode Contacts Only
+USBMSC Identifier (non-unique): 000000000820 0x5ac 0x8406 0x820, 3
+Thermal pressure state: <*> Memory pressure state: 0
+ARPT: <*> wl0: setup_keepalive: Seq: <*> Ack: <*> Win size: 4096
+ARPT: <*> wl0: setup_keepalive: Local port: <*> Remote port: <*>
+<*> : BTLE scanning stopped
+<*> deny network-outbound /private/var/run/mDNSResponder
+wake time set <*> s
+ARPT: <*> wl0: setup_keepalive: interval <*> retry_interval 30, retry_count 10
+Previous sleep cause: 5
+[HID] [MT] MTActuatorManagement::getActuatorRef Calling MTActuatorOpen() outside of MTTrackpadHIDManager.
+ARPT: <*> wl0: setup_keepalive: interval <*> retry_interval 30, retry_count 10
+ARPT: <*> wl0: setup_keepalive: Seq: <*> Ack: <*> Win size: 4096
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[enable]
+AppleCamIn::systemWakeCall - messageType = <*>
+-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) <*> <*> +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319)
+AppleCamIn::systemWakeCall - messageType = <*>
+AppleCamIn::systemWakeCall - messageType = <*>
+<*> : BTLE scanning stopped
+in6_unlink_ifa: IPv6 address <*> has no prefix
+AppleCamIn::wakeEventHandlerThread
+Previous sleep cause: 5
+AppleThunderboltNHIType2::prePCIWake - power up complete - took <*> us
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+Location icon should now be in state <*>
+mDNS_DeregisterInterface: Frequent transitions for interface <*> <*>
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+<*> deny network-outbound /private/var/run/mDNSResponder
+AppleCamIn::systemWakeCall - messageType = <*>
+wake time set <*> s
+AppleCamIn::wakeEventHandlerThread
+<*> deny network-outbound /private/var/run/mDNSResponder
+AppleCamIn::systemWakeCall - messageType = <*>
+RTC: PowerByCalendarDate setting ignored
+en0: channel changed to <*>
+ARPT: <*> wl0: wl_update_tcpkeep_seq: Original Seq: <*> Ack: <*> Win size: 4096
+AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = <*>
+button report: 0x80039B7
+AppleCamIn::handleWakeEvent_gated
+ARPT: <*> wl0: leaveModulePoweredForOffloads: Wi-Fi will stay on.
+AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = <*>
+Thermal pressure state: <*> Memory pressure state: 0
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+sigio_handler: sigio_handler_active != <*>
+Thermal pressure state: <*> Memory pressure state: 0
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+ARPT: <*> wl0: MDNS: 0 SRV Recs, 0 TXT Recs
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[enable]
+ARPT: <*> AirPort_Brcm43xx::syncPowerState: WWEN[enabled]
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+AppleCamIn::systemWakeCall - messageType = <*>
+Thermal pressure state: <*> Memory pressure state: 0
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+<*> : Purged contact hashes
+AppleCamIn::systemWakeCall - messageType = <*>
+<*> deny network-outbound /private/var/run/mDNSResponder
+<*> deny network-outbound /private/var/run/mDNSResponder
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+ARPT: <*> wl0: wl_update_tcpkeep_seq: Updated seq/ack/win from UserClient Seq <*> Ack <*> Win size <*>
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+<*> : BTLE scanning started
+AppleCamIn::systemWakeCall - messageType = <*>
+IOPMrootDomain: idle cancel, state 1
+AppleThunderboltNHIType2::prePCIWake - power up complete - took <*> us
+Thermal pressure state: <*> Memory pressure state: 0
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[enable]
+<*> : Discoverable mode changed to Off
+ARPT: <*> wl0: wl_update_tcpkeep_seq: Updated seq/ack/win from UserClient Seq <*> Ack <*> Win size <*>
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+ARPT: <*> wl0: setup_keepalive: Local port: <*> Remote port: <*>
+PM response took <*> ms (54, powerd)
+ARPT: <*> wl0: wl_update_tcpkeep_seq: Updated seq/ack/win from UserClient Seq <*> Ack <*> Win size <*>
+ARPT: <*> ARPT: Wake Reason: Wake on TCP Timeout
+AppleCamIn::systemWakeCall - messageType = <*>
+ARPT: <*> IOPMPowerSource Information: onSleep, SleepType: Normal Sleep, 'ExternalConnected': <*> 'TimeRemaining': <*>
+AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = <*>
+ARPT: <*> wl0: setup_keepalive: Local port: <*> Remote port: <*>
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+hibernate_alloc_pages act 173850, inact 24957, anon 891, throt 0, spec 73492, wire 527143, wireinit 39927
+hibernate_teardown_pmap_structs done: last_valid_compact_indx <*>
+ARPT: <*> wl0: MDNS: 0 SRV Recs, 0 TXT Recs
+PM response took <*> ms (54, powerd)
+<*> : Scanning mode Contacts Only
+AppleCamIn::wakeEventHandlerThread
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+Previous sleep cause: 5
+AirPort: Link Up on <*>
+sigio_handler: sigio_handler_active != <*>
+button report: 0x80039B7
+enabling pid=30298 for plug-in <*>(1.0) 131FE7ED-87F7-471D-8797-C11107688DF7 /System/Library/CoreServices/Weather.app/Contents/PlugIns/<*>
+FA||Url||taskID[2019353296] dealloc
+2017-07-03 10:40:41.730 GoogleSoftwareUpdateAgent[33263/0x700000323000] [lvl=2] -[KSAgentApp performSelfUpdateWithEngine:] Checking for self update with Engine: <KSUpdateEngine:0x10062de70 ticketStore=<KSPersistentTicketStore:0x1005206e0 store=<KSKeyedPersistentStore:0x1005282c0 path="/Users/xpc/Library/Google/GoogleSoftwareUpdate/TicketStore/Keystone.ticketstore" lockFile=<KSLockFile:0x100510480 path="/Users/xpc/Library/Google/GoogleSoftwareUpdate/TicketStore/<*>" locked=NO > >> processor=<KSActionProcessor:0x10062e060 delegate=<KSUpdateEngine:0x10062de70> isProcessing=NO actionsCompleted=0 progress=0.00 errors=0 currentActionErrors=0 events=0 currentActionEvents=0 actionQueue=( ) > delegate=(null) serverInfoStore=<KSServerPrivateInfoStore:0x10062d2d0 path="/Users/xpc/Library/Google/GoogleSoftwareUpdate/Servers"> errors=0 >
+2017-07-03 10:40:42.940 GoogleSoftwareUpdateAgent[33263/0x700000323000] [lvl=2] -[KSOmahaServer updateInfosForUpdateResponse:updateRequest:infoStore:upToDateTickets:updatedTickets:events:errors:] Response passed CUP validation.
+FA||Url||taskID[2019353306] dealloc
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+<*> FigAgglomeratorSetObjectForKey signalled err=-16020 (kFigStringConformerError_ParamErr) (NULL key) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/LegibleOutput/FigAgglomerator.c line 92
+<*> itemasync_CopyProperty signalled err=-12785 (kFigBaseObjectError_Invalidated) (invalidated) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/Player/FigPlayer_Async.c line 2092
+<*> itemasync_CopyProperty signalled err=-12785 (kFigBaseObjectError_Invalidated) (invalidated) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/Player/FigPlayer_Async.c line 2092
+<*> <<<< IQ-CA >>>> piqca_setUsePreQueue: <*> rejecting report of layer being serviced - IQ has not yet begun to update
+<*> <<<< IQ-CA >>>> piqca_setUsePreQueue: <*> rejecting report of layer being serviced - IQ has not yet begun to update
+<*> <<<< IQ-CA >>>> piqca_setUsePreQueue: <*> rejecting report of layer being serviced - IQ has not yet begun to update
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+<*> itemasync_SetProperty signalled err=-12785 (kFigBaseObjectError_Invalidated) (invalidated) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/Player/FigPlayer_Async.c line 2306
+<*> itemasync_SetProperty signalled err=-12785 (kFigBaseObjectError_Invalidated) (invalidated) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/Player/FigPlayer_Async.c line 2306
+<*> itemasync_SetProperty signalled err=-12785 (kFigBaseObjectError_Invalidated) (invalidated) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/Player/FigPlayer_Async.c line 2306
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+<*> itemasync_CopyProperty signalled err=-12785 (kFigBaseObjectError_Invalidated) (invalidated) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/Player/FigPlayer_Async.c line 2092
+<*> FigAgglomeratorSetObjectForKey signalled err=-16020 (kFigStringConformerError_ParamErr) (NULL key) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/LegibleOutput/FigAgglomerator.c line 92
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+<*> itemasync_CopyProperty signalled err=-12785 (kFigBaseObjectError_Invalidated) (invalidated) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/Player/FigPlayer_Async.c line 2092
+<*> itemasync_SetProperty signalled err=-12785 (kFigBaseObjectError_Invalidated) (invalidated) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/Player/FigPlayer_Async.c line 2306
+wake time set <*> s
+Opened file /var/log/SleepWakeStacks.bin, size 172032, extents 1, maxio 2000000 ssd 1
+NETWORK: no response from server, reachability, 2, queryRetries, <*>
+IO80211AWDLPeerManager::setAwdlSuspendedMode() Suspending AWDL, enterQuietMode(true)
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+Unexpected payload found for message 9, dataLen 0
+CCFile::captureLog
+en0: Supported channels 1 2 3 4 5 6 7 8 9 10 11 12 13 36 40 44 48 52 56 60 64 100 104 108 112 116 120 124 128 132 136 140 144 149 153 157 161
+Unrecognized attribute value: t:AbchPersonItemType
+AppleCamIn::systemWakeCall - messageType = <*>
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Wake - Full Wake/ Dark Wake / Maintenance wake
+AppleCamIn::systemWakeCall - messageType = <*>
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+Internal name did not resolve to internal address!
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+Service exited with abnormal code: 1
+Central manager is not powered on
+AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = <*>
+setting hostname to <*>
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+__42-[NETClientConnection evaluateCrazyIvan46]_block_invoke CI46 - Hit by torpedo! <*> <*> <*>
+CCFile::copyFile fileName is [2017-07-03_13,48,39.308188]-io80211Family-002.pcapng, source path:/var/log/CoreCapture/<*>/IO80211AWDLPeerManager//[2017-07-03_13,48,39.308188]-io80211Family-002.pcapng, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-03_13,50,14.954481]=AssocFail:sts:2_rsn:0/IO80211AWDLPeerManager//[2017-07-03_13,48,39.308188]-io80211Family-002.pcapng
+ARPT: <*> framerdy 0x0 bmccmd <*> framecnt 1024
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+dnssd_clientstub ConnectToServer: connect() failed path:/var/run/mDNSResponder Socket:4 Err:-1 Errno:1 Operation not permitted
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+IO80211AWDLPeerManager::setAwdlSuspendedMode() Suspending AWDL, enterQuietMode(true)
+<*> deny network-outbound /private/var/run/mDNSResponder
+<IMMacNotificationCenterManager: 0x7ff1b2e00ba0>: DND Enabled: <*>
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+<*> : Starting AirDrop server for user 501 on wake
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+AppleCamIn::systemWakeCall - messageType = <*>
+ARPT: <*> wl0: setup_keepalive: Remote IP: <*>
+ARPT: <*> wl0: wl_update_tcpkeep_seq: Original Seq: <*> Ack: <*> Win size: 4096
+RTC: Maintenance 2017/7/3 21:47:58, sleep 2017/7/3 21:35:20
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+ARPT: <*> wl0: leaveModulePoweredForOffloads: Wi-Fi will stay on.
+-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) <*> <*> +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319)
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Wake - Full Wake/ Dark Wake / Maintenance wake
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+Bluetooth -- LE is supported - Disable LE meta event
+SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain=<*> Code=1035 "Account identity not set" UserInfo={NSDescription=Account identity not set}
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+<<<< FigByteStream >>>> FigByteStreamStatsLogOneRead: ByteStream read of <*> bytes @ <*> took <*> <*> to complete, <*> reads >= <*> sec.
+AppleThunderboltNHIType2::waitForOk2Go2Sx - intel_rp = 1 dlla_reporting_supported = 0
+<*> deny network-outbound /private/var/run/mDNSResponder
+ARPT: <*> wl0: setup_keepalive: Remote IP: <*>
+AppleCamIn::wakeEventHandlerThread
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Wake - Full Wake/ Dark Wake / Maintenance wake
+-[NETClientConnection effectiveBundleID] using process name <*> as bundle ID (this is expected for daemons without bundle ID
+Captive: [CNInfoNetworkActive:1748] en0: SSID 'CalVisitor' making interface primary (cache indicates network not captive)
+network changed: v4(en0:<*>) v6(en0!:2607:f140:6000:8:f1dc:a608:863:19ad) DNS Proxy SMB
+Received Capture Event
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+CCIOReporterFormatter::refreshSubscriptionsFromStreamRegistry clearing out any previous subscriptions
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+CCFile::copyFile fileName is [2017-07-03_15,47,15.246620]-AirPortBrcm4360_Logs-007.txt, source path:/var/log/CoreCapture/<*>/DriverLogs//[2017-07-03_15,47,15.246620]-AirPortBrcm4360_Logs-007.txt, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-03_15,47,15.349129]=AuthFail:sts:5_rsn:0/DriverLogs//[2017-07-03_15,47,15.246620]-AirPortBrcm4360_Logs-007.txt
+en0: channel changed to <*>
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+CCLogTap::profileRemoved, Owner: <*>, Name: <*>
+<<<< FigByteStream >>>> FigByteStreamStatsLogOneRead: ByteStream read of <*> bytes @ <*> took <*> <*> to complete, <*> reads >= <*> sec.
+__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+AppleCamIn::handleWakeEvent_gated
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+CCFile::captureLog
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+AppleCamIn::wakeEventHandlerThread
+network changed: <*> DNS- Proxy-
+ARPT: <*> AQM agg results 0x8001 len hi/lo: 0x0 <*> BAbitmap(0-3) 0 0 0 0
+CCFile::copyFile fileName is [2017-07-03_16,06,19.861073]-CCIOReporter-008.xml, source path:/var/log/CoreCapture/<*>/OneStats//[2017-07-03_16,06,19.861073]-CCIOReporter-008.xml, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-03_16,07,33.914349]=AuthFail:sts:5_rsn:0/OneStats//[2017-07-03_16,06,19.861073]-CCIOReporter-008.xml
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+ARPT: <*> framerdy 0x0 bmccmd <*> framecnt 1024
+CCFile::copyFile fileName is [2017-07-03_16,07,38.954579]-io80211Family-016.pcapng, source path:/var/log/CoreCapture/<*>/IO80211AWDLPeerManager//[2017-07-03_16,07,38.954579]-io80211Family-016.pcapng, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-03_16,07,39.094895]=AuthFail:sts:5_rsn:0/IO80211AWDLPeerManager//[2017-07-03_16,07,38.954579]-io80211Family-016.pcapng
+CCIOReporterFormatter::addRegistryChildToChannelDictionary streams 7
+CCFile::copyFile fileName is [2017-07-03_16,07,39.096792]-CCIOReporter-017.xml, source path:/var/log/CoreCapture/<*>/OneStats//[2017-07-03_16,07,39.096792]-CCIOReporter-017.xml, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-03_16,07,39.171995]=AuthFail:sts:5_rsn:0/OneStats//[2017-07-03_16,07,39.096792]-CCIOReporter-017.xml
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+CCFile::captureLog
+ARPT: 682834.192587: wlc_dump_aggfifo:
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+CCFile::captureLog
+ARPT: <*> AQM agg results 0x8001 len hi/lo: 0x0 <*> BAbitmap(0-3) 0 0 0 0
+CCFile::copyFile fileName is [2017-07-03_16,07,46.105103]-CCIOReporter-032.xml, source path:/var/log/CoreCapture/<*>/OneStats//[2017-07-03_16,07,46.105103]-CCIOReporter-032.xml, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-03_16,07,46.298508]=AuthFail:sts:5_rsn:0/OneStats//[2017-07-03_16,07,46.105103]-CCIOReporter-032.xml
+nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from <*> to <*>
+IO80211AWDLPeerManager::setAwdlSuspendedMode() Suspending AWDL, enterQuietMode(true)
+Wake reason: ?
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+AirPort: Link Up on <*>
+nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from <*> to <*>
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+<*> <<<< CRABS >>>> crabsFlumeHostUnavailable: [0x7f961cf08cf0] Byte flume reports host unavailable.
+<*> deny network-outbound /private/var/run/mDNSResponder
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[enable]
+nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from <*> to <*>
+CCFile::copyFile fileName is [2017-07-03_16,27,04.995982]-io80211Family-040.pcapng, source path:/var/log/CoreCapture/<*>/IO80211AWDLPeerManager//[2017-07-03_16,27,04.995982]-io80211Family-040.pcapng, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-03_16,27,05.123034]=AuthFail:sts:5_rsn:0/IO80211AWDLPeerManager//[2017-07-03_16,27,04.995982]-io80211Family-040.pcapng
+CCIOReporterFormatter::refreshSubscriptionsFromStreamRegistry clearing out any previous subscriptions
+AppleCamIn::handleWakeEvent_gated
+ARPT: 682977.654133: wlc_dump_aggfifo:
+CCFile::copyFile fileName is [2017-07-03_16,27,09.910337]-AirPortBrcm4360_Logs-047.txt, source path:/var/log/CoreCapture/<*>/DriverLogs//[2017-07-03_16,27,09.910337]-AirPortBrcm4360_Logs-047.txt, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-03_16,27,10.162319]=AuthFail:sts:5_rsn:0/DriverLogs//[2017-07-03_16,27,09.910337]-AirPortBrcm4360_Logs-047.txt
+doSaveChannels@286: Will write to: <*> - <*>
+Captive: CNPluginHandler en0: <*>
+Location icon should now be in state <*>
+AppleCamIn::systemWakeCall - messageType = <*>
+tcp_connection_destination_perform_socket_connect 21152 connectx to <*>:8080@0 failed: [51] Network is unreachable
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+Received Capture Event
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+CCFile::captureLog
+ARPT: <*> framerdy 0x0 bmccmd <*> framecnt 1024
+Thermal pressure state: <*> Memory pressure state: 0
+button report: 0x8002bdf
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+CCIOReporterFormatter::refreshSubscriptionsFromStreamRegistry clearing out any previous subscriptions
+IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL
+Captive: CNPluginHandler en0: <*>
+__42-[NETClientConnection evaluateCrazyIvan46]_block_invoke CI46 - Hit by torpedo! <*> <*> <*>
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+[CardDAVPlugin-ERROR] -getPrincipalInfo:[_controller supportsRequestCompressionAtURL:https://13957525385%40163.com@<*>/874161398/principal/] Error Domain=NSURLErrorDomain Code=-1001 "The request timed out." UserInfo={NSUnderlyingError=0x7f9af3646900 {Error Domain=kCFErrorDomainCFNetwork Code=-1001 "The request timed out." UserInfo={NSErrorFailingURLStringKey=https://13957525385%40163.com@<*>/874161398/principal/, NSErrorFailingURLKey=https://13957525385%40163.com@<*>/874161398/principal/, _kCFStreamErrorCodeKey=-2102, _kCFStreamErrorDomainKey=4, NSLocalizedDescription=The request timed out.}}, NSErrorFailingURLStringKey=https://13957525385%40163.com@<*>/874161398/principal/, NSErrorFailingURLKey=https://13957525385%40163.com@<*>/874161398/principal/, _kCFStreamErrorDomainKey=4, _kCFStreamErrorCodeKey=-2102, NSLocalizedDescription=The request timed out.}
+CCFile::captureLog
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+ARPT: <*> AirPort_Brcm43xx::syncPowerState: WWEN[enabled]
+ARPT: <*> ARPT: Wake Reason: Wake on Scan offload
+ARPT: <*> wl0: MDNS: 0 SRV Recs, 0 TXT Recs
+hibernate image path: /var/vm/sleepimage
+hibernate_flush_memory: buffer_cache_gc freed up <*> wired pages
+hibernate_machine_init pagesDone 455920 sum2 81cafc41, time: 185 ms, disk(0x20000) 847 Mb/s, comp bytes: 47288320 time: 32 ms 1369 Mb/s, crypt bytes: 158441472 time: 38 ms 3973 Mb/s
+Thermal pressure state: <*> Memory pressure state: 0
+ASSERTION FAILED: dvcAddrRef != ((void *)0) -[DriverServices getDeviceAddress:] line: 2789
+AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = <*>
+hibernate_machine_init reading
+assertion failed: 15G1510: <*> + 38574 [10D2E324-788C-30CC-A749-55AE67AEC7BC]: 0x7fc235807b90
+hibernate_flush_memory: buffer_cache_gc freed up <*> wired pages
+Thermal pressure state: <*> Memory pressure state: 0
+assertion failed: 15G1510: <*> + 38574 [10D2E324-788C-30CC-A749-55AE67AEC7BC]: 0x7fc235807b90
+AirPort: Link Up on <*>
+-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) <*> <*> +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319)
+Thermal pressure state: <*> Memory pressure state: 0
+jemmytest
+hibernate_setup(0) took <*> ms
+**** [IOBluetoothFamily][ProcessBluetoothTransportShowsUpActionWL] -- calling IOBluetoothFamily's registerService() -- 0x5fd0 -- 0x9a00 -- <*> ****
+**** [IOBluetoothFamily][ProcessBluetoothTransportShowsUpActionWL] -- Connected to the transport successfully -- 0x5fd0 -- 0x9a00 -- 0x6800 ****
+hciControllerOnline; HID devices? 0
+INIT -- Host controller is published
+polled file major 1, minor 0, blocksize 4096, pollers 5
+Unrecognized attribute value: t:AbchPersonItemType
+SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain=<*> Code=1035 "Account identity not set" UserInfo={NSDescription=Account identity not set}
+BuildActDeviceEntry exit
+__42-[NETClientConnection evaluateCrazyIvan46]_block_invoke CI46 - Hit by torpedo! <*> <*> <*>
+AppleCamIn::handleWakeEvent_gated
+mDNS_DeregisterInterface: Frequent transitions for interface <*> <*>
+ARPT: 683604.474196: IOPMPowerSource Information: onSleep, SleepType: Standby, 'ExternalConnected': No, 'TimeRemaining': 578,
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+ARPT: <*> wl0: setup_keepalive: Remote IP: <*>
+Wake reason: ARPT (Network)
+AppleActuatorHIDEventDriver: message service is terminated
+ASSERTION FAILED: dvcAddrRef != ((void *)0) -[DriverServices getDeviceAddress:] line: 2789
+<*> <<<< CRABS >>>> crabsFlumeHostUnavailable: [0x7f961cf08cf0] Byte flume reports host unavailable.
+en0: BSSID changed to <*>
+button report: 0x80039B7
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+payload Data 07 00
+[HID] [ATC] [Error] AppleDeviceManagementHIDEventService::start Could not make a string from out connection notification key
+AppleCamIn::systemWakeCall - messageType = <*>
+en0: 802.11d country code set to <*>
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from <*> to <*>
+IO80211AWDLPeerManager::setAwdlSuspendedMode() Suspending AWDL, enterQuietMode(true)
+WARNING: hibernate_page_list_setall skipped <*> xpmapped pages
+hibernate_teardown: wired_pages 544767, free_pages 3578340, active_pages 40000, inactive_pages 0, speculative_pages 0, cleaned_pages 0, compressor_pages 112
+pages <*> wire <*> act <*> inact 0, cleaned 0 spec <*> zf <*> throt 0, compr <*> xpmapped 40000
+[BluetoothHIDDeviceController] EventServiceConnectedCallback
+**** [IOBluetoothFamily][ProcessBluetoothTransportShowsUpActionWL] -- calling IOBluetoothFamily's registerService() -- 0x5fd0 -- 0x9a00 -- <*> ****
+ARPT: <*> framerdy 0x0 bmccmd <*> framecnt 1024
+ARPT: <*> AQM agg results 0x8001 len hi/lo: 0x0 <*> BAbitmap(0-3) 0 0 0 0
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+<*> FigAgglomeratorSetObjectForKey signalled err=-16020 (kFigStringConformerError_ParamErr) (NULL key) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/LegibleOutput/FigAgglomerator.c line 92
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+Received Capture Event
+IO80211AWDLPeerManager::setAwdlSuspendedMode() Suspending AWDL, enterQuietMode(true)
+CCFile::copyFile fileName is [2017-07-03_19,04,57.722196]-io80211Family-018.pcapng, source path:/var/log/CoreCapture/<*>/IO80211AWDLPeerManager//[2017-07-03_19,04,57.722196]-io80211Family-018.pcapng, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-03_19,05,37.535347]=AuthFail:sts:2_rsn:0/IO80211AWDLPeerManager//[2017-07-03_19,04,57.722196]-io80211Family-018.pcapng
+RTC: PowerByCalendarDate setting ignored
+Received Capture Event
+button report: 0x8002be0
+hibernate_rebuild_pmap_structs done: last_valid_compact_indx 285862
+BuildActDeviceEntry enter
+Captive: CNPluginHandler en0: <*>
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+en0: channel changed to <*>
+(ImportBailout.Error:1331) Asked to exit for Diskarb
+Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices/<*>/Contents/MacOS/<*> error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/<*>
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+2017-07-03 20:25:13.378 GoogleSoftwareUpdateAgent[33847/0x7000002a0000] [lvl=2] -[KSUpdateCheckAction performAction] KSUpdateCheckAction starting update check for ticket(s): {( <KSTicket:0x10053b310 productID=<*> version=<*> xc=<KSPathExistenceChecker:0x10053ac30 path=/Users/xpc/Library/Google/GoogleSoftwareUpdate/GoogleSoftwareUpdate.bundle> url=https://<*>/service/update2 creationDate=2017-02-18 15:41:17 ticketVersion=1 > )} Using server: <KSOmahaServer:0x100248090 engine=<KSUpdateEngine:0x1007249c0> >
+<*> FigAgglomeratorSetObjectForKey signalled err=-16020 (kFigStringConformerError_ParamErr) (NULL key) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/LegibleOutput/FigAgglomerator.c line 92
+jemmytest
+FA||Url||taskID[2019353376] dealloc
+<*> FigAgglomeratorSetObjectForKey signalled err=-16020 (kFigStringConformerError_ParamErr) (NULL key) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/LegibleOutput/FigAgglomerator.c line 92
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+KeychainGetICDPStatus: status: off
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices/<*>/Contents/MacOS/<*> error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/<*>
+<*> FigAgglomeratorSetObjectForKey signalled err=-16020 (kFigStringConformerError_ParamErr) (NULL key) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/LegibleOutput/FigAgglomerator.c line 92
+sigio_handler: sigio_handler_active != <*>
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+CCFile::captureLog
+CCFile::copyFile fileName is [2017-07-03_21,30,41.859869]-CCIOReporter-002.xml, source path:/var/log/CoreCapture/<*>/OneStats//[2017-07-03_21,30,41.859869]-CCIOReporter-002.xml, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-03_21,30,40.703152]=AuthFail:sts:5_rsn:0/OneStats//[2017-07-03_21,30,41.859869]-CCIOReporter-002.xml
+en0: channel changed to <*>
+Sandbox: QQ(10018) deny(1) mach-lookup <*>
+__42-[NETClientConnection evaluateCrazyIvan46]_block_invoke CI46 - Hit by torpedo! <*> <*> <*>
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+Location icon should now be in state <*>
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+jemmytest
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+Location icon should now be in state <*>
+FA||Url||taskID[2019353410] dealloc
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+Location icon should now be in state <*>
+KeychainGetICDPStatus: status: off
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+tcp_connection_tls_session_error_callback_imp 2210 tcp_connection_tls_session_handle_read_error.790 error 60
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> AirPort_Brcm43xx::syncPowerState: WWEN[enabled]
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AppleCamIn::handleWakeEvent_gated
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Checking iCDP status for DSID 874161398 (checkWithServer=0)
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Thermal pressure state: <*> Memory pressure state: 0
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: setup_keepalive: Remote IP: <*>
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+ARPT: <*> wl0: leaveModulePoweredForOffloads: Wi-Fi will stay on.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AppleThunderboltNHIType2::prePCIWake - power up complete - took <*> us
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+dnssd_clientstub ConnectToServer: connect() failed path:/var/run/mDNSResponder Socket:4 Err:-1 Errno:1 Operation not permitted
+Thermal pressure state: <*> Memory pressure state: 0
+Previous sleep cause: 5
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+############################## _getSysMsgList
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+Previous sleep cause: 5
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: setup_keepalive: Remote IP: <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+RTC: PowerByCalendarDate setting ignored
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> ARPT: Wake Reason: Wake on TCP Timeout
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: setup_keepalive: Local IP: <*>
+AppleCamIn::systemWakeCall - messageType = <*>
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+Thermal pressure state: <*> Memory pressure state: 0
+SecOSStatusWith error:[-50] Error Domain=NSOSStatusErrorDomain Code=-50 "query missing class name" (paramErr: error in user parameter list) UserInfo={NSDescription=query missing class name}
+PM response took <*> ms (54, powerd)
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Bluetooth -- LE is supported - Disable LE meta event
+AppleCamIn::systemWakeCall - messageType = <*>
+AppleThunderboltNHIType2::prePCIWake - power up complete - took <*> us
+en0: channel changed to <*>
+Thermal pressure state: <*> Memory pressure state: 0
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[enable]
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Wake - Full Wake/ Dark Wake / Maintenance wake
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+############################## _getSysMsgList
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+AppleCamIn::systemWakeCall - messageType = <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AppleThunderboltNHIType2::prePCIWake - power up complete - took <*> us
+Bluetooth -- LE is supported - Disable LE meta event
+Thermal pressure state: <*> Memory pressure state: 0
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+ARPT: <*> wl0: wl_update_tcpkeep_seq: Updated seq/ack/win from UserClient Seq <*> Ack <*> Win size <*>
+ARPT: <*> ARPT: Wake Reason: Wake on Scan offload
+IO80211AWDLPeerManager::setAwdlSuspendedMode() Suspending AWDL, enterQuietMode(true)
+ARPT: <*> wl0: setup_keepalive: Local IP: <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: wl_update_tcpkeep_seq: Updated seq/ack/win from UserClient Seq <*> Ack <*> Win size <*>
+AppleCamIn::systemWakeCall - messageType = <*>
+AppleThunderboltNHIType2::waitForOk2Go2Sx - intel_rp = 1 dlla_reporting_supported = 0
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> IOPMPowerSource Information: <*> SleepType: Normal Sleep, 'ExternalConnected': Yes, 'TimeRemaining': 0,
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+network changed: v4(en0-:<*>) v6(en0-:2607:f140:6000:8:c6b3:1ff:fecd:467f) DNS- Proxy-
+AirPort: Link Up on <*>
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+ARPT: <*> wl0: setup_keepalive: Local port: <*> Remote port: <*>
+PM response took <*> ms (54, powerd)
+setting hostname to <*>
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+en0: channel changed to <*>
+en0::IO80211Interface::postMessage bssid changed
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+en0::IO80211Interface::postMessage bssid changed
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AppleCamIn::wakeEventHandlerThread
+en0: BSSID changed to <*>
+network changed: DNS*
+en0: Supported channels 1 2 3 4 5 6 7 8 9 10 11 12 13 36 40 44 48 52 56 60 64 100 104 108 112 116 120 124 128 132 136 140 144 149 153 157 161 165
+USBMSC Identifier (non-unique): 000000000820 0x5ac 0x8406 0x820, 3
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+en0: BSSID changed to <*>
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+ARPT: <*> AirPort_Brcm43xx::syncPowerState: WWEN[enabled]
+en0: 802.11d country code set to <*>
+en0: Supported channels 1 2 3 4 5 6 7 8 9 10 11 12 13 36 40 44 48 52 56 60 64 100 104 108 112 116 120 124 128 132 136 140 144 149 153 157 161
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Received Capture Event
+ARPT: <*> wl0: setup_keepalive: Seq: <*> Ack: <*> Win size: 4096
+AirPort: Link Down on awdl0. Reason 1 (Unspecified).
+AppleCamIn::handleWakeEvent_gated
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+Captive: CNPluginHandler en0: <*>
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AirPort: Link Down on awdl0. Reason 1 (Unspecified).
+en0: channel changed to <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+en0: BSSID changed to <*>
+Sandbox: QQ(10018) deny(1) mach-lookup <*>
+network changed: <*> <*> DNS! Proxy SMB
+FA||Url||taskID[2019353444] dealloc
+AppleCamIn::wakeEventHandlerThread
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+2017-07-04 09:42:57.924 GoogleSoftwareUpdateAgent[34603/0x700000323000] [lvl=2] +[KSCodeSigningVerification verifyBundle:applicationId:error:] KSCodeSigningVerification verifying code signing for '/Users/xpc/Library/Google/GoogleSoftwareUpdate/GoogleSoftwareUpdate.bundle/Contents/MacOS/GoogleSoftwareUpdateDaemon' with the requirement 'anchor apple generic and certificate 1[<*>] exists and certificate leaf[<*>] exists and certificate leaf[subject.OU]="EQHXZ8M8AV" and (identifier="<*>")'
+2017-07-04 09:42:58.121 ksfetch[34604/0x7fff79824000] [lvl=2] main() ksfetch done fetching.
+ARPT: <*> wl0: setup_keepalive: Seq: <*> Ack: <*> Win size: 4096
+ARPT: <*> AirPort_Brcm43xx::syncPowerState: WWEN[enabled]
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+ARPT: <*> wl0: MDNS: 0 SRV Recs, 0 TXT Recs
+en0: 802.11d country code set to <*>
+USBMSC Identifier (non-unique): 000000000820 0x5ac 0x8406 0x820, 3
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+network changed: v4(en0!:<*>) DNS+ Proxy+ SMB
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*> parser:didStartElement:namespaceURI:qualifiedName:attributes:] Type not found in EWSItemType for ExchangePersonIdGuid (t:ExchangePersonIdGuid)
+mDNS_RegisterInterface: Frequent transitions for interface <*> <*>
+<*> <<<< CRABS >>>> crabsFlumeHostAvailable: [0x7f961cf08cf0] Byte flume reports host available again.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+############################## _getSysMsgList
+Setting BTCoex Config: enable_2G:1, profile_2g:0, enable_5G:1, profile_5G:0
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Unrecognized attribute value: t:AbchPersonItemType
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+AppleCamIn::systemWakeCall - messageType = <*>
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+en0: channel changed to <*>
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+AirPort: Link Down on en0. Reason 8 (Disassociated because station leaving).
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AppleCamIn::wakeEventHandlerThread
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+CCIOReporterFormatter::addRegistryChildToChannelDictionary streams 7
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+dnssd_clientstub ConnectToServer: connect() failed path:/var/run/mDNSResponder Socket:4 Err:-1 Errno:1 Operation not permitted
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (0x01)
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+en0::IO80211Interface::postMessage bssid changed
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: setup_keepalive: Seq: <*> Ack: <*> Win size: 4096
+CCLogTap::profileRemoved, Owner: <*>, Name: <*>
+SecOSStatusWith error:[-50] Error Domain=NSOSStatusErrorDomain Code=-50 "query missing class name" (paramErr: error in user parameter list) UserInfo={NSDescription=query missing class name}
+AppleCamIn::handleWakeEvent_gated
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+<*> deny network-outbound /private/var/run/mDNSResponder
+Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices/<*>/Contents/MacOS/<*> error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/<*>
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+Location icon should now be in state <*>
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+extension <*> -> (null)
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+ARPT: <*> wl0: setup_keepalive: Local port: <*> Remote port: <*>
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Thermal pressure state: <*> Memory pressure state: 0
+<*> parser:didStartElement:namespaceURI:qualifiedName:attributes:] Type not found in EWSItemType for ExchangePersonIdGuid (t:ExchangePersonIdGuid)
+USBMSC Identifier (non-unique): 000000000820 0x5ac 0x8406 0x820, 3
+ARPT: <*> wl0: setup_keepalive: interval <*> retry_interval 30, retry_count 10
+AppleCamIn::wakeEventHandlerThread
+RTC: PowerByCalendarDate setting ignored
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Thermal pressure state: <*> Memory pressure state: 0
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Unrecognized attribute value: t:AbchPersonItemType
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+AppleThunderboltNHIType2::prePCIWake - power up complete - took <*> us
+button report: 0x8002be0
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+Location icon should now be in state <*>
+[Accounts] Current connection, <NSXPCConnection: <*> connection from pid <*> doesn't have account access.
+[Accounts] Failed to update account with identifier 76FE6715-3D27-4F21-AA35-C88C1EA820E8, error: Error Domain=ABAddressBookErrorDomain Code=1002 "(null)"
+Location icon should now be in state <*>
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+<*> FigAgglomeratorSetObjectForKey signalled err=-16020 (kFigStringConformerError_ParamErr) (NULL key) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/LegibleOutput/FigAgglomerator.c line 92
+Session 101921 created
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+<*> FigAgglomeratorSetObjectForKey signalled err=-16020 (kFigStringConformerError_ParamErr) (NULL key) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/LegibleOutput/FigAgglomerator.c line 92
+2017-07-04 15:03:53.270 GoogleSoftwareUpdateAgent[35018/0x7000002a0000] [lvl=2] -[KSOutOfProcessFetcher(PrivateMethods) helperDidTerminate:] KSOutOfProcessFetcher fetch ended for URL: "https://<*>/service/update2?cup2hreq=a70d6372a4e45a6cbba61cd7f057c79bf73c79db1b1951dc17c605e870f0419b&cup2key=7:934679018"
+ASL Sender Statistics
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+Location icon should now be in state <*>
+Error returned from iconservicesagent: (null)
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+Thermal pressure state: <*> Memory pressure state: 0
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+button report: 0x8002be0
+############################## _getSysMsgList
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Wake - Full Wake/ Dark Wake / Maintenance wake
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+kern_open_file_for_direct_io took 6 ms
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*> : Starting AirDrop server for user 501 on wake
+ARPT: <*> IOPMPowerSource Information: <*> SleepType: Normal Sleep, 'ExternalConnected': Yes, 'TimeRemaining': 0,
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Wake - Full Wake/ Dark Wake / Maintenance wake
+<*> : Scanning mode Contacts Only
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+ARPT: <*> wl0: setup_keepalive: interval <*> retry_interval 30, retry_count 10
+AppleCamIn::wakeEventHandlerThread
+button report: 0x80039B7
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+dnssd_clientstub ConnectToServer: connect() failed path:/var/run/mDNSResponder Socket:4 Err:-1 Errno:1 Operation not permitted
+ARPT: <*> wl0: wl_update_tcpkeep_seq: Updated seq/ack/win from UserClient Seq <*> Ack <*> Win size <*>
+en0: BSSID changed to <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+dnssd_clientstub ConnectToServer: connect() failed path:/var/run/mDNSResponder Socket:4 Err:-1 Errno:1 Operation not permitted
+<*> : Scanning mode Contacts Only
+SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain=<*> Code=1035 "Account identity not set" UserInfo={NSDescription=Account identity not set}
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+AppleCamIn::systemWakeCall - messageType = <*>
+AppleCamIn::systemWakeCall - messageType = <*>
+Previous sleep cause: 5
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+ARPT: <*> wl0: setup_keepalive: interval <*> retry_interval 30, retry_count 10
+ARPT: <*> wl0: leaveModulePoweredForOffloads: Wi-Fi will stay on.
+CGXDisplayDidWakeNotification <*> posting kCGSDisplayDidWake
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain=<*> Code=1035 "Account identity not set" UserInfo={NSDescription=Account identity not set}
+Peripheral manager is not powered on
+Opened file /var/log/SleepWakeStacks.bin, size 172032, extents 1, maxio 2000000 ssd 1
+[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (0x01)
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+IOPMrootDomain: idle cancel, state 1
+ARPT: <*> wl0: MDNS: IPV4 Addr: <*>
+ARPT: <*> IOPMPowerSource Information: <*> SleepType: Normal Sleep, 'ExternalConnected': Yes, 'TimeRemaining': 0,
+AppleThunderboltNHIType2::prePCIWake - power up complete - took <*> us
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Wake reason: RTC (Alarm)
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) <*> <*> +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319)
+ARPT: <*> IOPMPowerSource Information: <*> SleepType: Normal Sleep, 'ExternalConnected': Yes, 'TimeRemaining': 0,
+Thermal pressure state: <*> Memory pressure state: 0
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+AppleCamIn::systemWakeCall - messageType = <*>
+<*> : BTLE scanner Powered On
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+__42-[NETClientConnection evaluateCrazyIvan46]_block_invoke CI46 - Hit by torpedo! <*> <*> <*>
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*> : Scanning mode Contacts Only
+Peripheral manager is not powered on
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+ARPT: <*> IOPMPowerSource Information: <*> SleepType: Normal Sleep, 'ExternalConnected': Yes, 'TimeRemaining': 0,
+ARPT: <*> wl0: setup_keepalive: Remote IP: <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Thermal pressure state: <*> Memory pressure state: 0
+AppleCamIn::systemWakeCall - messageType = <*>
+AppleCamIn::systemWakeCall - messageType = <*>
+<*> : BTLE scanner Powered On
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+NETWORK: no response from server, reachability, 2, queryRetries, <*>
+AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = <*>
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+[<*>] [Refusing to parse response to PROPPATCH because of content-type: [text/html; charset=UTF-8].]
+PM response took 113 ms (24144, WeChat)
+device_generate_lock_screen_screenshot: authw <*> 0, 1440, 900] shield <*> dev [1440,900]
+dnssd_clientstub ConnectToServer: connect() failed path:/var/run/mDNSResponder Socket:4 Err:-1 Errno:1 Operation not permitted
+dnssd_clientstub ConnectToServer: connect() failed path:/var/run/mDNSResponder Socket:4 Err:-1 Errno:1 Operation not permitted
+Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices/<*>/Contents/MacOS/<*> error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/<*>
+Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices/<*>/Contents/MacOS/<*> error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/<*>
+KeychainGetICDPStatus: status: off
+FA||Url||taskID[2019353517] dealloc
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+Cocoa scripting error for <*> four character codes must be four characters long.
+.sdef warning for argument '' of command 'can continue previous list' in suite 'Microsoft Word Suite': '4023' is not a valid type name.
+jemmytest
+FA||Url||taskID[2019353519] dealloc
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+objc[35391]: Class TSUAtomicLRUCache is implemented in both /Library/QuickLook/iWork.qlgenerator/Contents/MacOS/iWork and /System/Library/PrivateFrameworks/OfficeImport.framework/Versions/A/OfficeImport. One of the two will be used. Which one is undefined.
+Invalidating watch set.
+objc[35448]: Class TSUCustomFormatData is implemented in both /Library/QuickLook/iWork.qlgenerator/Contents/MacOS/iWork and /System/Library/PrivateFrameworks/OfficeImport.framework/Versions/A/OfficeImport. One of the two will be used. Which one is undefined.
+SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain=<*> Code=1035 "Account identity not set" UserInfo={NSDescription=Account identity not set}
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+[<*>] [Refusing to parse response to PROPPATCH because of content-type: [text/html; charset=UTF-8].]
+jemmytest
+00:03:06.178 : Started generating hashes
+<*> : BTLE scanning started
+jemmytest
+<<<< FigByteStream >>>> FigByteStreamStatsLogOneRead: ByteStream read of <*> bytes @ <*> took <*> <*> to complete, <*> reads >= <*> sec.
+Location icon should now be in state <*>
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+AirPort: Link Up on <*>
+button report: 0x80039B7
+button report: 0X80076ED
+dnssd_clientstub ConnectToServer: connect() failed path:/var/run/mDNSResponder Socket:4 Err:-1 Errno:1 Operation not permitted
+Unrecognized attribute value: t:AbchPersonItemType
+-_continuousScroll is deprecated for NSScrollWheel. Please use -hasPreciseScrollingDeltas.
+-deviceDeltaY is deprecated for NSScrollWheel. Please use -scrollingDeltaY.
+[00:28:42.167] (Fig) signalled err=-12871
+[00:29:04.085] <<<< CRABS >>>> crabsWaitForLoad: [0x7fbc7ac683a0] Wait time out - -1001 (msRequestTimeout -1)
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+Configuration Notice: ASL Module "<*>" claims selected messages. Those messages may not appear in standard system log files or in the ASL database.
+PBRequester failed with Error Error Domain=NSURLErrorDomain Code=-1001 "The request timed out." <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1001 "The request timed out." <*> <*> _kCFStreamErrorCodeKey=-2102, _kCFStreamErrorDomainKey=4, NSLocalizedDescription=The request timed out.}}, <*> <*> _kCFStreamErrorDomainKey=4, _kCFStreamErrorCodeKey=-2102, NSLocalizedDescription=The request timed out.}
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+NETWORK: no response from server, reachability, 2, queryRetries, <*>
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+Failed to stop a scan - central is not powered on: 4
+device_generate_desktop_screenshot: authw 0x7fa82407ea00(2000), shield 0x7fa82435f400(2001)
+[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (0x01)
+en0: channel changed to <*>
+AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = <*>
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+Thermal pressure state: <*> Memory pressure state: 0
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+ARPT: <*> wl0: setup_keepalive: Remote IP: <*>
+AppleCamIn::wakeEventHandlerThread
+en0: BSSID changed to <*>
+en0: BSSID changed to <*>
+<*> deny network-outbound /private/var/run/mDNSResponder
+RTC: PowerByCalendarDate setting ignored
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+Wake reason: RTC (Alarm)
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+PM response took <*> ms (54, powerd)
+Wake reason: EC.SleepTimer (SleepTimer)
+USBMSC Identifier (non-unique): 000000000820 0x5ac 0x8406 0x820, 3
+ASL Sender Statistics
+**** [BroadcomBluetoothHostControllerUSBTransport][start] -- Completed (matched on Device) -- <*> ****
+hibernate_newruntime_map time: 0 ms, IOPolledFilePollersOpen(), ml_get_interrupts_enabled 0
+hibernate_machine_init pagesDone 451550 sum2 4886d9d9, time: 197 ms, disk(0x20000) 799 Mb/s, comp bytes: 40017920 time: 27 ms 1412 Mb/s, crypt bytes: 160550912 time: 39 ms 3904 Mb/s
+vm_compressor_fastwake_warmup (581519 - 591525) - starting
+BuildActDeviceEntry exit
+<IMMacNotificationCenterManager: 0x7ff1b2e00ba0>: Updating enabled: YES (Topics: ( "<*>", "<*>", "<*>", "<*>", "<*>", "<*>", "<*>", "<*>", "<*>", "<*>", "<*>", "<*>", "<*>", "<*>", "<*>", "<*>" ))
+AppleCamIn::handleWakeEvent_gated
+__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+Location icon should now be in state <*>
+Location icon should now be in state <*>
+KeychainGetICDPStatus: keychain: -25300
+KeychainGetICDPStatus: keychain: -25300
+KeychainGetICDPStatus: keychain: -25300
+Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices/<*>/Contents/MacOS/<*> error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/<*>
+Error returned from iconservicesagent: (null)
+2017-07-05 10:52:15.982 GoogleSoftwareUpdateAgent[35861/0x700000323000] [lvl=2] -[KSOutOfProcessFetcher(PrivateMethods) helperDidTerminate:] KSOutOfProcessFetcher fetch ended for URL: "https://<*>/service/update2?cup2hreq=d297a7e5b56d6bd4faa75860fff6e485c301bf4e943a561afff6c8b3707ce948&cup2key=7:2988503627"
+2017-07-05 10:52:16.779 ksfetch[35863/0x7fff79824000] [lvl=2] main() Fetcher received a request: <NSMutableURLRequest: 0x100501610> { URL: https://<*>/service/update2?cup2hreq=a7873a51b1cb55518e420d20dff47d463781ed3f7aa83c3153129eefb148070b&cup2key=7:2501762722 }
+2017-07-05 10:52:16.977 GoogleSoftwareUpdateAgent[35861/0x700000323000] [lvl=2] -[KSPrefetchAction performAction] KSPrefetchAction no updates to prefetch.
+KeychainGetICDPStatus: status: off
+<*> <*> | I | VoipWrapper | DAVEngineImpl.cpp:1400:Close | close video chat. llFriendUIN = <*>
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices/<*>/Contents/MacOS/<*> error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/<*>
+<IMMacNotificationCenterManager: 0x7fdcc9d16380>: notification observer: <*> notification: __CFNotification 0x7fdcc9d19110 {name = _NSDoNotDisturbEnabledNotification}
+Setting BTCoex Config: enable_2G:1, profile_2g:0, enable_5G:1, profile_5G:0
+CCIOReporterFormatter::addRegistryChildToChannelDictionary streams 7
+Received Capture Event
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+CCProfileMonitor::freeResources done
+CCFile::copyFile fileName is [2017-07-05_11,39,39.743225]-CCIOReporter-001.xml, source path:/var/log/CoreCapture/<*>/OneStats//[2017-07-05_11,39,39.743225]-CCIOReporter-001.xml, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-05_11,39,38.739976]=AuthFail:sts:5_rsn:0/OneStats//[2017-07-05_11,39,39.743225]-CCIOReporter-001.xml
+AppleCamIn::systemWakeCall - messageType = <*>
+tcp_connection_destination_perform_socket_connect <*> connectx to <*> failed: [50] Network is down
+<IMMacNotificationCenterManager: <*> NC Disabled: NO
+<IMMacNotificationCenterManager: 0x7ff1b2d17980>: DND Enabled: NO
+Error returned from iconservicesagent: (null)
+CGXDisplayDidWakeNotification <*> posting kCGSDisplayDidWake
+<IMMacNotificationCenterManager: 0x7ff1b2e00ba0>: DND Enabled: <*>
+__42-[NETClientConnection evaluateCrazyIvan46]_block_invoke CI46 - Hit by torpedo! <*> <*> <*>
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+button report: 0x8002bdf
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+en0: BSSID changed to <*>
+ARPT: <*> wl0: MDNS: IPV4 Addr: <*>
+USBMSC Identifier (non-unique): 000000000820 0x5ac 0x8406 0x820, 3
+en0: BSSID changed to <*>
+Daemon connection invalidated!
+AppleCamIn::systemWakeCall - messageType = <*>
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+CCFile::copyFile fileName is [2017-07-05_14,04,19.163834]-AirPortBrcm4360_Logs-025.txt, source path:/var/log/CoreCapture/<*>/DriverLogs//[2017-07-05_14,04,19.163834]-AirPortBrcm4360_Logs-025.txt, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-05_14,04,19.222771]=AuthFail:sts:5_rsn:0/DriverLogs//[2017-07-05_14,04,19.163834]-AirPortBrcm4360_Logs-025.txt
+CCFile::captureLog
+ARPT: <*> AQM agg results 0x8001 len hi/lo: 0x0 <*> BAbitmap(0-3) 0 0 0 0
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+CCFile::copyFile fileName is [2017-07-05_14,04,25.705173]-CCIOReporter-044.xml, source path:/var/log/CoreCapture/<*>/OneStats//[2017-07-05_14,04,25.705173]-CCIOReporter-044.xml, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-05_14,04,25.777317]=AuthFail:sts:5_rsn:0/OneStats//[2017-07-05_14,04,25.705173]-CCIOReporter-044.xml
+doSaveChannels@286: Will write to: <*> - <*>
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+CCFile::copyFile fileName is [2017-07-05_14,04,32.840703]-io80211Family-056.pcapng, source path:/var/log/CoreCapture/<*>/IO80211AWDLPeerManager//[2017-07-05_14,04,32.840703]-io80211Family-056.pcapng, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-05_14,04,32.969558]=AuthFail:sts:5_rsn:0/IO80211AWDLPeerManager//[2017-07-05_14,04,32.840703]-io80211Family-056.pcapng
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+Received Capture Event
+CCFile::copyFile fileName is [2017-07-05_14,04,33.660387]-io80211Family-063.pcapng, source path:/var/log/CoreCapture/<*>/IO80211AWDLPeerManager//[2017-07-05_14,04,33.660387]-io80211Family-063.pcapng, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-05_14,04,33.736169]=AuthFail:sts:5_rsn:0/IO80211AWDLPeerManager//[2017-07-05_14,04,33.660387]-io80211Family-063.pcapng
+CCFile::captureLog
+CCIOReporterFormatter::refreshSubscriptionsFromStreamRegistry clearing out any previous subscriptions
+network changed: <*> <*> DNS! Proxy SMB
+ARPT: <*> IOPMPowerSource Information: onWake, SleepType: Normal Sleep, 'ExternalConnected': No, 'TimeRemaining': <*>
+nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from <*> to <*>
+__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+IOHibernatePollerOpen(0)
+hibernate_machine_init: state 2, image pages 446175, sum was d4e6c0b2, imageSize 0x2aea6000, image1Size 0x215a4000, conflictCount 5848, nextFree 5887
+[HID] [MT] AppleMultitouchDevice::willTerminate entered
+Bluetooth -- LE is supported - Disable LE meta event
+ASSERTION FAILED: dvcAddrRef != ((void *)0) -[DriverServices getDeviceAddress:] line: 2789
+hibernate_rebuild completed - took 10042450943433 msecs
+AppleActuatorDevice::stop Entered
+AppleActuatorDevice::start Entered
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+hibernate_page_list_setall found pageCount <*>
+bitmap_size 0x7f0fc, previewSize 0x4028, writing <*> pages @ 0x97144
+AppleCamIn::handleWakeEvent_gated
+IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL
+ARPT: <*> AQM agg params 0xfc0 maxlen hi/lo 0x0 0xffff minlen 0x0 adjlen 0x0
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+[HID] [MT] AppleMultitouchDevice::willTerminate entered
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+IO80211AWDLPeerManager::setAwdlSuspendedMode() Suspending AWDL, enterQuietMode(true)
+Saw change in network reachability <*>
+en0: manual intervention required!
+<IMMacNotificationCenterManager: <*> NC Disabled: NO
+DB Error: 1 "no such table: <*>
+2017-07-05 16:18:06.450 GoogleSoftwareUpdateAgent[36128/0x7000002a0000] [lvl=2] -[KSOutOfProcessFetcher beginFetchWithDelegate:] KSOutOfProcessFetcher fetching from URL: "https://<*>/service/update2?cup2hreq=ac844e04cbb398fcef4cf81b4ffc44a3ebc863e89d19c0b5d39d02d78d26675b&cup2key=7:677488741"
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+ARPT: <*> framerdy 0x0 bmccmd <*> framecnt 1024
+ARPT: <*> AQM agg params 0xfc0 maxlen hi/lo 0x0 0xffff minlen 0x0 adjlen 0x0
+doSaveChannels@286: Will write to: <*> - <*>
+button report: 0x8002bdf
+CCLogTap::profileRemoved, Owner: <*>, Name: <*>
+Location icon should now be in state <*>
+ASL Sender Statistics
+KeychainGetICDPStatus: keychain: -25300
+KeychainGetICDPStatus: status: off
+Location icon should now be in state <*>
+<IMMacNotificationCenterManager: 0x7fdcc9d16380>: Updating enabled: NO (Topics: ( ))
+device_generate_lock_screen_screenshot: authw 0x7fa82502bc00(2000)[0, 0, 0, 0] shield 0x7fa823930c00(2001), dev [1440,900]
+ARPT: <*> wl0: setup_keepalive: Local IP: <*>
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+AppleCamIn::systemWakeCall - messageType = <*>
+CCFile::captureLog
+ARPT: <*> wl0: setup_keepalive: interval <*> retry_interval 30, retry_count 10
+ARPT: <*> wl0: MDNS: IPV4 Addr: <*>
+<*> deny network-outbound /private/var/run/mDNSResponder
+<*> <<<< CRABS >>>> crabsFlumeHostAvailable: [0x7f961cf08cf0] Byte flume reports host available again.
+setting hostname to <*>
+dnssd_clientstub ConnectToServer: connect() failed path:/var/run/mDNSResponder Socket:4 Err:-1 Errno:1 Operation not permitted
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+PBRequester failed with Error Error Domain=NSURLErrorDomain Code=-1009 "The Internet connection appears to be offline." <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1009 "The Internet connection appears to be offline." <*> <*> _kCFStreamErrorCodeKey=8, _kCFStreamErrorDomainKey=12, NSLocalizedDescription=The Internet connection appears to be offline.}}, <*> <*> _kCFStreamErrorDomainKey=12, _kCFStreamErrorCodeKey=8, NSLocalizedDescription=The Internet connection appears to be offline.}
+en0: BSSID changed to <*>
+Unexpected payload found for message 9, dataLen 0
+AppleCamIn::systemWakeCall - messageType = <*>
+Location icon should now be in state <*>
+network changed: DNS* Proxy
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+QQ(10018) deny mach-lookup <*>
+arp_client_transmit(en0) failed, Network is down (50)
+en0::IO80211Interface::postMessage bssid changed
+en0: 802.11d country code set to <*>
+Captive: CNPluginHandler en0: <*>
+-[NETClientConnection evaluateCrazyIvan46] CI46 - Perform CrazyIvan46! <*> <*> <*>:80
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+<*> Failed to read DnsConfig.
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+-[NETClientConnection effectiveBundleID] using process name <*> as bundle ID (this is expected for daemons without bundle ID
+CCFile::captureLog
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+CCIOReporterFormatter::refreshSubscriptionsFromStreamRegistry clearing out any previous subscriptions
+AppleCamIn::systemWakeCall - messageType = <*>
+ARPT: <*> IOPMPowerSource Information: onSleep, SleepType: Normal Sleep, 'ExternalConnected': <*> 'TimeRemaining': <*>
+ARPT: <*> wl0: MDNS: 0 SRV Recs, 0 TXT Recs
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+could discard act 242131 inact 107014 purgeable 254830 spec 128285 cleaned 0
+booter start at 1251 ms smc 0 ms, [18, 0, 0] total 367 ms, dsply 0, 0 ms, tramp 1080 ms
+hostControllerOnline - Number of Paired devices = 1, List of Paired devices = ( "84-41-67-32-db-e1" )
+<*> deny network-outbound /private/var/run/mDNSResponder
+hibernate_newruntime_map time: 0 ms, IOPolledFilePollersOpen(), ml_get_interrupts_enabled 0
+-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) <*> <*> +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319)
+IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL
+Wake reason: ARPT (Network)
+[BluetoothHIDDeviceController] EventServiceConnectedCallback
+-[NETClientConnection effectiveBundleID] using process name <*> as bundle ID (this is expected for daemons without bundle ID
+QQ(10018) deny mach-lookup <*>
+pages <*> wire <*> act <*> inact 0, cleaned 0 spec <*> zf <*> throt 0, compr <*> xpmapped 40000
+could discard act 74490 inact 9782 purgeable 34145 spec 56242 cleaned 0
+-[NETClientConnection effectiveBundleID] using process name <*> as bundle ID (this is expected for daemons without bundle ID
+IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+bitmap_size 0x7f0fc, previewSize 0x4028, writing <*> pages @ 0x97144
+**** [BroadcomBluetoothHostController][SetupController] -- Delay HCI Reset by 300ms ****
+FA||Url||taskID[2019353593] dealloc
+AppleActuatorHIDEventDriver: stop
+**** [IOBluetoothHostControllerUSBTransport][start] -- completed -- result = TRUE -- <*> ****
+AppleActuatorDeviceUserClient::start Entered
+ARPT: <*> AQM agg params 0xfc0 maxlen hi/lo 0x0 0xffff minlen 0x0 adjlen 0x0
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+polled file major 1, minor 0, blocksize 4096, pollers 5
+IOHibernatePollerOpen(0)
+assertion failed: 15G1510: <*> + 38574 [10D2E324-788C-30CC-A749-55AE67AEC7BC]: 0x7fc235807b90
+2017-07-06 00:30:37.064 ksfetch[36439/0x7fff79824000] [lvl=2] main() Fetcher is exiting.
+<*> <*> <*> [lvl=2] -[KSUpdateEngine updateAllExceptProduct:] KSUpdateEngine updating all installed products, except:'<*>'.
+Thermal pressure state: <*> Memory pressure state: 0
+<*> Failed to read DnsConfig.
+<*> FigAgglomeratorSetObjectForKey signalled err=-16020 (kFigStringConformerError_ParamErr) (NULL key) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/LegibleOutput/FigAgglomerator.c line 92
+Google Chrome He[36456] triggered unnest of range 0x7fff93c00000->0x7fff93e00000 of DYLD shared region in VM map 0x77c9114550458e7b. While not abnormal for debuggers, this increases system memory footprint until the target exits.
+network changed: <*> <*> DNS! Proxy SMB
+IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL
+<*> deny network-outbound /private/var/run/mDNSResponder
+<*> deny network-outbound /private/var/run/mDNSResponder
+Peripheral manager is not powered on
+QQ(10018) deny mach-lookup <*>
+WARNING: hibernate_page_list_setall skipped <*> xpmapped pages
+BuildActDeviceEntry enter
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) <*> <*> +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319)
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+<*> deny network-outbound /private/var/run/mDNSResponder
+hibernate_alloc_pages act 107794, inact 10088, anon 460, throt 0, spec 58021, wire 572831, wireinit 39927
+ASSERTION FAILED: dvcAddrRef != ((void *)0) -[DriverServices getDeviceAddress:] line: 2789
+-[NETClientConnection evaluateCrazyIvan46] CI46 - Perform CrazyIvan46! <*> <*> <*>:80
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+hibernate_page_list_setall(preflight 1) start
+hibernate_page_list_setall time: 603 ms
+IOPolledFilePollersOpen(0) 6 ms
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+polled file major 1, minor 0, blocksize 4096, pollers 5
+hibernate_teardown completed - discarded 93932
+AppleActuatorDeviceUserClient::stop Entered
+pages 1418325, wire 548641, act 438090, inact 2, cleaned 0 spec 12, zf 30, throt 0, compr 254881, xpmapped 40000
+Opened file /var/vm/sleepimage, size 1073741824, extents 3, maxio 2000000 ssd 1
+Bluetooth -- LE is supported - Disable LE meta event
+[IOBluetoothHostController::setConfigState] calling registerService
+AppleActuatorHIDEventDriver: stop
+[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (0x01)
+[HID] [MT] AppleMultitouchDevice::start entered
+-[NETClientConnection effectiveBundleID] using process name <*> as bundle ID (this is expected for daemons without bundle ID
+[CardDAVPlugin-ERROR] -getPrincipalInfo:[_controller supportsRequestCompressionAtURL:https://13957525385%40163.com@<*>/874161398/principal/] Error Domain=NSURLErrorDomain Code=-1009 "The Internet connection appears to be offline." UserInfo={NSUnderlyingError=0x7f8de0c0dc70 {Error Domain=kCFErrorDomainCFNetwork Code=-1009 "The Internet connection appears to be offline." UserInfo={NSErrorFailingURLStringKey=https://13957525385%40163.com@<*>/874161398/principal/, NSErrorFailingURLKey=https://13957525385%40163.com@<*>/874161398/principal/, _kCFStreamErrorCodeKey=8, _kCFStreamErrorDomainKey=12, NSLocalizedDescription=The Internet connection appears to be offline.}}, NSErrorFailingURLStringKey=https://13957525385%40163.com@<*>/874161398/principal/, NSErrorFailingURLKey=https://13957525385%40163.com@<*>/874161398/principal/, _kCFStreamErrorDomainKey=12, _kCFStreamErrorCodeKey=8, NSLocalizedDescription=The Internet connection appears to be offline.}
+Unable to start NetBIOS name service:
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+doSaveChannels@286: Will write to: <*> - <*>
+[Accounts] Failed to update account with identifier 76FE6715-3D27-4F21-AA35-C88C1EA820E8, error: Error Domain=ABAddressBookErrorDomain Code=1002 "(null)"
+KeychainGetICDPStatus: keychain: -25300
+Got an XPC error: Connection invalid
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+-[SFLListManager(ServiceReplyProtocol) notifyChanges:toListWithIdentifier:] Notified of item changes to list with identifier <*>
+FA||Url||taskID[2019353614] dealloc
+2017-07-06 09:24:14.417 ksfetch[36728/0x7fff79824000] [lvl=2] main() ksfetch fetching URL (<NSMutableURLRequest: 0x100602220> { URL: https://<*>/service/update2?cup2hreq=f5e83ec64ff3fc5533a3c206134a6517e274f9e1cb53df857e15049b6e4c9f8e&cup2key=7:1721929288 }) to folder:/tmp/KSOutOfProcessFetcher.aPWod5QMh1/download
+2017-07-06 09:24:14.733 GoogleSoftwareUpdateAgent[36726/0x7000002a0000] [lvl=2] -[KSMultiUpdateAction performAction] KSPromptAction had no updates to apply.
+no sleep images for WillPowerOffWithImages
+AppleCamIn::systemWakeCall - messageType = <*>
+button report: 0x8002be0
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ChromeExistion main isUndetectWithCommand = 1
+after trim url = https://<*>/_/chrome/newtab?rlz=1C5CHFA_enHK732HK732&espv=2&ie=UTF-8
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+ChromeExistion main strSendMsg = {"websitekey":false,"commandkey":true,"browserkey":true}
+Location icon should now be in state <*>
+ChromeExistion main isUndetectWithCommand = 1
+url host = <*>
+the url = http://<*>/item/%E8%93%9D%E9%87%87%E5%92%8C/462624?fr=aladdin
+<*> : Purged contact hashes
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+-[NETClientConnection effectiveBundleID] using process name <*> as bundle ID (this is expected for daemons without bundle ID
+ARPT: <*> ARPT: Wake Reason: Wake on Scan offload
+en0: channel changed to <*>
+AirPort: Link Up on <*>
+-[NETClientConnection effectiveBundleID] using process name <*> as bundle ID (this is expected for daemons without bundle ID
+network changed: DNS* Proxy
+en0: channel changed to <*>
+<*> deny network-outbound /private/var/run/mDNSResponder
+[<*>] [Adding [<CalDAVAccountRefreshQueueableOperation: <*> Sequence: 0>] to failed operations.]
+Received Capture Event
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+ARPT: 739157.867474: wlc_dump_aggfifo:
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+ARPT: <*> AQM agg results 0x8001 len hi/lo: 0x0 <*> BAbitmap(0-3) 0 0 0 0
+IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL
+nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from <*> to <*>
+network changed: <*> DNS- Proxy-
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+ARPT: <*> AQM agg results 0x8001 len hi/lo: 0x0 <*> BAbitmap(0-3) 0 0 0 0
+CCIOReporterFormatter::addRegistryChildToChannelDictionary streams 7
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+__42-[NETClientConnection evaluateCrazyIvan46]_block_invoke CI46 - Hit by torpedo! <*> <*> <*>
+<*> Failed to read DnsConfig.
+ARPT: 739253.582611: wlc_dump_aggfifo:
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = <*>
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+ARPT: <*> wl0: Roamed or switched channel, reason <*> bssid <*> last RSSI <*>
+en0: BSSID changed to <*>
+in6_unlink_ifa: IPv6 address <*> has no prefix
+tcp_connection_tls_session_error_callback_imp <*> __tcp_connection_tls_session_callback_write_block_invoke.434 error 22
+ARPT: <*> wl0: setup_keepalive: Seq: <*> Ack: <*> Win size: 4096
+ARPT: <*> wl0: leaveModulePoweredForOffloads: Wi-Fi will stay on.
+en0: BSSID changed to <*>
+ARPT: <*> AirPort_Brcm43xx::syncPowerState: WWEN[enabled]
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Wake - Full Wake/ Dark Wake / Maintenance wake
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+Previous sleep cause: 5
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+tcp_connection_destination_perform_socket_connect <*> connectx to <*> failed: [50] Network is down
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+hibernate_rebuild started
+INIT -- Host controller is published
+Received Capture Event
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+[<*>] [Adding [<CalDAVAccountRefreshQueueableOperation: <*> Sequence: 0>] to failed operations.]
+Received Capture Event
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+<*> : Scanning mode Contacts Only
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+Service "<*>" tried to hijack endpoint "<*>" from owner: <*>
+ARPT: <*> wl0: setup_keepalive: interval <*> retry_interval 30, retry_count 10
+AppleCamIn::systemWakeCall - messageType = <*>
+USBMSC Identifier (non-unique): 000000000820 0x5ac 0x8406 0x820, 3
+dnssd_clientstub ConnectToServer: connect() failed path:/var/run/mDNSResponder Socket:4 Err:-1 Errno:1 Operation not permitted
+PM response took <*> ms (54, powerd)
+en0: channel changed to <*>
+RTC: Maintenance 2017/7/6 21:56:47, sleep 2017/7/6 21:44:10
+Previous sleep cause: 5
+2017-07-06 14:57:16.261 ksfetch[37061/0x7fff79824000] [lvl=2] KSHelperReceiveAllData() KSHelperTool read 1999 bytes from stdin.
+2017-07-06 14:57:16.661 GoogleSoftwareUpdateAgent[37059/0x7000002a0000] [lvl=2] -[KSOutOfProcessFetcher(PrivateMethods) helperDidTerminate:] KSOutOfProcessFetcher fetch ended for URL: "https://<*>/service/update2?cup2hreq=37fbcb7ab6829be04567976e3212d7a67627aef11546f8b7013d4cffaf51f739&cup2key=7:4200177539"
+2017-07-06 14:57:16.667 GoogleSoftwareUpdateAgent[37059/0x7000002a0000] [lvl=2] -[KSAgentApp(KeystoneDelegate) updateEngineFinishedWithErrors:] Keystone finished: errors=0
+ARPT: <*> wl0: MDNS: 0 SRV Recs, 0 TXT Recs
+Thermal pressure state: <*> Memory pressure state: 0
+AppleThunderboltNHIType2::prePCIWake - power up complete - took <*> us
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+ARPT: <*> AirPort_Brcm43xx::syncPowerState: WWEN[enabled]
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+in6_unlink_ifa: IPv6 address <*> has no prefix
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[enable]
+AppleThunderboltNHIType2::prePCIWake - power up complete - took <*> us
+Previous sleep cause: 5
+-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) <*> <*> +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319)
+AppleCamIn::handleWakeEvent_gated
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+Thermal pressure state: <*> Memory pressure state: 0
+AppleCamIn::wakeEventHandlerThread
+__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+ARPT: <*> AirPort_Brcm43xx::syncPowerState: WWEN[enabled]
+RTC: PowerByCalendarDate setting ignored
+__42-[NETClientConnection evaluateCrazyIvan46]_block_invoke CI46 - Hit by torpedo! <*> <*> <*>
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from <*> to <*>
+Thermal pressure state: <*> Memory pressure state: 0
+in6_unlink_ifa: IPv6 address <*> has no prefix
+Thermal pressure state: <*> Memory pressure state: 0
+ARPT: <*> IOPMPowerSource Information: onWake, SleepType: Normal Sleep, 'ExternalConnected': No, 'TimeRemaining': <*>
+<*> : Scanning mode Contacts Only
+DB Error: 1 "no such table: <*>
+Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices/<*>/Contents/MacOS/<*> error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/<*>
+FA||Url||taskID[2019353659] dealloc
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+Sandbox: <*>(9854) deny(1) file-read-data /private/etc/hosts
+FA||Url||taskID[2019353666] dealloc
+2017-07-06 06:22:57.163367 PM [AirPlayUIAgent] BecomingInactive: NSWorkspaceWillSleepNotification
+<*> <*> | I | VoipWrapper | DAVEngineImpl.cpp:1400:Close | close video chat. llFriendUIN = <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (0x01)
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+full wake request (reason 2) 30914 ms
+<*> : BTLE scanner Powered Off
+############################## _getSysMsgList
+ARPT: <*> wl0: wl_update_tcpkeep_seq: Original Seq: <*> Ack: <*> Win size: 4096
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+kern_open_file_for_direct_io(0)
+############################## _getSysMsgList
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Wake reason: RTC (Alarm)
+<*> : BTLE scanner Powered Off
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: setup_keepalive: Remote IP: <*>
+ARPT: <*> wl0: wl_update_tcpkeep_seq: Updated seq/ack/win from UserClient Seq <*> Ack <*> Win size <*>
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Thermal pressure state: <*> Memory pressure state: 0
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+PM response took 129 ms (10018, QQ)
+RTC: PowerByCalendarDate setting ignored
+<*> : BTLE scanner Powered Off
+button report: 0x80039B7
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain=<*> Code=1035 "Account identity not set" UserInfo={NSDescription=Account identity not set}
+jemmytest
+KeychainGetICDPStatus: status: off
+[<*>] [Adding [<CalDAVAccountRefreshQueueableOperation: <*> Sequence: 0>] to failed operations.]
+FA||Url||taskID[2019353677] dealloc
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+jemmytest
+Location icon should now be in state <*>
+2017-07-06 20:46:03.869 GoogleSoftwareUpdateAgent[37316/0x7000002a0000] [lvl=2] -[KSOutOfProcessFetcher beginFetchWithDelegate:] KSOutOfProcessFetcher start fetch from URL: "https://<*>/service/update2?cup2hreq=5e15fbe422c816bef7c133cfffdb516e16923579b9be2dfae4d7d8d211b25017&cup2key=7:780377214"
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+NETWORK: no response from server, reachability, 2, queryRetries, <*>
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+Page bounds {{0, 0}, {400, 400}}
+Failed to connect <*> outlet from <*> to <*> missing setter or instance variable
+[<*>] [Account xpc_ben@163.com@https://<*>/caldav/principals/users/xpc_ben%40163.com/ timed out when executing operation: <CalDAVAccountRefreshQueueableOperation: 0x7fa11f9f2290; Sequence: 0>]
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+[<*>] [Account refresh failed with error: Error Domain=CoreDAVHTTPStatusErrorDomain Code=502 "(null)" UserInfo={AccountName=163, CalDAVErrFromRefresh=YES, CoreDAVHTTPHeaders=<CFBasicHash 0x7fa11fe7a810 [0x7fff7abc1440]>{type = immutable dict, count = 5, entries => 0 : Connection = <CFString 0x7fff7ab1aea0 [0x7fff7abc1440]>{contents = "keep-alive"} 3 : Content-Type = text/html 4 : Content-Length = 166 5 : Server = nginx 6 : Date = <CFString 0x7fa11ac2ab80 [0x7fff7abc1440]>{contents = "Fri, 07 Jul 2017 05:32:43 GMT"} } }]
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+KeychainGetICDPStatus: keychain: -25300
+Location icon should now be in state <*>
+Page bounds {{0, 0}, {400, 400}}
+CFPasteboardRef CFPasteboardCreate(CFAllocatorRef, CFStringRef) : failed to create global data
+Sandbox: SpotlightNetHelp(352) deny(1) ipc-posix-shm-read-data CFPBS:186A7:
+tcp_connection_tls_session_error_callback_imp <*> __tcp_connection_tls_session_callback_write_block_invoke.434 error 22
+FA||Url||taskID[2019353724] dealloc
+no application identifier provided, can't use provisioning profiles [pid=37563]
+tcp_connection_destination_handle_tls_close_notify 111 closing socket due to TLS CLOSE_NOTIFY alert
+CFNetwork SSLHandshake failed (-9802)
+Unable to simultaneously satisfy constraints: ( <*> <*> <*> <*> (Names: <*> <*> )>", <*> 'NSView-Encapsulated-Layout-Width' H:[PageItemCell(73)] (Names: <*> )>", <*> <*> <*> <*> (Names: <*> <*> )>", <*> <*> ) Will attempt to recover by breaking constraint <*> <*> Set the NSUserDefault NSConstraintBasedLayoutVisualizeMutuallyExclusiveConstraints to YES to have -[NSWindow visualizeConstraints:] automatically called when this happens. And/or, break on objc_exception_throw to catch this in the debugger.
+Unable to simultaneously satisfy constraints: ( <*> <*> <*> <*> (Names: <*> <*> )>", <*> 'NSView-Encapsulated-Layout-Width' H:[PageItemCell(73)] (Names: <*> )>", <*> <*> <*> <*> (Names: <*> <*> )>", <*> <*> ) Will attempt to recover by breaking constraint <*> <*> Set the NSUserDefault NSConstraintBasedLayoutVisualizeMutuallyExclusiveConstraints to YES to have -[NSWindow visualizeConstraints:] automatically called when this happens. And/or, break on objc_exception_throw to catch this in the debugger.
+Configuration Notice: ASL Module "<*>" sharing output destination "/var/log/Accounts" with ASL Module "<*>". Output parameters from ASL Module "<*>" override any specified in ASL Module "<*>".
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+<IMMacNotificationCenterManager: <*> NC Disabled: NO
+<IMMacNotificationCenterManager: <*> NC Disabled: NO
+CCFile::copyFile fileName is [2017-07-07_00,52,55.450817]-CCIOReporter-001.xml, source path:/var/log/CoreCapture/<*>/OneStats//[2017-07-07_00,52,55.450817]-CCIOReporter-001.xml, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-07_00,52,54.449889]=AuthFail:sts:5_rsn:0/OneStats//[2017-07-07_00,52,55.450817]-CCIOReporter-001.xml
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+Captive: [CNInfoNetworkActive:1748] en0: SSID 'CalVisitor' making interface primary (cache indicates network not captive)
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+(DiskStore.Normal:2382) 20cb04f 1.000086
+<*> deny network-outbound /private/var/run/mDNSResponder
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AppleCamIn::systemWakeCall - messageType = <*>
+[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (0x01)
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+2017-07-07 01:47:40.090 GoogleSoftwareUpdateAgent[37644/0x7000002a0000] [lvl=2] -[KSOutOfProcessFetcher beginFetchWithDelegate:] KSOutOfProcessFetcher start fetch from URL: "https://<*>/service/update2?cup2hreq=c30943ccd5e0a03e93b6be3e2b7e2127989f08f1bde99263ffee091de8b8bc39&cup2key=7:1039900771"
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+AppleCamIn::systemWakeCall - messageType = <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AppleCamIn::systemWakeCall - messageType = <*>
+<*> deny network-outbound /private/var/run/mDNSResponder
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+Thermal pressure state: <*> Memory pressure state: 0
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: leaveModulePoweredForOffloads: Wi-Fi will stay on.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+RTC: PowerByCalendarDate setting ignored
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Wake - Full Wake/ Dark Wake / Maintenance wake
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+AppleCamIn::wakeEventHandlerThread
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Wake - Full Wake/ Dark Wake / Maintenance wake
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> IOPMPowerSource Information: <*> SleepType: Normal Sleep, 'ExternalConnected': Yes, 'TimeRemaining': 0,
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: setup_keepalive: Local port: <*> Remote port: <*>
+AppleCamIn::wakeEventHandlerThread
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Location icon should now be in state <*>
+<*> deny network-outbound /private/var/run/mDNSResponder
+AirPort: Link Down on awdl0. Reason 1 (Unspecified).
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+AirPort: Link Up on <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+<*> deny network-outbound /private/var/run/mDNSResponder
+AppleCamIn::wakeEventHandlerThread
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> AirPort_Brcm43xx::syncPowerState: WWEN[enabled]
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AppleThunderboltNHIType2::prePCIWake - power up complete - took <*> us
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+setting hostname to <*>
+CCDataTap::profileRemoved, Owner: <*>, Name: <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+Thermal pressure state: <*> Memory pressure state: 0
+AppleThunderboltNHIType2::prePCIWake - power up complete - took <*> us
+setting hostname to <*>
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+QQ(10018) deny mach-lookup <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from <*> to <*>
+Thermal pressure state: <*> Memory pressure state: 0
+-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) <*> <*> +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319)
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AppleCamIn::systemWakeCall - messageType = <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AirPort: Link Up on <*>
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: setup_keepalive: Seq: <*> Ack: <*> Win size: 4096
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+RTC: Maintenance 2017/7/7 17:31:21, sleep 2017/7/7 17:18:49
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+RTC: PowerByCalendarDate setting ignored
+############################## _getSysMsgList
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+en0: channel changed to <*>
+Unrecognized XSSimpleTypeDefinition: OneOff
+DB Path: /Users/xpc/Library/Containers/<*>/Data/Documents/contents/916639562/QQ.db
+Could not get event name for stream/token: <*>/4505: 132: Request for stale data
+<*> <*> <*> [lvl=2] KSHelperReceiveAllData() KSHelperTool read 1926 bytes from stdin.
+2017-07-07 10:54:41.875 GoogleSoftwareUpdateAgent[37924/0x7000002a0000] [lvl=2] -[KSUpdateCheckAction performAction] KSUpdateCheckAction starting update check for ticket(s): {( <KSTicket:0x100365950 productID=<*> version=<*> xc=<KSPathExistenceChecker:0x10036e950 path=/Applications/Google Chrome.app> serverType=Omaha url=https://<*>/service/update2 creationDate=2017-02-18 15:41:18 tagPath=/Applications/Google Chrome.app/Contents/Info.plist tagKey=KSChannelID brandPath=/Users/xpc/Library/Google/Google Chrome Brand.plist brandKey=KSBrandID versionPath=/Applications/Google Chrome.app/Contents/Info.plist versionKey=KSVersion cohort=1:1y5: cohortName=Stable ticketVersion=1 > )} Using server: <KSOmahaServer:0x100243f20 engine=<KSUpdateEngine:0x1007161b0> >
+Location icon should now be in state <*>
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+Error in CoreDragRemoveTrackingHandler: -1856
+Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices/<*>/Contents/MacOS/<*> error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/<*>
+<*> FigAgglomeratorSetObjectForKey signalled err=-16020 (kFigStringConformerError_ParamErr) (NULL key) at /Library/Caches/<*>/Sources/CoreMedia/<*>/Prototypes/LegibleOutput/FigAgglomerator.c line 92
+Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices/<*>/Contents/MacOS/<*> error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/<*>
+Location icon should now be in state <*>
+Service "<*>" tried to hijack endpoint "<*>" from owner: <*>
+Location icon should now be in state <*>
+ARPT: <*> IOPMPowerSource Information: <*> SleepType: Normal Sleep, 'ExternalConnected': Yes, 'TimeRemaining': 0,
+Session 101800 destroyed
+Error returned from iconservicesagent: (null)
+Error returned from iconservicesagent: (null)
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+Error returned from iconservicesagent: (null)
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+AppleCamIn::systemWakeCall - messageType = <*>
+TBT W (2): 0x0040 [x]
+AppleCamIn::handleWakeEvent_gated
+<*> parser:didStartElement:namespaceURI:qualifiedName:attributes:] Type not found in EWSItemType for ExchangePersonIdGuid (t:ExchangePersonIdGuid)
+<IMMacNotificationCenterManager: <*> NC Disabled: NO
+in6_unlink_ifa: IPv6 address <*> has no prefix
+ARPT: <*> framerdy 0x0 bmccmd <*> framecnt 1024
+Received Capture Event
+CCFile::copyFile fileName is [2017-07-07_12,24,25.108710]-io80211Family-007.pcapng, source path:/var/log/CoreCapture/<*>/IO80211AWDLPeerManager//[2017-07-07_12,24,25.108710]-io80211Family-007.pcapng, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-07_12,24,29.298901]=AuthFail:sts:5_rsn:0/IO80211AWDLPeerManager//[2017-07-07_12,24,25.108710]-io80211Family-007.pcapng
+ARPT: <*> AQM agg params 0xfc0 maxlen hi/lo 0x0 0xffff minlen 0x0 adjlen 0x0
+CCFile::captureLog
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+CCFile::captureLog
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[enable]
+TBT W (2): 0x0040 [x]
+ARPT: <*> ARPT: Wake Reason: Wake on Scan offload
+AppleCamIn::handleWakeEvent_gated
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL
+CCIOReporterFormatter::addRegistryChildToChannelDictionary streams 7
+doSaveChannels@286: Will write to: <*> - <*>
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+CCIOReporterFormatter::addRegistryChildToChannelDictionary streams 7
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+-[NETClientConnection evaluateCrazyIvan46] CI46 - Perform CrazyIvan46! <*> <*> <*>:80
+<*> deny network-outbound /private/var/run/mDNSResponder
+Bluetooth -- LE is supported - Disable LE meta event
+-[NETClientConnection effectiveBundleID] using process name <*> as bundle ID (this is expected for daemons without bundle ID
+CCFile::captureLog
+Received Capture Event
+CCFile::captureLog
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+ARPT: <*> framerdy 0x0 bmccmd <*> framecnt 1024
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+CCFile::copyFile fileName is [2017-07-07_13,40,37.052249]-io80211Family-031.pcapng, source path:/var/log/CoreCapture/<*>/IO80211AWDLPeerManager//[2017-07-07_13,40,37.052249]-io80211Family-031.pcapng, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-07_13,40,37.192896]=AuthFail:sts:5_rsn:0/IO80211AWDLPeerManager//[2017-07-07_13,40,37.052249]-io80211Family-031.pcapng
+CCIOReporterFormatter::refreshSubscriptionsFromStreamRegistry clearing out any previous subscriptions
+doSaveChannels@286: Will write to: <*> - <*>
+nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from <*> to <*>
+############################## _getSysMsgList
+TBT W (2): 0x0040 [x]
+nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from <*> to <*>
+ARPT: <*> AQM agg params 0xfc0 maxlen hi/lo 0x0 0xffff minlen 0x0 adjlen 0x0
+-[NETClientConnection effectiveBundleID] using process name <*> as bundle ID (this is expected for daemons without bundle ID
+Captive: CNPluginHandler en0: <*>
+network changed: <*> <*> DNS! Proxy SMB
+ARPT: <*> AQM agg params 0xfc0 maxlen hi/lo 0x0 0xffff minlen 0x0 adjlen 0x0
+CCFile::captureLog
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+ARPT: <*> framerdy 0x0 bmccmd <*> framecnt 1024
+ARPT: 770802.879782: wlc_dump_aggfifo:
+Received Capture Event
+CCFile::captureLog
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Wake - Full Wake/ Dark Wake / Maintenance wake
+Saw change in network reachability <*>
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+-[NETClientConnection effectiveBundleID] using process name <*> as bundle ID (this is expected for daemons without bundle ID
+AppleThunderboltNHIType2::prePCIWake - power up complete - took <*> us
+AppleCamIn::handleWakeEvent_gated
+<*> deny network-outbound /private/var/run/mDNSResponder
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+SecOSStatusWith error:[-50] Error Domain=NSOSStatusErrorDomain Code=-50 "query missing class name" (paramErr: error in user parameter list) UserInfo={NSDescription=query missing class name}
+Service "<*>" tried to hijack endpoint "<*>" from owner: <*>
+ASL Sender Statistics
+in6_unlink_ifa: IPv6 address <*> has no prefix
+ARPT: <*> wl0: setup_keepalive: interval <*> retry_interval 30, retry_count 10
+ASL Sender Statistics
+Previous sleep cause: 5
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Wake - Full Wake/ Dark Wake / Maintenance wake
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+<*> deny network-outbound /private/var/run/mDNSResponder
+<*> deny network-outbound /private/var/run/mDNSResponder
+AirPort: Link Down on awdl0. Reason 1 (Unspecified).
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+ASL Sender Statistics
+ARPT: <*> IOPMPowerSource Information: onSleep, SleepType: Normal Sleep, 'ExternalConnected': <*> 'TimeRemaining': <*>
+AppleCamIn::wakeEventHandlerThread
+en0: channel changed to <*>
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+Setting BTCoex Config: enable_2G:1, profile_2g:0, enable_5G:1, profile_5G:0
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+Unable to start NetBIOS name service:
+-[NETClientConnection evaluateCrazyIvan46] CI46 - Perform CrazyIvan46! <*> <*> <*>:80
+ARPT: <*> wl0: Roamed or switched channel, reason <*> bssid <*> last RSSI <*>
+Captive: CNPluginHandler en0: <*>
+en0: BSSID changed to <*>
+AppleCamIn::handleWakeEvent_gated
+PBRequester failed with Error Error Domain=NSURLErrorDomain Code=-1009 "The Internet connection appears to be offline." <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1009 "The Internet connection appears to be offline." <*> <*> _kCFStreamErrorCodeKey=8, _kCFStreamErrorDomainKey=12, NSLocalizedDescription=The Internet connection appears to be offline.}}, <*> <*> _kCFStreamErrorDomainKey=12, _kCFStreamErrorCodeKey=8, NSLocalizedDescription=The Internet connection appears to be offline.}
+CCFile::copyFile fileName is [2017-07-07_16,24,11.442212]-AirPortBrcm4360_Logs-001.txt, source path:/var/log/CoreCapture/<*>/DriverLogs//[2017-07-07_16,24,11.442212]-AirPortBrcm4360_Logs-001.txt, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-07_16,24,11.124183]=AssocFail:sts:2_rsn:0/DriverLogs//[2017-07-07_16,24,11.442212]-AirPortBrcm4360_Logs-001.txt
+CCIOReporterFormatter::refreshSubscriptionsFromStreamRegistry clearing out any previous subscriptions
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+CCIOReporterFormatter::refreshSubscriptionsFromStreamRegistry clearing out any previous subscriptions
+Received Capture Event
+-[NETClientConnection effectiveBundleID] using process name <*> as bundle ID (this is expected for daemons without bundle ID
+############################## _getSysMsgList
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+CGXDisplayDidWakeNotification <*> posting kCGSDisplayDidWake
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+Location icon should now be in state <*>
+Session 102106 destroyed
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+KeychainGetICDPStatus: keychain: -25300
+Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices/<*>/Contents/MacOS/<*> error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/<*>
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+Sandbox: QuickLookSatelli(38418) deny(1) mach-lookup <*>
+nw_path_evaluator_start_helper_connection net_helper_path_evaluation_start failed, dumping backtrace: [x86_64] <*> 0 libsystem_network.dylib 0x00007fff92fabde9 __nw_create_backtrace_string + 123 1 libsystem_network.dylib 0x00007fff92fc289f nw_path_evaluator_start_helper_connection + 196 2 libdispatch.dylib 0x00007fff980fa93d _dispatch_call_block_and_release + 12 3 libdispatch.dylib 0x00007fff980ef40b _dispatch_client_callout + 8 4 libdispatch.dylib 0x00007fff980f403b _dispatch_queue_drain + 754 5 libdispatch.dylib 0x00007fff980fa707 _dispatch_queue_invoke + 549 6 libdispatch.dylib 0x00007fff980f2d53 _dispatch_root_queue_drain + 538 7 libdispatch.dylib 0x00007fff980f2b00 _dispatch_worker_thread3 + 91 8 libsystem_pthread.dylib 0x00007fff8ebc44de _pthread_wqthread + 1129 9 libsystem_pthread.dylib 0x00007fff8ebc2341 start_wqthread + 13
+KeychainGetICDPStatus: status: off
+CoreAnimation: warning, deleted thread with uncommitted CATransaction; set CA_DEBUG_TRANSACTIONS=1 in environment to log backtraces.
+RTC: PowerByCalendarDate setting ignored
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder
+AppleCamIn::systemWakeCall - messageType = <*>
+en0: channel changed to <*>
+[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (0x01)
+Saw change in network reachability <*>
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+en0::IO80211Interface::postMessage bssid changed
+Previous sleep cause: 5
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+IO80211AWDLPeerManager::setAwdlSuspendedMode() Suspending AWDL, enterQuietMode(true)
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+IO80211AWDLPeerManager::setAwdlSuspendedMode() Suspending AWDL, enterQuietMode(true)
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*> parser:didStartElement:namespaceURI:qualifiedName:attributes:] Type not found in EWSItemType for ExchangePersonIdGuid (t:ExchangePersonIdGuid)
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+ARPT: <*> wl0: wl_update_tcpkeep_seq: Updated seq/ack/win from UserClient Seq <*> Ack <*> Win size <*>
+<*> : BTLE scanner Powered On
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.
+AppleCamIn::systemWakeCall - messageType = <*>
+dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+AppleCamIn::handleWakeEvent_gated
+-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) <*> <*> +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319)
+full wake promotion (reason 1) 374 ms
+[<*>] [Refusing to parse response to PROPPATCH because of content-type: [text/html; charset=UTF-8].]
+securityd_xpc_dictionary_handler cloudd[326] copy_matching Error Domain=NSOSStatusErrorDomain Code=-50 "query missing class name" (paramErr: error in user parameter list) UserInfo={NSDescription=query missing class name}
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+Error returned from iconservicesagent: (null)
+securityd_xpc_dictionary_handler cloudd[326] copy_matching Error Domain=NSOSStatusErrorDomain Code=-50 "query missing class name" (paramErr: error in user parameter list) UserInfo={NSDescription=query missing class name}
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>
+NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>
+NSURLSession/NSURLConnection HTTP load failed (kCFStreamErrorDomainSSL, -9806)
+[QL] No sandbox token for request <QLThumbnailRequest vmware-usbarb-25037.log>, it will probably fail
+schedule invalidation <DYTransport 0x7f89e8c00520, error: lost transport connection (31)>
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+KeychainGetICDPStatus: keychain: -25300
+Thermal pressure state: <*> Memory pressure state: 0
+KeychainGetICDPStatus: status: off
+Error returned from iconservicesagent: (null)
+jemmytest
+KeychainGetICDPStatus: keychain: -25300
+Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices/<*>/Contents/MacOS/<*> error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/<*>
+[21:22:43.147] mv_LowLevelCheckIfVideoPlayableUsingDecoder signalled err=-12956 (kFigMediaValidatorError_VideoCodecNotSupported) (video codec 1) at line 1921
+<<<< MediaValidator >>>> mv_LookupCodecSupport: Unrecognized codec 1
+<<<< MediaValidator >>>> mv_ValidateRFC4281CodecId: Unrecognized codec 1.(null). Failed codec specific check.
+CoreAnimation: timed out fence 5fe83
+KeychainGetICDPStatus: keychain: -25300
+tcp_connection_tls_session_error_callback_imp <*> __tcp_connection_tls_session_callback_write_block_invoke.434 error 22
+KeychainGetICDPStatus: keychain: -25300
+Failed to connect <*> outlet from <*> to <*> missing setter or instance variable
+Location icon should now be in state <*>
+<*> <*> | I | VoipWrapper | DAVEngineImpl.cpp:1400:Close | close video chat. llFriendUIN = <*>
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+Bluetooth -- LE is supported - Disable LE meta event
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+IOPMrootDomain: idle cancel, state 1
+21:58:33.765 ERROR: 177: timed out after 15.000s (0 0); mMajorChangePending=0
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Wake - Full Wake/ Dark Wake / Maintenance wake
+button report: 0x8002be0
+<*> : BTLE scanner Powered On
+-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) <*> <*> +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319)
+button report: 0x8002be0
+ARPT: <*> wl0: setup_keepalive: interval <*> retry_interval 30, retry_count 10
+ARPT: <*> wl0: setup_keepalive: Local port: <*> Remote port: <*>
+ARPT: <*> IOPMPowerSource Information: onSleep, SleepType: Normal Sleep, 'ExternalConnected': <*> 'TimeRemaining': <*>
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+ARPT: <*> wl0: leaveModulePoweredForOffloads: Wi-Fi will stay on.
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[enable]
+en0::IO80211Interface::postMessage bssid changed
+in6_unlink_ifa: IPv6 address <*> has no prefix
+-[NETClientConnection evaluateCrazyIvan46] CI46 - Perform CrazyIvan46! <*> <*> <*>:80
+__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[enable]
+AppleThunderboltNHIType2::waitForOk2Go2Sx - intel_rp = 1 dlla_reporting_supported = 0
+USBMSC Identifier (non-unique): 000000000820 0x5ac 0x8406 0x820, 3
+efi pagecount 72
+AirPort: Link Down on en0. Reason 8 (Disassociated because station leaving).
+mDNS_RegisterInterface: Frequent transitions for interface <*> <*>
+ARPT: 784486.498066: wlc_dump_aggfifo:
+CCFile::captureLogRun() Exiting CCFile::captureLogRun
+CCIOReporterFormatter::refreshSubscriptionsFromStreamRegistry clearing out any previous subscriptions
+Previous sleep cause: 5
+**** [BroadcomBluetoothHostControllerUSBTransport][start] -- Completed (matched on Device) -- <*> ****
+nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from <*> to <*>
+en0: Supported channels 1 2 3 4 5 6 7 8 9 10 11 12 13 36 40 44 48 52 56 60 64 100 104 108 112 116 120 124 128 132 136 140 144 149 153 157 161 165
+nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from <*> to <*>
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>
+CCFile::copyFile fileName is [2017-07-08_02,32,47.528554]-CCIOReporter-003.xml, source path:/var/log/CoreCapture/<*>/OneStats//[2017-07-08_02,32,47.528554]-CCIOReporter-003.xml, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-08_02,32,46.517498]=AssocFail:sts:2_rsn:0/OneStats//[2017-07-08_02,32,47.528554]-CCIOReporter-003.xml
+did discard act 12083 inact 17640 purgeable 20264 spec 28635 cleaned 0
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+en0::IO80211Interface::postMessage bssid changed
+CCDataTap::profileRemoved, Owner: <*>, Name: <*>
+ARPT: <*> wl0: Roamed or switched channel, reason <*> bssid <*> last RSSI <*>
+DB Error: 1 "no such table: <*>
+AirPort: Link Down on en0. Reason 8 (Disassociated because station leaving).
+IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0
+**** [BroadcomBluetoothHostControllerUSBTransport][start] -- Completed (matched on Device) -- <*> ****
+-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+sigio_handler: sigio_handler_active != <*>
+Wake reason: ARPT (Network)
+Host controller terminated
+[HID] [MT] AppleActuatorHIDEventDriver::start entered
+USBMSC Identifier (non-unique): 000000000820 0x5ac 0x8406 0x820, 3
+Captive: CNPluginHandler en0: <*>
+Captive: CNPluginHandler en0: <*>
+hibernate_setup(0) took <*> ms
+in6_unlink_ifa: IPv6 address <*> has no prefix
+__42-[NETClientConnection evaluateCrazyIvan46]_block_invoke CI46 - Hit by torpedo! <*> <*> <*>
+Setting BTCoex Config: enable_2G:1, profile_2g:0, enable_5G:1, profile_5G:0
+button report: 0x8002bdf
+FA||Url||taskID[2019353853] dealloc
+[BluetoothHIDDeviceController]ERROR: Could not find the disconnected object
+Captive: CNPluginHandler en0: <*>
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+**** [IOBluetoothHostControllerUSBTransport][start] -- completed -- result = TRUE -- <*> ****
+tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route
+ARPT: <*> AirPort_Brcm43xx::syncPowerState: WWEN[enabled]
+AppleCamIn::systemWakeCall - messageType = <*>
+hibernate_machine_init reading
+AppleCamIn::systemWakeCall - messageType = <*>
+AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+[BluetoothHIDDeviceController]ERROR: Could not find the disconnected object
+setting hostname to <*>
+hibernate image path: /var/vm/sleepimage
+efi pagecount 72
+AppleCamIn::systemWakeCall - messageType = <*>
+hibernate_teardown_pmap_structs done: last_valid_compact_indx <*>
+Unrecognized XSSimpleTypeDefinition: OneOff
+vm_compressor_fastwake_warmup completed - took 12461 msecs
+CCFile::captureLog Received Capture notice id: <*> reason = <*>
+CCFile::copyFile fileName is [2017-07-08_05,55,23.694116]-io80211Family-002.pcapng, source path:/var/log/CoreCapture/<*>/IO80211AWDLPeerManager//[2017-07-08_05,55,23.694116]-io80211Family-002.pcapng, dest path:/Library/Logs/CrashReporter/CoreCapture/<*>/[2017-07-08_05,56,40.163377]=AssocFail:sts:2_rsn:0/IO80211AWDLPeerManager//[2017-07-08_05,55,23.694116]-io80211Family-002.pcapng
+Captive: CNPluginHandler en0: <*>
+jemmytest
+[Accounts] Current connection, <NSXPCConnection: <*> connection from pid <*> doesn't have account access.
+securityd_xpc_dictionary_handler cloudd[326] copy_matching Error Domain=NSOSStatusErrorDomain Code=-50 "query missing class name" (paramErr: error in user parameter list) UserInfo={NSDescription=query missing class name}
+send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.
+Unable to simultaneously satisfy constraints: ( "<NSAutoresizingMaskLayoutConstraint:0x7f9d574e5370 h=-&- v=-&- V:[NSScrollView:0x7f9d64abe480]-(11)-| (Names: '|':NSView:0x7f9d6a9cc340 )>", "<NSAutoresizingMaskLayoutConstraint:0x7f9d7561a270 h=-&- v=-&- V:|-(45)-[NSScrollView:0x7f9d64abe480] (Names: '|':NSView:0x7f9d6a9cc340 )>", "<NSAutoresizingMaskLayoutConstraint:0x7f9d6aa2cf10 h=-&- v=--& V:[NSView:0x7f9d53160e30(0)]>", "<NSAutoresizingMaskLayoutConstraint:0x7f9d75652870 h=-&- v=-&- V:|-(0)-[NSView:0x7f9d6a9cc340] (Names: '|':NSView:0x7f9d53160e30 )>", "<NSAutoresizingMaskLayoutConstraint:0x7f9d77ef8f50 h=-&- v=-&- V:[NSView:0x7f9d6a9cc340]-(0)-| (Names: '|':NSView:0x7f9d53160e30 )>" ) Will attempt to recover by breaking constraint <NSAutoresizingMaskLayoutConstraint:0x7f9d7561a270 h=-&- v=-&- V:|-(45)-[NSScrollView:0x7f9d64abe480] (Names: '|':NSView:0x7f9d6a9cc340 )> Set the NSUserDefault NSConstraintBasedLayoutVisualizeMutuallyExclusiveConstraints to YES to have -[NSWindow visualizeConstraints:] automatically called when this happens. And/or, break on objc_exception_throw to catch this in the debugger.
+Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices/<*>/Contents/MacOS/<*> error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/<*>
+2017-07-08 06:26:32.364 GoogleSoftwareUpdateAgent[39159/0x7000002a0000] [lvl=2] -[KSAgentApp(KeystoneDelegate) updateEngineFinishedWithErrors:] Keystone finished: errors=0
+2017-07-08 06:26:32.365 GoogleSoftwareUpdateAgent[39159/0x7000002a0000] [lvl=2] -[KSAgentApp(KeystoneThread) runKeystonesInThreadWithArg:] About to run checks for any other apps.
+ARPT: <*> wl0: leaveModulePoweredForOffloads: Wi-Fi will stay on.
+Arranged view frame: {{0, 0}, {260, 877}}
+[<*>] [Refusing to parse response to PROPPATCH because of content-type: [text/html; charset=UTF-8].]
+IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>
+CCProfileMonitor::setStreamEventHandler
+Location icon should now be in state <*>
+Telling CSI to go low power.
+ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep
+-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) <*> <*> +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319)
+SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain=<*> Code=1035 "Account identity not set" UserInfo={NSDescription=Account identity not set}
+Bluetooth -- LE is supported - Disable LE meta event
+ARPT: <*> wl0: MDNS: IPV6 Addr: <*>
+USBMSC Identifier (non-unique): 000000000820 0x5ac 0x8406 0x820, 3
+AppleCamIn::systemWakeCall - messageType = <*>
+Wake reason: RTC (Alarm)
+AppleCamIn::wakeEventHandlerThread

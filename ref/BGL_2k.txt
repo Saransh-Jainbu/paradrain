@@ -1,0 +1,2000 @@
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+CE sym <*> at <*> mask <*>
+ciod: failed to read message prefix on control stream (CioStream socket to <*>
+ciod: failed to read message prefix on control stream (CioStream socket to <*>
+CE sym <*> at <*> mask <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+force load/store alignment...............0
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+generating <*>
+generating <*>
+ciod: cpu 0 at treeaddr 438 sent unrecognized message 0xffffffff
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+ciod: LOGIN <*> failed: No such file or directory
+generating <*>
+generating <*>
+CE sym <*> at <*> mask <*>
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+CE sym <*> at <*> mask <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+CE sym <*> at <*> mask <*>
+generating <*>
+generating <*>
+CE sym <*> at <*> mask <*>
+generating <*>
+generating <*>
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+data TLB error interrupt
+CE sym <*> at <*> mask <*>
+ciod: Message code 0 is not 51 or 4294967295
+data storage interrupt
+data storage interrupt
+data storage interrupt
+data storage interrupt
+data storage interrupt
+data storage interrupt
+data storage interrupt
+data storage interrupt
+instruction address: <*>
+instruction address: <*>
+instruction address: <*>
+instruction address: <*>
+instruction address: <*>
+instruction address: <*>
+instruction address: <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+data storage interrupt
+data storage interrupt
+data storage interrupt
+data storage interrupt
+data storage interrupt
+data storage interrupt
+data storage interrupt
+data storage interrupt
+instruction address: <*>
+instruction address: <*>
+instruction address: <*>
+instruction address: <*>
+instruction address: <*>
+instruction address: <*>
+instruction address: <*>
+instruction address: <*>
+data storage interrupt
+instruction address: <*>
+instruction address: <*>
+data address: 0x00000002
+data address: 0x00000002
+machine check: i-fetch......................0
+machine check: i-fetch......................0
+program interrupt: <*> <*>
+data storage interrupt
+data storage interrupt
+data storage interrupt
+data storage interrupt
+data storage interrupt
+instruction address: <*>
+data storage interrupt
+instruction address: <*>
+data storage interrupt
+data address: 0x00000002
+data storage interrupt
+data address: 0x00000002
+data address: 0x00000002
+data storage interrupt
+data address: 0x00000002
+machine check: i-fetch......................0
+data storage interrupt
+data storage interrupt
+data storage interrupt
+data storage interrupt
+data address: 0x00000002
+instruction address: <*>
+exception syndrome register: <*>
+exception syndrome register: <*>
+exception syndrome register: <*>
+exception syndrome register: <*>
+program interrupt: <*> <*>
+program interrupt: <*> <*>
+data address: 0x00000002
+exception syndrome register: <*>
+machine check: i-fetch......................0
+data store interrupt caused by <*>
+machine check: i-fetch......................0
+data store interrupt caused by <*>
+program interrupt: <*> <*>
+program interrupt: <*> <*>
+program interrupt: <*> <*>
+program interrupt: <*> <*>
+program interrupt: <*> <*>
+program interrupt: <*> <*>
+store operation.............................1
+store operation.............................1
+machine state register: 0x00002000
+data store interrupt caused by <*>
+problem state (0=sup,1=usr).......0
+data store interrupt caused by <*>
+data store interrupt caused by <*>
+floating point instr. enabled.....1
+floating point instr. enabled.....1
+floating point instr. enabled.....1
+auxiliary processor.........................0
+machine check enable..............0
+machine check enable..............0
+floating pt ex mode <*> enable......0
+program interrupt: <*> <*>
+debug interrupt enable............0
+floating pt ex mode <*> enable......0
+byte ordering exception.....................0
+byte ordering exception.....................0
+data address space................0
+data address space................0
+program interrupt: <*> <*>
+core configuration register: 0x00002000
+program interrupt: <*> <*>
+program interrupt: fp cr update.............0
+guaranteed <*> cache block <*>
+guaranteed <*> cache block <*>
+program interrupt: fp cr field .............0
+program interrupt: fp cr field .............0
+program interrupt: fp cr field .............0
+guaranteed <*> cache block <*>
+program interrupt: fp cr field .............0
+force load/store alignment...............0
+icache prefetch <*>
+machine state register: 0x00002000
+machine state register: 0x00002000
+icache prefetch <*>
+icache prefetch <*>
+machine state register: 0x00002000
+wait state enable.................0
+critical input interrupt enable...0
+problem state (0=sup,1=usr).......0
+problem state (0=sup,1=usr).......0
+floating point instr. enabled.....1
+special purpose registers:
+lr:00004ed0 cr:28244842 xer:20000002 ctr:00086000
+rts internal error
+floating pt ex mode <*> enable......0
+floating pt ex mode <*> enable......0
+debug wait enable.................0
+floating pt ex mode <*> enable......0
+instruction address space.........0
+data address space................0
+data address space................0
+data address space................0
+core configuration register: 0x00002000
+core configuration register: 0x00002000
+core configuration register: 0x00002000
+core configuration register: 0x00002000
+core configuration register: 0x00002000
+core configuration register: 0x00002000
+disable store gathering..................0
+disable store gathering..................0
+disable store gathering..................0
+generating <*>
+total of <*> ddr error(s) detected and corrected
+generating <*>
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+generating <*>
+generating <*>
+generating <*>
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+generating <*>
+instruction cache parity error corrected
+instruction cache parity error corrected
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+ciod: failed to read message prefix on control stream (CioStream socket to <*>
+instruction cache parity error corrected
+generating <*>
+CE sym <*> at <*> mask <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+ciod: Error creating node map from file <*> <*> <*> <*>
+CE sym <*> at <*> mask <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+instruction cache parity error corrected
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+instruction cache parity error corrected
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+CE sym <*> at <*> mask <*>
+instruction cache parity error corrected
+generating <*>
+program interrupt
+generating <*>
+program interrupt: <*> <*>
+program interrupt: <*> <*>
+program interrupt: <*> <*>
+data store interrupt caused by <*>
+data store interrupt caused by <*>
+data store interrupt caused by <*>
+auxiliary processor.........................0
+auxiliary processor.........................0
+auxiliary processor.........................0
+program interrupt: <*> <*>
+program interrupt: <*> <*>
+program interrupt: <*> <*>
+generating <*>
+program interrupt
+program interrupt
+instruction address: <*>
+exception syndrome register: <*>
+program interrupt: <*> <*>
+program interrupt: <*> <*>
+data store interrupt caused by <*>
+data store interrupt caused by <*>
+auxiliary processor.........................0
+CE sym <*> at <*> mask <*>
+Node card is not fully functional
+CE sym <*> at <*> mask <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+CE sym <*> at <*> mask <*>
+ciod: Error creating node map from file <*> <*> <*> <*>
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+Ido chip status changed: <*> <*> <*> t=4 status=M <*> <*> <*> <*> PDT 2005
+Can not get assembly information for node card
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+ciod: Missing or invalid fields on line 1 of node map file <*>
+<*> torus receiver <*> input pipe error(s) (dcr <*> detected and corrected
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+Node card is not fully functional
+ciod: duplicate canonical-rank 31 to logical-rank 0 mapping at line 3 of node map file /p/gb2/pakin1/sweep3d-5x5x400-10mk-3mmi-1024pes-sweep/sweep.map
+ciod: Error creating node map from file <*> <*> <*> <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+CE sym <*> at <*> mask <*>
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+rts panic! - stopping execution
+rts panic! - stopping execution
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+total of <*> ddr error(s) detected and corrected
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+CE sym <*> at <*> mask <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+ciod: Error creating node map from file /home/pakin1/sweep3d-2.2b/results/random1-8x32x32x2.map: Permission denied
+ciod: Z coordinate 32 exceeds physical dimension 32 at line 33 of node map file /p/gb2/pakin1/contention-32768cpes-torus/xyzt-1x1x32768x1.map
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+rts: kernel terminated for reason 1001rts: bad message header: invalid cpu, type=42315, cpu=105, index=1207960804, total=2691015
+debug wait enable.................0
+generating <*>
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+total of <*> ddr error(s) detected and corrected
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+<*> floating point alignment exceptions
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+total of <*> ddr error(s) detected and corrected
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+generating <*>
+generating <*>
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+<*> floating point alignment exceptions
+generating <*>
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+CE sym <*> at <*> mask <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+generating <*>
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+New ido chip inserted into the database: <*> <*> <*> <*>
+New ido chip inserted into the database: <*> <*> <*> <*>
+NodeCard is not fully functional
+Node card status: ALERT 0, ALERT 1, ALERT 2, ALERT 3 is (are) active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is not asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD is asserted. PGOOD error latch is clear. MPGOOD is OK. MPGOOD error latch is clear. The 2.5 volt rail is OK. The 1.5 volt rail is OK.
+Node card VPD check: <*> node in processor card slot <*> do not match. VPD ecid <*> found <*>
+Can not get assembly information for node card
+New ido chip inserted into the database: <*> <*> <*> <*>
+Can not get assembly information for node card
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NOT OK. MPGOOD ERROR LATCH IS ACTIVE. The 2.5 volt rail is OK. The 1.5 volt rail is OK.
+Node card VPD check: <*> node in processor card slot <*> do not match. VPD ecid <*> found <*>
+Node card is not fully functional
+Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NOT OK. MPGOOD ERROR LATCH IS ACTIVE. The 2.5 volt rail is OK. The 1.5 volt rail is OK.
+Ido chip status changed: <*> <*> <*> t=4 status=M <*> <*> <*> <*> PDT 2005
+Ido chip status changed: <*> <*> v=13 <*> status=M <*> <*> <*> <*> PDT 2005
+CE sym <*> at <*> mask <*>
+PrepareForService shutting down NodeCard(mLctn(R25-M1-N2), mCardSernum(203231503833343000000000594c31304b34333431303158), mLp(FF:F2:9F:16:CF:0F:00:0D:60:E9:30:F0), mIp(10.2.2.80), mType(4)) as part of Service Action 310
+Ido chip status changed: <*> <*> v=13 <*> status=M <*> <*> <*> <*> PDT 2005
+Can not get assembly information for node card
+Can not get assembly information for node card
+Node card is not fully functional
+Can not get assembly information for node card
+Node card is not fully functional
+Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NOT OK. MPGOOD ERROR LATCH IS ACTIVE. The 2.5 volt rail is OK. The 1.5 volt rail is OK.
+rts tree/torus link training failed: wanted: B C X+ X- Y+ Y- Z+ Z- got: B C X- Y- Z+ Z-
+CE sym <*> at <*> mask <*>
+<*> tree receiver 2 in re-synch state event(s) (dcr 0x019a) detected
+total of <*> ddr error(s) detected and corrected
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: LOGIN <*> failed: No such file or directory
+ciod: LOGIN <*> failed: No such file or directory
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <*> Link has been severed
+ciod: Missing or invalid fields on line 1 of node map file <*>
+rts: kernel terminated for reason <*>
+rts: kernel terminated for reason <*>
+CE sym <*> at <*> mask <*>
+total of <*> ddr error(s) detected and corrected
+ciod: LOGIN <*> failed: No such file or directory
+ciod: generated <*> core files for program <*>
+ciod: generated <*> core files for program <*>
+ciod: generated <*> core files for program <*>
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+ciod: generated <*> core files for program <*>
+ciod: generated <*> core files for program <*>
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+ciod: LOGIN <*> failed: No such file or directory
+ciod: generated <*> core files for program <*>
+ciod: generated <*> core files for program <*>
+ciod: generated <*> core files for program <*>
+ciod: generated <*> core files for program <*>
+ciod: generated <*> core files for program <*>
+ciod: generated <*> core files for program <*>
+ciod: LOGIN <*> failed: No such file or directory
+ciod: generated <*> core files for program <*>
+ciod: generated <*> core files for program <*>
+total of <*> ddr error(s) detected and corrected
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+<*> double-hummer alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> double-hummer alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> double-hummer alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+CE sym <*> at <*> mask <*>
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+CE sym <*> at <*> mask <*>
+Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NOT OK. MPGOOD ERROR LATCH IS ACTIVE. The 2.5 volt rail is OK. The 1.5 volt rail is OK.
+CE sym <*> at <*> mask <*>
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+<*> double-hummer alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+NFS Mount failed on <*> slept 15 seconds, retrying (1)
+NFS Mount failed on <*> slept 15 seconds, retrying (1)
+CE sym <*> at <*> mask <*>
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+ciod: generated <*> core files for program <*>
+CE sym <*> at <*> mask <*>
+Lustre mount FAILED : <*> : point /p/gb1
+Lustre mount FAILED : <*> : point /p/gb1
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+ciod: LOGIN <*> failed: No such file or directory
+Lustre mount FAILED : <*> : point /p/gb1
+Lustre mount FAILED : <*> : point /p/gb1
+Lustre mount FAILED : <*> : point /p/gb1
+Node card VPD check: <*> node in processor card slot <*> do not match. VPD ecid <*> found <*>
+<*> torus receiver <*> input pipe error(s) (dcr <*> detected and corrected
+ciod: LOGIN <*> failed: No such file or directory
+Lustre mount FAILED : <*> : point /p/gb1
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+Lustre mount FAILED : <*> : point /p/gb1
+CE sym <*> at <*> mask <*>
+Lustre mount FAILED : <*> : point /p/gb1
+ciod: pollControlDescriptors: Detected the debugger died.
+ciod: In packet from node 91.0 (R62-M1-Nf-C:J03-U11), message code 2 is not 3 or 4294967295 (softheader=003b005b 00030000 00000001 00000000)
+<*> torus receiver <*> input pipe error(s) (dcr <*> detected and corrected
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+CE sym <*> at <*> mask <*>
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <*> Link has been severed
+suppressing further interrupts of same type
+ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <*> Link has been severed
+ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <*> Link has been severed
+total of <*> ddr error(s) detected and corrected
+Lustre mount FAILED : <*> : point /p/gb1
+ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <*> Link has been severed
+CE sym <*> at <*> mask <*>
+Ido chip status changed: <*> <*> v=13 <*> status=M <*> <*> <*> <*> PDT 2005
+Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NOT OK. MPGOOD ERROR LATCH IS ACTIVE. The 2.5 volt rail is OK. The 1.5 volt rail is OK.
+CE sym <*> at <*> mask <*>
+ciod: LOGIN <*> failed: No such file or directory
+ciod: LOGIN <*> failed: No such file or directory
+CE sym <*> at <*> mask <*>
+ciod: LOGIN <*> failed: No such file or directory
+Node card VPD check: <*> node in processor card slot <*> do not match. VPD ecid <*> found <*>
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+Node card VPD check: <*> node in processor card slot <*> do not match. VPD ecid <*> found <*>
+Node card VPD check: <*> node in processor card slot <*> do not match. VPD ecid <*> found <*>
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+idoproxydb hit ASSERT condition: ASSERT expression=0 Source file=idotransportmgr.cpp Source line=1043 Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+rts: bad message header: expecting type 57 instead of type 3 (softheader=00131db8 81aa0003 00000002 00000000) PSR0=00001f01 PSR1=00000000 PRXF=00000002 PIXF=00000007
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+ciod: LOGIN <*> failed: No such file or directory
+ciod: LOGIN <*> failed: No such file or directory
+ciod: LOGIN <*> failed: No such file or directory
+ciod: LOGIN <*> failed: No such file or directory
+ciod: LOGIN <*> failed: No such file or directory
+CE sym <*> at <*> mask <*>
+total of <*> ddr error(s) detected and corrected
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+CE sym <*> at <*> mask <*>
+total of <*> ddr error(s) detected and corrected
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <*> Link has been severed
+ciod: generated <*> core files for program <*>
+CE sym <*> at <*> mask <*>
+ciod: generated <*> core files for program <*>
+critical input interrupt (unit=0x0b <*> warning for torus <*> wire
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+ciod: Error loading <*> invalid or missing program image, Permission denied
+CE sym <*> at <*> mask <*>
+ciod: generated <*> core files for program <*>
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+ciod: Error loading <*> invalid or missing program image, Permission denied
+ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <*> Link has been severed
+total of <*> ddr error(s) detected and corrected
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+total of <*> ddr error(s) detected and corrected
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <*> Link has been severed
+CE sym <*> at <*> mask <*>
+ciod: Error loading <*> invalid or missing program image, Permission denied
+ciod: Error loading <*> invalid or missing program image, Permission denied
+ciod: Error loading <*> invalid or missing program image, Permission denied
+ciod: Error loading <*> invalid or missing program image, Permission denied
+ciod: Error loading <*> invalid or missing program image, Permission denied
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+CE sym <*> at <*> mask <*>
+suppressing further interrupts of same type
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+<*> tree receiver 2 in re-synch state event(s) (dcr 0x019a) detected
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+ciod: generated <*> core files for program <*>
+ciod: generated <*> core files for program <*>
+ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <*> Link has been severed
+data cache search parity error detected. attempting to correct
+data cache search parity error detected. attempting to correct
+data cache search parity error detected. attempting to correct
+data cache search parity error detected. attempting to correct
+data cache search parity error detected. attempting to correct
+data cache search parity error detected. attempting to correct
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+shutdown complete
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: Error loading <*> invalid or missing program image, Exec format error
+ciod: generated <*> core files for program <*>
+total of <*> ddr error(s) detected and corrected
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+critical input interrupt (unit=0x0b <*> warning for torus <*> wire
+<*> tree receiver 2 in re-synch state event(s) (dcr 0x019a) detected
+rts: kernel terminated for reason <*>
+Error receiving packet on tree network, expecting type 57 instead of type 3 <*> <*> 00000002 00000000) <*> PSR1=00000000 PRXF=00000002 PIXF=00000007
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+ciod: Error loading <*> invalid or missing program image, Permission denied
+CE sym <*> at <*> mask <*>
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+instruction cache parity error corrected
+CE sym <*> at <*> mask <*>
+ciod: Error loading <*> invalid or missing program image, Permission denied
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+iar <*> dear <*>
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> floating point alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> floating point alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> floating point alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> floating point alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> floating point alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> floating point alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+ciod: generated <*> core files for program <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> floating point alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+<*> floating point alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+CE sym <*> at <*> mask <*>
+instruction cache parity error corrected
+CE sym <*> at <*> mask <*>
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+instruction cache parity error corrected
+ciod: Error loading <*> invalid or missing program image, Permission denied
+ciod: Error loading <*> invalid or missing program image, Permission denied
+iar <*> dear <*>
+iar <*> dear <*>
+CE sym <*> at <*> mask <*>
+ciod: generated <*> core files for program <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> floating point alignment exceptions
+Error receiving packet on tree network, expecting type 57 instead of type 3 <*> <*> 00000002 00000000) <*> PSR1=00000000 PRXF=00000002 PIXF=00000007
+program interrupt: <*> <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> floating point alignment exceptions
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+CE sym <*> at <*> mask <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> torus receiver <*> input pipe error(s) (dcr <*> detected and corrected
+CE sym <*> at <*> mask <*>
+3 L3 EDRAM error(s) (dcr 0x0157) detected and corrected
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+CE sym <*> at <*> mask <*>
+rts: kernel terminated for reason <*>
+iar <*> dear <*>
+iar <*> dear <*>
+iar <*> dear <*>
+<*> floating point alignment exceptions
+ciod: generated <*> core files for program <*>
+<*> ddr errors(s) detected and corrected on rank 0, symbol <*> bit <*>
+CE sym <*> at <*> mask <*>
+rts: kernel terminated for reason <*>
+Error receiving packet on tree network, expecting type 57 instead of type 3 <*> <*> 00000002 00000000) <*> PSR1=00000000 PRXF=00000002 PIXF=00000007
+Error receiving packet on tree network, expecting type 57 instead of type 3 <*> <*> 00000002 00000000) <*> PSR1=00000000 PRXF=00000002 PIXF=00000007
+critical input interrupt (unit=0x0b <*> warning for <*> <*> wire, suppressing further interrupts of same type
+ciod: generated <*> core files for program <*>
+ciod: generated <*> core files for program <*>
+ciod: generated <*> core files for program <*>
+Node card VPD check: <*> node in processor card slot <*> do not match. VPD ecid <*> found <*>
+Node card VPD check: <*> node in processor card slot <*> do not match. VPD ecid <*> found <*>
+rts: kernel terminated for reason <*>
+Error receiving packet on tree network, expecting type 57 instead of type 3 <*> <*> 00000002 00000000) <*> PSR1=00000000 PRXF=00000002 PIXF=00000007
+ciod: Error loading <*> invalid or missing program image, Permission denied
+<*> torus sender z- retransmission error(s) (dcr 0x02f9) detected and corrected over <*> seconds
+<*> torus sender z- retransmission error(s) (dcr 0x02f9) detected and corrected over <*> seconds
+ciod: Received signal 15, code=0, errno=0, <*>
+ciod: Received signal 15, code=0, errno=0, <*>
+ciod: Received signal 15, code=0, errno=0, <*>
+CE sym <*> at <*> mask <*>
+ciod: generated <*> core files for program <*>
+ciod: generated <*> core files for program <*>
+Lustre mount FAILED : <*> : block_id : location
+ciod: Received signal 15, code=0, errno=0, <*>
+MACHINE CHECK DCR read timeout (mc=e08x iar 0x00000000 lr 0xc00045a4)
+MACHINE CHECK DCR read timeout (mc=e08x iar 0x00000000 lr 0xc00045a4)
+MACHINE CHECK DCR read timeout (mc=e08x iar 0x00000000 lr 0xc00045a4)
+MACHINE CHECK DCR read timeout (mc=e08x iar 0x00000000 lr 0xc00045a4)
+MACHINE CHECK DCR read timeout (mc=e08x iar 0x00000000 lr 0xc00045a4)
+MACHINE CHECK DCR read timeout (mc=e08x iar 0x00000000 lr 0xc00045a4)
+MACHINE CHECK DCR read timeout (mc=e08x iar 0x00000000 lr 0xc00045a4)
+ciod: Received signal 15, code=0, errno=0, <*>
+ciod: Error reading message prefix on CioStream socket to <*> Connection timed out
+ciod: Error reading message prefix on CioStream socket to <*> <*> <*> <*> <*>
+ciod: Received signal 15, code=0, errno=0, <*>
+ciod: Error reading message prefix on CioStream socket to <*> <*> <*> <*> <*>
+ciod: Received signal 15, code=0, errno=0, <*>
+ciod: Error reading message prefix on CioStream socket to <*> <*> <*> <*> <*>
+ciod: Error reading message prefix on CioStream socket to <*> Connection timed out
+ciod: Error reading message prefix on CioStream socket to <*> <*> <*> <*> <*>
+CE sym <*> at <*> mask <*>
+dbcr0=0x00000000 dbsr=0x00000000 ccr0=0x40002000
+ciod: Error reading message prefix on CioStream socket to <*> <*> <*> <*> <*>
+ciod: Received signal 15, code=0, errno=0, <*>
+ciod: Error reading message prefix on CioStream socket to <*> <*> <*> <*> <*>
+ciod: Received signal 15, code=0, errno=0, <*>
+ciod: Error reading message prefix on CioStream socket to <*> <*> <*> <*> <*>
+ciod: Received signal 15, code=0, errno=0, <*>
+ciod: Received signal 15, code=0, errno=0, <*>
+ciod: Error reading message prefix on CioStream socket to <*> <*> <*> <*> <*>
+r24=0x0ffea4c8 r25=0x00000003 r26=0x0000000f r27=0xffffd000
+ciod: Received signal 15, code=0, errno=0, <*>
+ciod: Received signal 15, code=0, errno=0, <*>
+<*> tree receiver 1 in re-synch state event(s) (dcr 0x0185) detected over <*> seconds
+ciod: Received signal 15, code=0, errno=0, <*>
+ciod: Received signal 15, code=0, errno=0, <*>
+Node card VPD check: <*> node in processor card slot <*> do not match. VPD ecid <*> found <*>
+ciod: Received signal 15, code=0, errno=0, <*>
+CE sym <*> at <*> mask <*>
+ciod: LOGIN <*> failed: No such file or directory
+ciod: LOGIN <*> failed: No such file or directory
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+CE sym <*> at <*> mask <*>
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+<*> total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+<*> ddr error(s) detected and corrected on rank 0, symbol <*> over <*> seconds
+PrepareForService shutting down Node card(mLctn(R10-M1-N2), mCardSernum(203231503833343000000000594c31304b34323934303257), mLp(FF:F2:9F:16:E0:DA:00:0D:60:E9:1F:25), mIp(10.1.1.164), mType(4)) as part of Service Action 648
+Kernel detected 35591540 integer alignment exceptions (35591533) iar 0x0023f108, dear 0x1feaa260 (35591534) iar 0x00265564, dear 0x1feaa1c0 (35591535) iar 0x00265574, dear 0x1feaa1e0 (35591536) iar 0x00265578, dear 0x1feaa200 (35591537) iar 0x00265588, dear 0x1feaa220 (35591538) iar 0x0026558c, dear 0x1feaa240 (35591539) iar 0x00265594, dear 0x1feaa260 (35591540) iar 0x00265598, dear 0x1feaa280
+<*> tree receiver 1 in re-synch state event(s) (dcr 0x0185) detected over <*> seconds
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+CE sym <*> at <*> mask <*>
+<*> ddr error(s) detected and corrected on rank 0, symbol <*> over <*> seconds
+CE sym <*> at <*> mask <*>
+total of <*> ddr error(s) detected and corrected over <*> seconds
+minus normalized number..................0
+Lustre mount FAILED : <*> : block_id : location
+fraction rounded.........................0
+Node card is not fully functional
+critical input interrupt (unit=0x0b <*> warning for <*> <*> wire, suppressing further interrupts of same type
+size of scratchpad portion of L3.........0 (0M)
+Kernel detected <*> integer alignment exceptions <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*>
+Kernel detected <*> integer alignment exceptions <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*>
+Kernel detected <*> integer alignment exceptions <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*>
+Kernel detected <*> integer alignment exceptions <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*>
+Kernel detected <*> integer alignment exceptions <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*>
+Kernel detected <*> integer alignment exceptions <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*>
+Kernel detected <*> integer alignment exceptions <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*>
+Kernel detected <*> integer alignment exceptions <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ea8, dear <*> <*> iar 0x00544eb8, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*> <*> iar 0x00544ee0, dear <*> <*> iar 0x00544ef0, dear <*>
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+<*> ddr error(s) detected and corrected on rank 0, symbol <*> over <*> seconds
+total of <*> ddr error(s) detected and corrected over <*> seconds
+ciod: Error loading <*> invalid or missing program image, Permission denied
+ciod: Error loading <*> invalid or missing program image, Permission denied
+ciod: Error loading <*> invalid or missing program image, Permission denied
+ciod: Error loading <*> invalid or missing program image, Permission denied
+ciod: Error loading <*> invalid or missing program image, Permission denied
+ciod: Error loading <*> invalid or missing program image, Permission denied
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+ciod: Error loading <*> invalid or missing program image, No such file or directory
+<*> ddr error(s) detected and corrected on rank 0, symbol <*> over <*> seconds
+ciod: LOGIN chdir(/p/gb1/stella/RAPTOR/2183) failed: Input/output error
+ciod: Error reading message prefix on CioStream socket to <*> <*> <*> <*> <*>
+ciod: Error reading message prefix on CioStream socket to <*> <*> <*> <*> <*>
+<*> ddr error(s) detected and corrected on rank 0, symbol <*> over <*> seconds
+ciod: Error loading <*> invalid or missing program image, Permission denied
+critical input interrupt (unit=0x0b <*> warning for <*> <*> wire, suppressing further interrupts of same type
+<*> ddr error(s) detected and corrected on rank 0, symbol <*> over <*> seconds
+<*> ddr error(s) detected and corrected on rank 0, symbol <*> over <*> seconds
+ciod: Error reading message prefix on CioStream socket to <*> <*> <*> <*> <*>
+ciod: Error reading message prefix on CioStream socket to <*> <*> <*> <*> <*>
+total of <*> ddr error(s) detected and corrected over <*> seconds
+ciod: pollControlDescriptors: Detected the debugger died.
+2 L3 EDRAM error(s) (dcr 0x0157) detected and corrected over 282 seconds
+total of <*> ddr error(s) detected and corrected over <*> seconds
+ciod: pollControlDescriptors: Detected the debugger died.
+ciod: generated <*> core files for program <*>
+ciod: Error loading /g/g24/buber/Yunsic/BlueGene/partad.develf/taddriver.32.exe: program image too big, 361544528 > 266076160
+fpr29=0xffffffff ffffffff ffffffff ffffffff
+Machine State Register: 0x0002f900
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+instruction cache parity error corrected
+ciod: generated <*> core files for program <*>

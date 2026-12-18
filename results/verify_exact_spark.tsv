@@ -1,0 +1,9 @@
+Spark	--mode serial	EXACT	d6576a75e5aae9a55c615b809c7ede1aee10417c9d3ce81f067e2245c4f56228
+Spark	--threads 6	EXACT	d6576a75e5aae9a55c615b809c7ede1aee10417c9d3ce81f067e2245c4f56228
+Spark	--threads 20	EXACT	d6576a75e5aae9a55c615b809c7ede1aee10417c9d3ce81f067e2245c4f56228
+Spark	--threads 36	EXACT	d6576a75e5aae9a55c615b809c7ede1aee10417c9d3ce81f067e2245c4f56228
+Spark	--threads 96	EXACT	d6576a75e5aae9a55c615b809c7ede1aee10417c9d3ce81f067e2245c4f56228
+Spark	--threads 20 --no-split	EXACT	d6576a75e5aae9a55c615b809c7ede1aee10417c9d3ce81f067e2245c4f56228
+Spark	--threads 20 --no-spec	EXACT	d6576a75e5aae9a55c615b809c7ede1aee10417c9d3ce81f067e2245c4f56228
+Spark	--threads 20 --no-split --no-spec	EXACT	d6576a75e5aae9a55c615b809c7ede1aee10417c9d3ce81f067e2245c4f56228
+Spark	--threads 20 --spec-min 1	EXACT	d6576a75e5aae9a55c615b809c7ede1aee10417c9d3ce81f067e2245c4f56228

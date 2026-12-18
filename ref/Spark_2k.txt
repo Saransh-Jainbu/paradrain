@@ -1,0 +1,2000 @@
+Registered signal handlers for [TERM, HUP, INT]
+Changing <*> acls to: yarn,curi
+Changing <*> acls to: yarn,curi
+SecurityManager: authentication disabled; ui acls disabled; users with view permissions: Set(yarn, curi); users with modify permissions: Set(yarn, curi)
+Changing <*> acls to: yarn,curi
+Changing <*> acls to: yarn,curi
+SecurityManager: authentication disabled; ui acls disabled; users with view permissions: Set(yarn, curi); users with modify permissions: Set(yarn, curi)
+Slf4jLogger started
+Starting remoting
+Remoting started; listening on addresses :[akka.tcp://sparkExecutorActorSystem@mesos-slave-07:55904]
+Successfully started service <*> on port <*>
+Created local directory at /opt/hdfs/nodemanager/usercache/curi/appcache/application_1485248649253_0147/blockmgr-70293f72-844a-4b39-9ad6-fb0ad7e364e4
+MemoryStore started with capacity 17.7 GB
+Connecting to driver: spark://CoarseGrainedScheduler@10.10.34.11:48069
+Successfully registered with driver
+Starting executor ID 5 on host mesos-slave-07
+Successfully started service <*> on port <*>
+Server created on 40984
+Trying to register BlockManager
+Registered BlockManager
+Got assigned task <*>
+Got assigned task <*>
+Got assigned task <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Running task <*> in stage <*> (TID <*>
+Running task <*> in stage <*> (TID <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Input split: <*>
+Input split: <*>
+Input split: <*>
+Input split: <*>
+Input split: <*>
+Started reading broadcast variable <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+mapred.job.id is deprecated. Instead, use mapreduce.job.id
+mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+Started reading broadcast variable <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Started reading broadcast variable <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Started reading broadcast variable <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Started reading broadcast variable <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Started reading broadcast variable <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Started reading broadcast variable <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Started reading broadcast variable <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Started reading broadcast variable <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Started reading broadcast variable <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Started reading broadcast variable <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Started reading broadcast variable <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Started reading broadcast variable <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Partition <*> not found, computing it
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Saved output of task <*> to <*>
+Saved output of task <*> to <*>
+Saved output of task <*> to <*>
+Saved output of task <*> to <*>
+Saved output of task <*> to <*>
+<*> Committed
+<*> Committed
+<*> Committed
+<*> Committed
+<*> Committed
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Saved output of task <*> to <*>
+<*> Committed
+Saved output of task <*> to <*>
+Saved output of task <*> to <*>
+<*> Committed
+<*> Committed
+Saved output of task <*> to <*>
+<*> Committed
+Saved output of task <*> to <*>
+<*> Committed
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Saved output of task <*> to <*>
+<*> Committed
+Saved output of task <*> to <*>
+Saved output of task <*> to <*>
+<*> Committed
+<*> Committed
+Saved output of task <*> to <*>
+<*> Committed
+Saved output of task <*> to <*>
+<*> Committed
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+File Output Committer Algorithm version is 1
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Saved output of task <*> to <*>
+<*> Committed
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Saved output of task <*> to <*>
+<*> Committed
+Saved output of task <*> to <*>
+Saved output of task <*> to <*>
+<*> Committed
+Saved output of task <*> to <*>
+<*> Committed
+<*> Committed
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+File Output Committer Algorithm version is 1
+Saved output of task <*> to <*>
+<*> Committed
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+Saved output of task <*> to <*>
+<*> Committed
+Saved output of task <*> to <*>
+<*> Committed
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+Saved output of task <*> to <*>
+<*> Committed
+Saved output of task <*> to <*>
+<*> Committed
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+Times: total = <*> boot = <*> init = <*> finish = <*>
+File Output Committer Algorithm version is 1
+File Output Committer Algorithm version is 1
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Saved output of task <*> to <*>
+<*> Committed
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Saved output of task <*> to <*>
+<*> Committed
+Saved output of task <*> to <*>
+<*> Committed
+Saved output of task <*> to <*>
+Saved output of task <*> to <*>
+<*> Committed
+<*> Committed
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Partition <*> not found, computing it
+Input split: <*>
+Started reading broadcast variable <*>
+Partition <*> not found, computing it
+Input split: <*>
+Partition <*> not found, computing it
+Input split: <*>
+Partition <*> not found, computing it
+Input split: <*>
+Partition <*> not found, computing it
+Input split: <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Partition <*> not found, computing it
+Input split: <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Partition <*> not found, computing it
+Input split: <*>
+Partition <*> not found, computing it
+Input split: <*>
+Partition <*> not found, computing it
+Input split: <*>
+Partition <*> not found, computing it
+Input split: <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Partition <*> not found, computing it
+Input split: <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Partition <*> not found, computing it
+Input split: <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Partition <*> not found, computing it
+Input split: <*>
+Partition <*> not found, computing it
+Input split: <*>
+Partition <*> not found, computing it
+Input split: <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Partition <*> not found, computing it
+Input split: <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Got assigned task <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Running task <*> in stage <*> (TID <*>
+Partition <*> not found, computing it
+Input split: <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Partition <*> not found, computing it
+Input split: <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Partition <*> not found, computing it
+Input split: <*>
+Partition <*> not found, computing it
+Input split: <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Partition <*> not found, computing it
+Input split: <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Partition <*> not found, computing it
+Input split: <*>
+Partition <*> not found, computing it
+Input split: <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Partition <*> not found, computing it
+Input split: <*>
+Partition <*> not found, computing it
+Input split: <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Partition <*> not found, computing it
+Input split: <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Partition <*> not found, computing it
+Input split: <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Partition <*> not found, computing it
+Input split: <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Partition <*> not found, computing it
+Input split: <*>
+Partition <*> not found, computing it
+Input split: <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Partition <*> not found, computing it
+Input split: <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Partition <*> not found, computing it
+Input split: <*>
+Partition <*> not found, computing it
+Input split: <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Partition <*> not found, computing it
+Input split: <*>
+Partition <*> not found, computing it
+Input split: <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Partition <*> not found, computing it
+Input split: <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Partition <*> not found, computing it
+Input split: <*>
+Partition <*> not found, computing it
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Input split: <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Partition <*> not found, computing it
+Input split: <*>
+Partition <*> not found, computing it
+Input split: <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Started reading broadcast variable <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Found block <*> locally
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Found block <*> locally
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Found block <*> locally
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Found block <*> locally
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Found block <*> locally
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Found block <*> locally
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Found block <*> locally
+Got assigned task <*>
+Found block <*> locally
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Got assigned task <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Found block <*> locally
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Running task <*> in stage <*> (TID <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Found block <*> locally
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Found block <*> locally
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Found block <*> locally
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Found block <*> locally
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Found block <*> locally
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Found block <*> locally
+Got assigned task <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Started reading broadcast variable <*>
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Reading broadcast variable <*> took <*> ms
+Block <*> stored as <*> in memory (estimated size <*> <*> free <*> KB)
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Running task <*> in stage <*> (TID <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Found block <*> locally
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Found block <*> locally
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Found block <*> locally
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Times: total = <*> boot = <*> init = <*> finish = <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally
+Finished task <*> in stage <*> (TID <*> <*> bytes result sent to driver
+Got assigned task <*>
+Running task <*> in stage <*> (TID <*>
+Found block <*> locally

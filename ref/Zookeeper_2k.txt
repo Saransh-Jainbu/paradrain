@@ -1,0 +1,2000 @@
+Notification time out: <*>
+Received connection request <*>
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Send worker leaving thread
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupting SendWorker
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupting SendWorker
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Received connection request <*>
+Received connection request <*>
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Received connection request <*>
+Received connection request <*>
+Send worker leaving thread
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Send worker leaving thread
+Interrupting SendWorker
+Send worker leaving thread
+Received connection request <*>
+Interrupting SendWorker
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Received connection request <*>
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupting SendWorker
+Received connection request <*>
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Received connection request <*>
+Interrupting SendWorker
+Interrupting SendWorker
+Send worker leaving thread
+Interrupting SendWorker
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Received connection request <*>
+Interrupting SendWorker
+Received connection request <*>
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupting SendWorker
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupting SendWorker
+Received connection request <*>
+Send worker leaving thread
+Send worker leaving thread
+Interrupting SendWorker
+Send worker leaving thread
+Send worker leaving thread
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Send worker leaving thread
+Received connection request <*>
+Interrupting SendWorker
+Send worker leaving thread
+Interrupting SendWorker
+Received connection request <*>
+Received connection request <*>
+Send worker leaving thread
+Interrupting SendWorker
+Send worker leaving thread
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Received connection request <*>
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupting SendWorker
+Received connection request <*>
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Received connection request <*>
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Send worker leaving thread
+Received connection request <*>
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Received connection request <*>
+Send worker leaving thread
+Received connection request <*>
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Send worker leaving thread
+Interrupting SendWorker
+Send worker leaving thread
+Send worker leaving thread
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Received connection request <*>
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Received connection request <*>
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupting SendWorker
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupting SendWorker
+Send worker leaving thread
+Send worker leaving thread
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupting SendWorker
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Send worker leaving thread
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Received connection request <*>
+Send worker leaving thread
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupting SendWorker
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Interrupting SendWorker
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupting SendWorker
+Send worker leaving thread
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Send worker leaving thread
+Received connection request <*>
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Send worker leaving thread
+Send worker leaving thread
+Send worker leaving thread
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupting SendWorker
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Received connection request <*>
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Received connection request <*>
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Send worker leaving thread
+Received connection request <*>
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupting SendWorker
+Send worker leaving thread
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupting SendWorker
+Interrupting SendWorker
+Received connection request <*>
+Closed socket connection for client <*> which had sessionid <*>
+caught end of stream exception
+Closed socket connection for client <*> which had sessionid <*>
+Client attempting to <*> <*> <*> at <*>
+Closed socket connection for client <*> which had sessionid <*>
+Client attempting to <*> <*> <*> at <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Accepted socket connection from <*>
+Accepted socket connection from <*>
+Closed socket connection for client <*> which had sessionid <*>
+Unexpected Exception:
+Established session <*> with negotiated timeout <*> for client <*>
+Accepted socket connection from <*>
+Accepted socket connection from <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Accepted socket connection from <*>
+Accepted socket connection from <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Closed socket connection for client <*> which had sessionid <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Client attempting to <*> <*> <*> at <*>
+Client attempting to <*> <*> <*> at <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Client attempting to <*> <*> <*> at <*>
+Client attempting to <*> <*> <*> at <*>
+Closed socket connection for client <*> which had sessionid <*>
+Closed socket connection for client <*> which had sessionid <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Accepted socket connection from <*>
+Client attempting to <*> <*> <*> at <*>
+Client attempting to <*> <*> <*> at <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Client attempting to <*> <*> <*> at <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Closed socket connection for client <*> which had sessionid <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Closed socket connection for client <*> which had sessionid <*>
+Client attempting to <*> <*> <*> at <*>
+Established session <*> with negotiated timeout <*> for client <*>
+caught end of stream exception
+Client attempting to <*> <*> <*> at <*>
+caught end of stream exception
+Closed socket connection for client <*> which had sessionid <*>
+Server <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Cannot open channel to <*> at election address <*>
+Client attempting to <*> <*> <*> at <*>
+Processed session termination for sessionid: <*>
+Processed session termination for sessionid: <*>
+caught end of stream exception
+Processed session termination for sessionid: <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Processed session termination for sessionid: <*>
+Expiring session <*> timeout of <*> exceeded
+Processed session termination for sessionid: <*>
+Expiring session <*> timeout of <*> exceeded
+Processed session termination for sessionid: <*>
+caught end of stream exception
+Processed session termination for sessionid: <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+caught end of stream exception
+Closed socket connection for client <*> which had sessionid <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Established session <*> with negotiated timeout <*> for client <*>
+Client attempting to <*> <*> <*> at <*>
+Closed socket connection for client <*> which had sessionid <*>
+Expiring session <*> timeout of <*> exceeded
+Expiring session <*> timeout of <*> exceeded
+******* GOODBYE <*> ********
+LOOKING
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Interrupting SendWorker
+Notification time out: <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Established session <*> with negotiated timeout <*> for client <*>
+caught end of stream exception
+caught end of stream exception
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Closed socket connection for client <*> which had sessionid <*>
+Accepted socket connection from <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Connection request from old client <*>; will be dropped if server is in r-o mode
+My election bind port: <*><*>
+Have smaller server identifier, so dropping the connection: (2, 1)
+FOLLOWING
+Cannot open channel to <*> at election address <*>
+LOOKING
+New election. My id = 1, proposed zxid=0x700000000
+Server <*>
+FOLLOWING - LEADER ELECTION TOOK - <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Accepted socket connection from <*>
+Client attempting to <*> <*> <*> at <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Connection request from old client <*>; will be dropped if server is in r-o mode
+caught end of stream exception
+Established session <*> with negotiated timeout <*> for client <*>
+Client attempting to <*> <*> <*> at <*>
+Closed socket connection for client <*> which had sessionid <*>
+Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), <*> (n.state), <*> (n.sid), <*> (n.peerEPoch), <*> (my state)
+FOLLOWING - LEADER ELECTION TOOK - <*>
+Established session <*> with negotiated timeout <*> for client <*>
+caught end of stream exception
+Client attempting to <*> <*> <*> at <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Closed socket connection for client <*> which had sessionid <*>
+caught end of stream exception
+caught end of stream exception
+Established session <*> with negotiated timeout <*> for client <*>
+autopurge.snapRetainCount set to 3
+Server environment:java.vendor=Oracle Corporation
+Revalidating client: <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Client attempting to <*> <*> <*> at <*>
+Server environment:zookeeper.version=3.4.5--1, built on 06/10/2013 17:26 GMT
+Server <*>
+Revalidating client: <*>
+caught end of stream exception
+Closed socket connection for client <*> which had sessionid <*>
+Received connection request <*>
+Server <*>
+Accepted socket connection from <*>
+Client attempting to <*> <*> <*> at <*>
+Closed socket connection for client <*> (no session established for client)
+Exception causing close of session 0x0 due to java.io.IOException: ZooKeeperServer not running
+Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), <*> (n.state), <*> (n.sid), <*> (n.peerEPoch), <*> (my state)
+Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), <*> (n.state), <*> (n.sid), <*> (n.peerEPoch), <*> (my state)
+Established session <*> with negotiated timeout <*> for client <*>
+Client attempting to <*> <*> <*> at <*>
+Accepted socket connection from <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Closed socket connection for client <*> which had sessionid <*>
+caught end of stream exception
+Closed socket connection for client <*> which had sessionid <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Accepted socket connection from <*>
+Accepted socket connection from <*>
+tickTime set to 2000
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Cannot open channel to <*> at election address <*>
+Notification time out: <*>
+Notification time out: <*>
+Cannot open channel to <*> at election address <*>
+Connection broken for id <*> my id = <*> error =
+Cannot open channel to <*> at election address <*>
+Server environment:java.vendor=Oracle Corporation
+Unexpected exception causing shutdown while sock still open
+Unexpected exception causing shutdown while sock still open
+******* GOODBYE <*> ********
+Unexpected exception causing shutdown while sock still open
+Unexpected exception causing shutdown while sock still open
+******* GOODBYE <*> ********
+******* GOODBYE <*> ********
+******* GOODBYE <*> ********
+******* GOODBYE <*> ********
+Unexpected exception causing shutdown while sock still open
+******* GOODBYE <*> ********
+******* GOODBYE <*> ********
+******* GOODBYE <*> ********
+******* GOODBYE <*> ********
+******* GOODBYE <*> ********
+Unexpected exception causing shutdown while sock still open
+Unexpected exception causing shutdown while sock still open
+******* GOODBYE <*> ********
+******* GOODBYE <*> ********
+******* GOODBYE <*> ********
+******* GOODBYE <*> ********
+Unexpected exception causing shutdown while sock still open
+******* GOODBYE <*> ********
+Unexpected exception causing shutdown while sock still open
+Unexpected exception causing shutdown while sock still open
+Unexpected exception causing shutdown while sock still open
+******* GOODBYE <*> ********
+******* GOODBYE <*> ********
+******* GOODBYE <*> ********
+Unexpected exception causing shutdown while sock still open
+Interrupting SendWorker
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Send worker leaving thread
+Received connection request <*>
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Send worker leaving thread
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Received connection request <*>
+Interrupting SendWorker
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupting SendWorker
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Received connection request <*>
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Received connection request <*>
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Send worker leaving thread
+Interrupting SendWorker
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Received connection request <*>
+Interrupting SendWorker
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Received connection request <*>
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Received connection request <*>
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Received connection request <*>
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Send worker leaving thread
+Interrupting SendWorker
+Send worker leaving thread
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Send worker leaving thread
+Interrupting SendWorker
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Send worker leaving thread
+Send worker leaving thread
+Received connection request <*>
+Received connection request <*>
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Send worker leaving thread
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Send worker leaving thread
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Received connection request <*>
+Received connection request <*>
+Received connection request <*>
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Received connection request <*>
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Send worker leaving thread
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Received connection request <*>
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Send worker leaving thread
+Send worker leaving thread
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Received connection request <*>
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Send worker leaving thread
+Send worker leaving thread
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Received connection request <*>
+Send worker leaving thread
+Send worker leaving thread
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupting SendWorker
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupting SendWorker
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupting SendWorker
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupting SendWorker
+Received connection request <*>
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Received connection request <*>
+Send worker leaving thread
+Interrupting SendWorker
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupting SendWorker
+Received connection request <*>
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Received connection request <*>
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Send worker leaving thread
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Received connection request <*>
+Received connection request <*>
+Received connection request <*>
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupting SendWorker
+Interrupting SendWorker
+Received connection request <*>
+Send worker leaving thread
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Send worker leaving thread
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Send worker leaving thread
+Send worker leaving thread
+Interrupting SendWorker
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupting SendWorker
+Interrupting SendWorker
+Received connection request <*>
+Received connection request <*>
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Received connection request <*>
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Send worker leaving thread
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Received connection request <*>
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Got user-level KeeperException when processing sessionid:0x34ed93485090001 type:create cxid:0x55b8bb0f zxid:0x100000010 txntype:-1 reqpath:n/a Error Path:/home/curi/.zookeeper Error:KeeperErrorCode = NodeExists for /home/curi/.zookeeper
+caught end of stream exception
+Accepted socket connection from <*>
+Processed session termination for sessionid: <*>
+Processed session termination for sessionid: <*>
+Processed session termination for sessionid: <*>
+Accepted socket connection from <*>
+Send worker leaving thread
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Client attempting to <*> <*> <*> at <*>
+Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), <*> (n.state), <*> (n.sid), <*> (n.peerEPoch), <*> (my state)
+Accepted socket connection from <*>
+Accepted socket connection from <*>
+Processed session termination for sessionid: <*>
+Accepted socket connection from <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Client attempting to <*> <*> <*> at <*>
+Expiring session <*> timeout of <*> exceeded
+Processed session termination for sessionid: <*>
+Expiring session <*> timeout of <*> exceeded
+Expiring session <*> timeout of <*> exceeded
+Client attempting to <*> <*> <*> at <*>
+Processed session termination for sessionid: <*>
+Closed socket connection for client <*> which had sessionid <*>
+Processed session termination for sessionid: <*>
+Expiring session <*> timeout of <*> exceeded
+Processed session termination for sessionid: <*>
+Processed session termination for sessionid: <*>
+Accepted socket connection from <*>
+Processed session termination for sessionid: <*>
+Client attempting to <*> <*> <*> at <*>
+Expiring session <*> timeout of <*> exceeded
+Processed session termination for sessionid: <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Accepted socket connection from <*>
+Accepted socket connection from <*>
+Expiring session <*> timeout of <*> exceeded
+Processed session termination for sessionid: <*>
+Closed socket connection for client <*> which had sessionid <*>
+Closed socket connection for client <*> which had sessionid <*>
+caught end of stream exception
+Processed session termination for sessionid: <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Expiring session <*> timeout of <*> exceeded
+Closed socket connection for client <*> which had sessionid <*>
+caught end of stream exception
+Accepted socket connection from <*>
+Accepted socket connection from <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Accepted socket connection from <*>
+caught end of stream exception
+Processed session termination for sessionid: <*>
+caught end of stream exception
+Processed session termination for sessionid: <*>
+Processed session termination for sessionid: <*>
+caught end of stream exception
+Expiring session <*> timeout of <*> exceeded
+Expiring session <*> timeout of <*> exceeded
+Processed session termination for sessionid: <*>
+Processed session termination for sessionid: <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Processed session termination for sessionid: <*>
+Closed socket connection for client <*> which had sessionid <*>
+caught end of stream exception
+Processed session termination for sessionid: <*>
+Expiring session <*> timeout of <*> exceeded
+Processed session termination for sessionid: <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Expiring session <*> timeout of <*> exceeded
+Expiring session <*> timeout of <*> exceeded
+Expiring session <*> timeout of <*> exceeded
+Processed session termination for sessionid: <*>
+Client attempting to <*> <*> <*> at <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Client attempting to <*> <*> <*> at <*>
+caught end of stream exception
+Received connection request <*>
+caught end of stream exception
+caught end of stream exception
+Established session <*> with negotiated timeout <*> for client <*>
+Closed socket connection for client <*> which had sessionid <*>
+Client attempting to <*> <*> <*> at <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Accepted socket connection from <*>
+Client attempting to <*> <*> <*> at <*>
+caught end of stream exception
+Established session <*> with negotiated timeout <*> for client <*>
+Starting quorum peer
+Snapshotting: <*> to <*>
+Client attempting to <*> <*> <*> at <*>
+Closed socket connection for client <*> which had sessionid <*>
+Expiring session <*> timeout of <*> exceeded
+Expiring session <*> timeout of <*> exceeded
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Client attempting to <*> <*> <*> at <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Expiring session <*> timeout of <*> exceeded
+Closed socket connection for client <*> which had sessionid <*>
+Processed session termination for sessionid: <*>
+Accepted socket connection from <*>
+Accepted socket connection from <*>
+Expiring session <*> timeout of <*> exceeded
+Processed session termination for sessionid: <*>
+Processed session termination for sessionid: <*>
+Expiring session <*> timeout of <*> exceeded
+Closed socket connection for client <*> which had sessionid <*>
+Client attempting to <*> <*> <*> at <*>
+caught end of stream exception
+Closed socket connection for client <*> which had sessionid <*>
+Expiring session <*> timeout of <*> exceeded
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Client attempting to <*> <*> <*> at <*>
+caught end of stream exception
+Processed session termination for sessionid: <*>
+Processed session termination for sessionid: <*>
+autopurge.purgeInterval set to 0
+Received connection request <*>
+Snapshotting: <*> to <*>
+Follower sid: 3 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@33557fe4
+Interrupted while waiting for message on queue
+Closed socket connection for client <*> which had sessionid <*>
+Processed session termination for sessionid: <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Expiring session <*> timeout of <*> exceeded
+Expiring session <*> timeout of <*> exceeded
+Processed session termination for sessionid: <*>
+Processed session termination for sessionid: <*>
+Processed session termination for sessionid: <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Accepted socket connection from <*>
+Client attempting to <*> <*> <*> at <*>
+Expiring session <*> timeout of <*> exceeded
+Expiring session <*> timeout of <*> exceeded
+Expiring session <*> timeout of <*> exceeded
+Expiring session <*> timeout of <*> exceeded
+Cannot open channel to <*> at election address <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Connection request from old client <*>; will be dropped if server is in r-o mode
+caught end of stream exception
+Client attempting to <*> <*> <*> at <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Revalidating client: <*>
+autopurge.purgeInterval set to 0
+maxSessionTimeout set to -1
+Received connection request <*>
+FOLLOWING
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Accepted socket connection from <*>
+Client attempting to <*> <*> <*> at <*>
+caught end of stream exception
+Closed socket connection for client <*> which had sessionid <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Accepted socket connection from <*>
+Server <*>
+Have quorum of supporters; starting up and setting last processed zxid: 0xb00000000
+Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), <*> (n.state), <*> (n.sid), <*> (n.peerEPoch), <*> (my state)
+Expiring session <*> timeout of <*> exceeded
+Processed session termination for sessionid: <*>
+Processed session termination for sessionid: <*>
+Client attempting to <*> <*> <*> at <*>
+Expiring session <*> timeout of <*> exceeded
+Processed session termination for sessionid: <*>
+Expiring session <*> timeout of <*> exceeded
+shutdown of request processor complete
+Accepted socket connection from <*>
+Exception causing close of session 0x0 due to java.io.IOException: ZooKeeperServer not running
+Closed socket connection for client <*> (no session established for client)
+Exception causing close of session 0x0 due to java.io.IOException: ZooKeeperServer not running
+First is 0x0
+Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), <*> (n.state), <*> (n.sid), <*> (n.peerEPoch), <*> (my state)
+Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), <*> (n.state), <*> (n.sid), <*> (n.peerEPoch), <*> (my state)
+Expiring session <*> timeout of <*> exceeded
+Expiring session <*> timeout of <*> exceeded
+Expiring session <*> timeout of <*> exceeded
+Closed socket connection for client <*> which had sessionid <*>
+Expiring session <*> timeout of <*> exceeded
+Established session <*> with negotiated timeout <*> for client <*>
+Processed session termination for sessionid: <*>
+Processed session termination for sessionid: <*>
+Accepted socket connection from <*>
+Established session <*> with negotiated timeout <*> for client <*>
+caught end of stream exception
+Closed socket connection for client <*> which had sessionid <*>
+Closed socket connection for client <*> which had sessionid <*>
+Closed socket connection for client <*> which had sessionid <*>
+Processed session termination for sessionid: <*>
+Client attempting to <*> <*> <*> at <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Expiring session <*> timeout of <*> exceeded
+autopurge.purgeInterval set to 0
+Reading snapshot /var/lib/zookeeper/version-2/snapshot.b00000084
+Sending DIFF
+Expiring session <*> timeout of <*> exceeded
+Processed session termination for sessionid: <*>
+Processed session termination for sessionid: <*>
+LOOKING
+Getting a snapshot from leader
+Cannot open channel to <*> at election address <*>
+Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), <*> (n.state), <*> (n.sid), <*> (n.peerEPoch), <*> (my state)
+Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), <*> (n.state), <*> (n.sid), <*> (n.peerEPoch), <*> (my state)
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Send worker leaving thread
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Send worker leaving thread
+Send worker leaving thread
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Received connection request <*>
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Send worker leaving thread
+Received connection request <*>
+Send worker leaving thread
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Send worker leaving thread
+Received connection request <*>
+Received connection request <*>
+Interrupting SendWorker
+Interrupting SendWorker
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Received connection request <*>
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Received connection request <*>
+Received connection request <*>
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Received connection request <*>
+Send worker leaving thread
+Send worker leaving thread
+Received connection request <*>
+Received connection request <*>
+Send worker leaving thread
+Send worker leaving thread
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Received connection request <*>
+Send worker leaving thread
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Send worker leaving thread
+Interrupting SendWorker
+Send worker leaving thread
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Send worker leaving thread
+Send worker leaving thread
+Interrupting SendWorker
+Interrupting SendWorker
+Send worker leaving thread
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupting SendWorker
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupting SendWorker
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupting SendWorker
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupting SendWorker
+Interrupting SendWorker
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Received connection request <*>
+Received connection request <*>
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Received connection request <*>
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Received connection request <*>
+Interrupting SendWorker
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Received connection request <*>
+Received connection request <*>
+Interrupting SendWorker
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupting SendWorker
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupting SendWorker
+Received connection request <*>
+Send worker leaving thread
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Received connection request <*>
+Send worker leaving thread
+Received connection request <*>
+Received connection request <*>
+Send worker leaving thread
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Received connection request <*>
+Received connection request <*>
+Interrupting SendWorker
+Interrupting SendWorker
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Received connection request <*>
+Received connection request <*>
+Send worker leaving thread
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Received connection request <*>
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Send worker leaving thread
+Received connection request <*>
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupting SendWorker
+Received connection request <*>
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupting SendWorker
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Interrupting SendWorker
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Received connection request <*>
+Send worker leaving thread
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Received connection request <*>
+Send worker leaving thread
+Received connection request <*>
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Received connection request <*>
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupting SendWorker
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Received connection request <*>
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Send worker leaving thread
+Interrupting SendWorker
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Received connection request <*>
+Interrupted while waiting for message on queue
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Received connection request <*>
+Interrupted while waiting for message on queue
+Send worker leaving thread
+Received connection request <*>
+Interrupting SendWorker
+Send worker leaving thread
+Received connection request <*>
+Send worker leaving thread
+Send worker leaving thread
+Received connection request <*>
+Received connection request <*>
+Interrupted while waiting for message on queue
+Received connection request <*>
+Received connection request <*>
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Connection broken for id <*> my id = <*> error =
+Interrupted while waiting for message on queue
+Received connection request <*>
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Send worker leaving thread
+Interrupting SendWorker
+Interrupted while waiting for message on queue
+Received connection request <*>
+Connection broken for id <*> my id = <*> error =
+Interrupting SendWorker
+Closed socket connection for client <*> (no session established for client)
+Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), <*> (n.state), <*> (n.sid), <*> (n.peerEPoch), <*> (my state)
+Closed socket connection for client <*> (no session established for client)
+Accepted socket connection from <*>
+Accepted socket connection from <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Accepted socket connection from <*>
+Client attempting to <*> <*> <*> at <*>
+Client attempting to <*> <*> <*> at <*>
+caught end of stream exception
+Established session <*> with negotiated timeout <*> for client <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Client attempting to <*> <*> <*> at <*>
+Accepted socket connection from <*>
+Accepted socket connection from <*>
+caught end of stream exception
+Accepted socket connection from <*>
+Closed socket connection for client <*> which had sessionid <*>
+caught end of stream exception
+Client attempting to <*> <*> <*> at <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Accepted socket connection from <*>
+Closed socket connection for client <*> which had sessionid <*>
+Closed socket connection for client <*> which had sessionid <*>
+caught end of stream exception
+Accepted socket connection from <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Closed socket connection for client <*> which had sessionid <*>
+Accepted socket connection from <*>
+Accepted socket connection from <*>
+Accepted socket connection from <*>
+caught end of stream exception
+Connection broken for id <*> my id = <*> error =
+Established session <*> with negotiated timeout <*> for client <*>
+LOOKING
+Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), <*> (n.state), <*> (n.sid), <*> (n.peerEPoch), <*> (my state)
+Accepted socket connection from <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Established session <*> with negotiated timeout <*> for client <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Client attempting to <*> <*> <*> at <*>
+Accepted socket connection from <*>
+Closed socket connection for client <*> which had sessionid <*>
+Closed socket connection for client <*> which had sessionid <*>
+Client attempting to <*> <*> <*> at <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Client attempting to <*> <*> <*> at <*>
+Established session <*> with negotiated timeout <*> for client <*>
+caught end of stream exception
+minSessionTimeout set to -1
+Server <*>
+Server <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Accepted socket connection from <*>
+Accepted socket connection from <*>
+Closed socket connection for client <*> which had sessionid <*>
+caught end of stream exception
+Established session <*> with negotiated timeout <*> for client <*>
+Closed socket connection for client <*> which had sessionid <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Connection request from old client <*>; will be dropped if server is in r-o mode
+Received connection request <*>
+minSessionTimeout set to -1
+Server <*>
+Getting a snapshot from leader
+Closed socket connection for client <*> which had sessionid <*>
+Accepted socket connection from <*>
+Established session <*> with negotiated timeout <*> for client <*>
+Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), <*> (n.state), <*> (n.sid), <*> (n.peerEPoch), <*> (my state)
+Client attempting to <*> <*> <*> at <*>
+Closed socket connection for client <*> which had sessionid <*>
+Expiring session <*> timeout of <*> exceeded
+Expiring session <*> timeout of <*> exceeded
+Processed session termination for sessionid: <*>

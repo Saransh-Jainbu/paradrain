@@ -1,0 +1,17 @@
+ParaDrain
+Copyright 2026 Saransh Jain and Anousha Singh
+
+This product includes software developed by Saransh Jain and Anousha Singh for the
+NTU Parallel Programming 2026 final project (team 39).
+
+Redistributions and derivative works must retain this NOTICE file (Apache License 2.0, section 4(d)).
+
+Third-party material (not included in this repository; fetched or installed by the user):
+- Drain algorithm: P. He, J. Zhu, Z. Zheng, M. R. Lyu, "Drain: An Online Log Parsing Approach with
+  Fixed Depth Tree", ICWS 2017. ParaDrain reproduces its output; the reference implementation used
+  for checking comes from the Loghub-2.0 repository (https://github.com/logpai/loghub-2.0), cloned by
+  setup_reference.sh under its own license.
+- PCRE2 (BSD license), linked by the C++ engine.
+- Rust crates drain3 and logdrain, used only by the baseline harness in baselines/rust_drain and
+  downloaded by Cargo under their own licenses.
+- Loghub-2.0 datasets (Zenodo record 8275861), downloaded by get_data.sh under their own terms.

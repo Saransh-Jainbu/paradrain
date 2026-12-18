@@ -1,0 +1,2000 @@
+Component State Change: Component <*> is in the unavailable state (HWID<*>)
+Component State Change: Component <*> is in the unavailable state (HWID<*>)
+Component State Change: Component <*> is in the unavailable state (HWID<*>)
+Component State Change: Component <*> is in the unavailable state (HWID<*>)
+Component State Change: Component <*> is in the unavailable state (HWID<*>)
+Component State Change: Component <*> is in the unavailable state (HWID<*>)
+Component State Change: Component <*> is in the unavailable state (HWID<*>)
+Component State Change: Component <*> is in the unavailable state (HWID<*>)
+Component State Change: Component <*> is in the unavailable state (HWID<*>)
+Component State Change: Component <*> is in the unavailable state (HWID<*>)
+Component State Change: Component <*> is in the unavailable state (HWID<*>)
+Component State Change: Component <*> is in the unavailable state (HWID<*>)
+clusterAddMember (command <*>
+clusterAddMember (command <*>
+risBoot (command 1903)
+bootGenvmunix (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+wait (command <*>
+boot (command <*>
+halt (command <*>
+boot (command <*>
+boot (command <*>
+wait (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+halt (command <*>
+wait (command <*>
+wait (command <*>
+wait (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+wait (command <*>
+wait (command <*>
+wait (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+wait (command <*>
+wait (command <*>
+wait (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+wait (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+wait (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+wait (command <*>
+wait (command <*>
+wait (command <*>
+wait (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+boot (command <*>
+halt (command <*>
+wait (command <*>
+wait (command <*>
+wait (command <*>
+wait (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+wait (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+boot (command <*>
+boot (command <*>
+wait (command <*>
+wait (command <*>
+wait (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+wait (command <*>
+wait (command <*>
+wait (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+boot (command <*>
+wait (command <*>
+wait (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+wait (command <*>
+boot (command <*>
+wait (command <*>
+boot (command <*>
+boot (command <*>
+wait (command <*>
+wait (command <*>
+bootGenvmunix (command <*>
+boot (command <*>
+wait (command <*>
+wait (command <*>
+Command has <*> <*>
+Command has <*> <*>
+Command has <*> <*>
+Command has <*> <*>
+Command has <*> <*>
+Command has <*> <*>
+Command has <*> <*>
+Command has <*> <*>
+Command has <*> <*>
+Command has <*> <*>
+Targeting <*> and <*> child of command <*>
+Targeting <*> and <*> child of command <*>
+Targeting domains:node-D7 and nodes:node-[224\ 228\ 232]
+Targeting <*> and <*> child of command <*>
+Targeting <*> and <*> child of command <*>
+Targeting <*> and <*>
+Targeting domains:node-D[0\ 5] and nodes:node-[27\ 191]
+Targeting <*> and <*> child of command <*>
+Targeting <*> and <*>
+psu failure\ ambient<*>
+psu failure\ ambient<*>
+psu failure\ ambient<*>
+psu failure\ ambient<*>
+psu failure\ ambient<*>
+Temperature (41C) exceeds warning threshold
+Temperature (41C) exceeds warning threshold
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+NIFF: node <*> detected a failed network connection on network 5.5.224.0 via interface alt0
+NIFF: node <*> detected a failed network connection on network 5.5.224.0 via interface alt0
+ServerFileSystem: An ServerFileSystem domain panic has occurred on storage442
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3552 <*> <*> <*> 3515 <*> )
+Fan speeds ( 3534 3534 3375 <*> 3497 3479 )
+Fan speeds ( 3534 3534 3375 <*> 3497 3479 )
+Fan speeds ( 3534 3534 3375 <*> 3497 3479 )
+Fan speeds ( 3534 3534 3375 <*> 3497 3479 )
+Fan speeds ( 3534 3534 3375 <*> 3497 3479 )
+Fan speeds ( 3534 3534 3375 <*> 3497 3479 )
+Fan speeds ( 3534 3534 3375 <*> 3497 3479 )
+Fan speeds ( 3534 3534 3375 <*> 3497 3479 )
+Fan speeds ( 3534 3534 3375 <*> 3497 3479 )
+Fan speeds ( 3534 3534 3375 <*> 3497 3479 )
+Fan speeds ( 3534 3534 3375 <*> 3497 3479 )
+Fan speeds ( 3534 3534 3375 <*> 3497 3479 )
+Fan speeds ( 3534 3534 3375 <*> 3497 3479 )
+Command has <*> <*>
+power/control problem
+Link <*>
+Link <*>
+Link <*>
+Link <*>
+Link in reset
+Link <*>
+Link <*>
+Link <*>
+Link <*>
+Link <*>
+Link in reset
+Link <*>
+Link error on broadcast tree <*>
+Link error on broadcast tree <*>
+Link error on broadcast tree <*>
+Link error on broadcast tree <*>
+ServerFileSystem: ServerFileSystem domain <*> is full
+ServerFileSystem: ServerFileSystem domain <*> is full
+ServerFileSystem: ServerFileSystem domain <*> is full
+ServerFileSystem: ServerFileSystem domain <*> is full
+ServerFileSystem: ServerFileSystem domain <*> is full
+ServerFileSystem: ServerFileSystem domain <*> is full
+ServerFileSystem: ServerFileSystem domain <*> is full
+ServerFileSystem: ServerFileSystem domain <*> is full
+ServerFileSystem: ServerFileSystem domain <*> is full
+ServerFileSystem: ServerFileSystem domain <*> is full
+ServerFileSystem: ServerFileSystem domain <*> is full
+ServerFileSystem: ServerFileSystem domain <*> is full
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+running
+running
+running
+running
+running
+running
+running
+blocked
+blocked
+running
+running
+not responding
+not responding
+configured out
+running
+running
+running
+not responding
+not responding
+running
+not responding
+not responding
+configured out
+not responding
+running
+running
+running
+running
+not responding
+not responding
+not responding
+inconsistent nodesets node-160 0x0001edfe <ok> node-161 0x1001fdfe <ok> node-162 0x1001fdfe <ok> node-163 0x1001fdfe <ok>
+running
+running
+running
+running
+running
+running
+running
+configured out
+running
+active
+configured out
+running
+running
+configured out
+configured out
+configured out
+running
+configured out
+not responding
+running
+running
+configured out
+not responding
+running
+configured out
+not responding
+inconsistent nodesets node-32 0x00000002 <ok> node-34 0x000001fe <ok> node-33 0x000001fe <ok> node-35 0x000001fe <ok>
+configured out
+not responding
+running
+configured out
+configured out
+configured out
+not responding
+configured out
+configured out
+running
+running
+running
+configured out
+configured out
+not responding
+not responding
+configured out
+running
+configured out
+configured out
+running
+not responding
+active
+running
+running
+configured out
+running
+configured out
+running
+running
+blocked
+not responding
+not responding
+running
+not responding
+not responding
+not responding
+running
+running
+running
+not responding
+running
+running
+configured out
+configured out
+running
+running
+not responding
+running
+running
+not responding
+configured out
+configured out
+configured out
+configured out
+configured out
+not responding
+not responding
+not responding
+running
+running
+configured out
+configured out
+configured out
+configured out
+running
+running
+configured out
+running
+not responding
+not responding
+not responding
+running
+running
+configured out
+not responding
+running
+not responding
+running
+configured out
+running
+running
+not responding
+not responding
+configured out
+configured out
+running
+running
+running
+configured out
+running
+running
+configured out
+configured out
+configured out
+running
+running
+running
+blocked
+blocked
+not responding
+running
+running
+configured out
+running
+running
+running
+running
+running
+configured out
+configured out
+not-responding
+running
+running
+active
+running
+running
+running
+running
+running
+running
+not responding
+configured out
+configured out
+not responding
+running
+running
+configured out
+configured out
+running
+running
+running
+configured out
+inconsistent nodesets node-1 0x000001fc <ok> node-2 0x000001fc <ok> node-7 0x000001fc <ok> node-4 0x000001fc <ok> node-6 0x000001fc <ok> node-5 0x000001fc <ok> node-3 0x000001fc <ok> node-14 0x0003fdfc <ok> node-13 0x0003fdfc <ok> node-12 0x0003fdfc <ok> node-10 0x0003fdfc <ok> node-16 0x0003fdfc <ok> node-15 0x0003fdfc <ok>
+configured out
+blocked
+configured out
+running
+running
+running
+configured out
+not responding
+configured out
+not responding
+running
+active
+not responding
+configured out
+configured out
+running
+running
+configured out
+not responding
+running
+configured out
+blocked
+running
+configured out
+not responding
+configured out
+configured out
+configured out
+configured out
+running
+configured out
+configured out
+running
+running
+running
+running
+running
+configured out
+configured out
+running
+blocked
+configured out
+running
+running
+running
+running
+blocked
+configured out
+running
+not responding
+running
+running
+running
+running
+configured out
+configured out
+not responding
+running
+running
+running
+not responding
+running
+running
+not responding
+starting
+configured out
+configured out
+configured out
+configured out
+running
+configured out
+not responding
+not responding
+configured out
+running
+running
+configured out
+not responding
+running
+configured out
+running
+configured out
+blocked
+running
+running
+running
+running
+blocked
+running
+running
+running
+configured out
+closing
+running
+running
+running
+running
+running
+running
+running
+running
+running
+running
+running
+configured out
+not responding
+not responding
+blocked
+running
+not responding
+running
+active
+not responding
+configured out
+not responding
+running
+running
+blocked
+running
+not responding
+not responding
+running
+running
+blocked
+not responding
+configured out
+configured out
+running
+running
+running
+configured out
+configured out
+configured out
+running
+running
+running
+inconsistent nodesets node-31 0x1fffffffe <ok> node-0 0xfffffffe <ok> node-1 0xfffffffe <ok> node-2 0xfffffffe <ok> node-30 0xfffffffe <ok>
+configured out
+running
+blocked
+running
+not responding
+configured out
+running
+running
+running
+running
+normal
+normal
+warning
+normal
+normal
+warning
+ambient<*>
+normal
+ambient<*>
+normal
+normal
+critical
+normal
+normal
+critical
+normal
+ambient<*>
+normal
+normal
+ambient<*>
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+warning
+critical
+normal
+ambient<*>
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+normal
+warning
+warning
+warning
+ambient<*>
+warning
+normal
+ambient<*>
+ambient<*>
+normal
+ambient<*>
+warning
+warning
+normal
+warning
+normal
+ambient<*>
+warning
+ambient<*>
+ambient<*>
+normal
+warning
+normal
+ambient<*>
+warning
+warning
+warning
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+warning
+normal
+warning
+normal
+normal
+normal
+normal
+warning
+warning
+normal
+warning
+normal
+normal
+normal
+ambient<*>
+warning
+warning
+normal
+warning
+normal
+warning
+ambient<*>
+normal
+warning
+warning
+warning
+ambient<*>
+normal
+ambient<*>
+warning
+warning
+warning
+warning
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+normal
+ambient<*>
+normal
+warning
+normal
+ambient<*>
+normal
+ambient<*>
+warning
+critical
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+ambient<*>
+ambient<*>
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+warning
+normal
+normal
+warning
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+ambient<*>
+normal
+warning
+normal
+normal
+normal
+normal
+ambient<*>
+normal
+ambient<*>
+warning
+normal
+warning
+warning
+warning
+warning
+ambient<*>
+warning
+normal
+warning
+warning
+normal
+normal
+warning
+normal
+warning
+normal
+normal
+normal
+warning
+warning
+normal
+normal
+warning
+warning
+warning
+warning
+ambient<*>
+normal
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+normal
+ambient<*>
+warning
+normal
+normal
+ambient<*>
+normal
+warning
+ambient<*>
+warning
+normal
+normal
+normal
+warning
+ambient<*>
+warning
+warning
+normal
+warning
+ambient<*>
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+normal
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+critical
+normal
+ambient<*>
+normal
+ambient<*>
+normal
+ambient<*>
+normal
+warning
+normal
+warning
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+normal
+warning
+warning
+ambient<*>
+ambient<*>
+warning
+normal
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+warning
+warning
+warning
+warning
+warning
+normal
+warning
+ambient<*>
+ambient<*>
+ambient<*>
+normal
+warning
+normal
+warning
+warning
+normal
+warning
+normal
+warning
+warning
+normal
+warning
+normal
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+warning
+ambient<*>
+ambient<*>
+ambient<*>
+normal
+ambient<*>
+normal
+normal
+warning
+warning
+normal
+normal
+normal
+warning
+warning
+warning
+warning
+normal
+warning
+normal
+warning
+ambient<*>
+normal
+normal
+warning
+normal
+normal
+warning
+warning
+warning
+warning
+normal
+normal
+normal
+normal
+ambient<*>
+normal
+normal
+normal
+normal
+normal
+warning
+critical
+warning
+warning
+warning
+warning
+ambient<*>
+warning
+normal
+ambient<*>
+normal
+normal
+normal
+warning
+normal
+ambient<*>
+warning
+normal
+warning
+normal
+normal
+ambient<*>
+normal
+normal
+warning
+warning
+warning
+warning
+normal
+warning
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+critical
+warning
+warning
+normal
+warning
+warning
+warning
+ambient<*>
+normal
+ambient<*>
+normal
+normal
+normal
+warning
+ambient<*>
+warning
+ambient<*>
+normal
+warning
+warning
+warning
+normal
+critical
+warning
+warning
+warning
+critical
+ambient<*>
+warning
+ambient<*>
+normal
+warning
+ambient<*>
+normal
+warning
+normal
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+ambient<*>
+ambient<*>
+critical
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+critical
+normal
+warning
+normal
+warning
+normal
+normal
+normal
+normal
+warning
+normal
+normal
+normal
+normal
+warning
+normal
+normal
+normal
+warning
+normal
+warning
+critical
+normal
+warning
+warning
+warning
+critical
+warning
+normal
+warning
+ambient<*>
+warning
+warning
+warning
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+critical
+ambient<*>
+normal
+warning
+ambient<*>
+warning
+warning
+warning
+warning
+normal
+ambient<*>
+normal
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+warning
+warning
+warning
+normal
+warning
+ambient<*>
+warning
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+normal
+warning
+normal
+normal
+warning
+warning
+warning
+warning
+normal
+warning
+warning
+normal
+normal
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+normal
+warning
+normal
+warning
+warning
+warning
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+normal
+warning
+warning
+warning
+ambient<*>
+ambient<*>
+warning
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+warning
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+ambient<*>
+ambient<*>
+warning
+warning
+ambient<*>
+ambient<*>
+normal
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+ambient<*>
+warning
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+warning
+ambient<*>
+normal
+normal
+warning
+ambient<*>
+warning
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+normal
+ambient<*>
+warning
+normal
+ambient<*>
+normal
+normal
+ambient<*>
+ambient<*>
+warning
+ambient<*>
+ambient<*>
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+warning
+warning
+ambient<*>
+ambient<*>
+warning
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+normal
+ambient<*>
+warning
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+ambient<*>
+ambient<*>
+warning
+normal
+normal
+warning
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+normal
+normal
+normal
+warning
+ambient<*>
+normal
+normal
+ambient<*>
+ambient<*>
+warning
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+normal
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+critical
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+critical
+ambient<*>
+normal
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+normal
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+warning
+critical
+normal
+normal
+ambient<*>
+warning
+normal
+ambient<*>
+ambient<*>
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+ambient<*>
+critical
+normal
+ambient<*>
+ambient<*>
+ambient<*>
+normal
+normal
+normal
+warning
+warning
+ambient<*>
+normal
+critical
+warning
+warning
+normal
+warning
+normal
+warning
+ambient<*>
+ambient<*>
+ambient<*>
+warning
+warning
+critical
+warning
+Link <*>
+Link <*>
+Link <*>
+Link <*>
+Link <*>
+Link <*>
+Link in reset
+Link <*>
+Link <*>
+Link in reset
+Link <*>
+Link <*>
+Link <*>
+Link <*>
+Link <*>
+Link <*>
+Link in reset
+Link <*>
+Link <*>
+Link in reset
+Link in reset
+Link in reset
+Link in reset
+Linkerror event interval expired
+Linkerror event interval expired
+risBoot (command 1903) Error: Timed out while waiting for SRM prompt: <ABORT code completed>
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+boot (command 2092) Error: HALT asserted\ cannot continue
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Failed subcommands 3406
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+Linkerror event interval expired
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+link errors remain current
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>

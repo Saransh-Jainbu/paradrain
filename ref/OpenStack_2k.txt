@@ -1,0 +1,2000 @@
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d] VM <*> (Lifecycle Event)
+[instance: b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d] VM <*> (Lifecycle Event)
+[instance: b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d] VM <*> (Lifecycle Event)
+[instance: b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d] Instance <*> successfully.
+[instance: b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d] VM <*> (Lifecycle Event)
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+[instance: b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d] Took <*>.<*> seconds to build instance.
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+Total usable vcpus: <*>, total allocated vcpus: <*>
+Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[]
+Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d] Terminating instance
+[instance: b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d] Deleting instance files /var/lib/nova/instances/b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d_del
+[instance: b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d] Deletion of <*>complete
+[instance: b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d] Took <*>.<*> seconds to deallocate network for instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] <*> limit not specified, defaulting to unlimited
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] <*> limit not specified, defaulting to unlimited
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: b<*>-fe<*>a-<*>b-b<*>cc-<*>e<*>b<*>cd<*>d] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] VM <*> (Lifecycle Event)
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] VM <*> (Lifecycle Event)
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] VM <*> (Lifecycle Event)
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] Instance <*> successfully.
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] VM <*> (Lifecycle Event)
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] Took <*>.<*> seconds to build instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Successfully synced instances from host 'cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us'.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Running instance usage audit for host cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us from <*>-<*>-<*> <*>:<*>:<*> to <*>-<*>-<*> <*>:<*>:<*>. <*> instances.
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] Instance <*> successfully.
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] Deleting instance files /var/lib/nova/instances/<*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>_del
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] Deletion of <*>complete
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] Took <*>.<*> seconds to deallocate network for instance.
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] <*> limit not specified, defaulting to unlimited
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] <*> limit not specified, defaulting to unlimited
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Total usable vcpus: <*>, total allocated vcpus: <*>
+Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[]
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] <*> <*>
+Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>abccce-<*>d<*>f-<*>e<*>-b<*>d<*>-<*>b<*>ab<*>e<*>b<*>] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] VM <*> (Lifecycle Event)
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] VM <*> (Lifecycle Event)
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] VM <*> (Lifecycle Event)
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] Instance <*> successfully.
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] VM <*> (Lifecycle Event)
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] Took <*>.<*> seconds to build instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] Deleting instance files /var/lib/nova/instances/b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>_del
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] Deletion of <*>complete
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] Took <*>.<*> seconds to deallocate network for instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Base or swap file too young to remove: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] <*> limit not specified, defaulting to unlimited
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] <*> limit not specified, defaulting to unlimited
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: b<*>ef<*>-ba<*>d-<*>ae-bf<*>a-<*>cba<*>a<*>] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] VM <*> (Lifecycle Event)
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] VM <*> (Lifecycle Event)
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] Instance <*> successfully.
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] VM <*> (Lifecycle Event)
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] Took <*>.<*> seconds to build instance.
+Total usable vcpus: <*>, total allocated vcpus: <*>
+Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[]
+Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] Deleting instance files /var/lib/nova/instances/<*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf_del
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] Deletion of <*>complete
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] Took <*>.<*> seconds to deallocate network for instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Base or swap file too young to remove: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] <*> limit not specified, defaulting to unlimited
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] <*> limit not specified, defaulting to unlimited
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>dc<*>-<*>-<*>cc-<*>e-<*>b<*>c<*>dcf] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] VM <*> (Lifecycle Event)
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] VM <*> (Lifecycle Event)
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] Instance <*> successfully.
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] VM <*> (Lifecycle Event)
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] Took <*>.<*> seconds to build instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Successfully synced instances from host 'cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us'.
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] Deleting instance files /var/lib/nova/instances/<*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c_del
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] Deletion of <*>complete
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] Took <*>.<*> seconds to deallocate network for instance.
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+Total usable vcpus: <*>, total allocated vcpus: <*>
+Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[]
+Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] <*> limit not specified, defaulting to unlimited
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] <*> limit not specified, defaulting to unlimited
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>b-<*>f<*>-<*>-<*>fc<*>b<*>a<*>c] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] VM <*> (Lifecycle Event)
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] VM <*> (Lifecycle Event)
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] Instance <*> successfully.
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] VM <*> (Lifecycle Event)
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] Took <*>.<*> seconds to build instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] Deleting instance files /var/lib/nova/instances/<*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>_del
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] Deletion of <*>complete
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] Took <*>.<*> seconds to deallocate network for instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] <*> limit not specified, defaulting to unlimited
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] <*> limit not specified, defaulting to unlimited
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>cc<*>f-<*>cb<*>-<*>d<*>-<*>c-f<*>a<*>d<*>f<*>c<*>] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] VM <*> (Lifecycle Event)
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Total usable vcpus: <*>, total allocated vcpus: <*>
+Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[]
+Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] VM <*> (Lifecycle Event)
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] Instance <*> successfully.
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] VM <*> (Lifecycle Event)
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] Took <*>.<*> seconds to build instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] <*> <*>
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] Deleting instance files /var/lib/nova/instances/af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>_del
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] Deletion of <*>complete
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] Took <*>.<*> seconds to deallocate network for instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Base or swap file too young to remove: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] <*> limit not specified, defaulting to unlimited
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] <*> limit not specified, defaulting to unlimited
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: af<*>f<*>-f<*>d<*>-<*>-b<*>-c<*>c<*>aa<*>] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] VM <*> (Lifecycle Event)
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] VM <*> (Lifecycle Event)
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+The instance sync for host 'cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us' did not match. Re-created its InstanceList.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] VM <*> (Lifecycle Event)
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] Instance <*> successfully.
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] VM <*> (Lifecycle Event)
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] Took <*>.<*> seconds to build instance.
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] Deleting instance files /var/lib/nova/instances/ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f_del
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] Deletion of <*>complete
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] Took <*>.<*> seconds to deallocate network for instance.
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+Total usable vcpus: <*>, total allocated vcpus: <*>
+Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[]
+Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] <*> limit not specified, defaulting to unlimited
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] <*> limit not specified, defaulting to unlimited
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: ae<*>a<*>b<*>d-eec<*>-<*>bb-b<*>a-c<*>d<*>b<*>f] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] VM <*> (Lifecycle Event)
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] VM <*> (Lifecycle Event)
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] During sync_power_state the instance has a pending task (spawning). Skip.
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] VM <*> (Lifecycle Event)
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] Instance <*> successfully.
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] VM <*> (Lifecycle Event)
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] Took <*>.<*> seconds to build instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] Deleting instance files /var/lib/nova/instances/<*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>_del
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] Deletion of <*>complete
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] Took <*>.<*> seconds to deallocate network for instance.
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Base or swap file too young to remove: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] <*> limit not specified, defaulting to unlimited
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] <*> limit not specified, defaulting to unlimited
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>-<*>f<*>-<*>da<*>-b<*>ee-<*>d<*>cc<*>e<*>] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] VM <*> (Lifecycle Event)
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] VM <*> (Lifecycle Event)
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+Total usable vcpus: <*>, total allocated vcpus: <*>
+Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[]
+Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] VM <*> (Lifecycle Event)
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] Instance <*> successfully.
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] VM <*> (Lifecycle Event)
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] Took <*>.<*> seconds to build instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] Deleting instance files /var/lib/nova/instances/fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e_del
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] Deletion of <*>complete
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] Took <*>.<*> seconds to deallocate network for instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] <*> limit not specified, defaulting to unlimited
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] <*> limit not specified, defaulting to unlimited
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: fecdd<*>a<*>-<*>ca<*>-<*>c<*>-<*>-<*>b<*>f<*>e] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] VM <*> (Lifecycle Event)
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] VM <*> (Lifecycle Event)
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+The instance sync for host 'cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us' did not match. Re-created its InstanceList.
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] VM <*> (Lifecycle Event)
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] Instance <*> successfully.
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] VM <*> (Lifecycle Event)
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] Took <*>.<*> seconds to build instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] Deleting instance files /var/lib/nova/instances/<*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf_del
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] Deletion of <*>complete
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] Took <*>.<*> seconds to deallocate network for instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+Total usable vcpus: <*>, total allocated vcpus: <*>
+Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[]
+Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] <*> limit not specified, defaulting to unlimited
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] <*> limit not specified, defaulting to unlimited
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>a<*>d<*>-<*>b<*>-<*>c<*>-b<*>-<*>a<*>cadf] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] VM <*> (Lifecycle Event)
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] VM <*> (Lifecycle Event)
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] During sync_power_state the instance has a pending task (spawning). Skip.
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] VM <*> (Lifecycle Event)
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] Instance <*> successfully.
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] VM <*> (Lifecycle Event)
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] Took <*>.<*> seconds to build instance.
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] <*> <*>
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] Deleting instance files /var/lib/nova/instances/d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c_del
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] Deletion of <*>complete
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] Took <*>.<*> seconds to deallocate network for instance.
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] <*> limit not specified, defaulting to unlimited
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] <*> limit not specified, defaulting to unlimited
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>eb-<*>d<*>a-<*>aa<*>-ba<*>b-<*>d<*>f<*>f<*>c] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+Total usable vcpus: <*>, total allocated vcpus: <*>
+Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[]
+Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] VM <*> (Lifecycle Event)
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] VM <*> (Lifecycle Event)
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] VM <*> (Lifecycle Event)
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] Instance <*> successfully.
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] VM <*> (Lifecycle Event)
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] Took <*>.<*> seconds to build instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] Deleting instance files /var/lib/nova/instances/<*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>_del
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] Deletion of <*>complete
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] Took <*>.<*> seconds to deallocate network for instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] <*> limit not specified, defaulting to unlimited
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] <*> limit not specified, defaulting to unlimited
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>ea<*>-cbf<*>-<*>f<*>e-<*>fe-<*>fd<*>f<*>] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] VM <*> (Lifecycle Event)
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] VM <*> (Lifecycle Event)
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+The instance sync for host 'cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us' did not match. Re-created its InstanceList.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] Instance <*> successfully.
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] VM <*> (Lifecycle Event)
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] Took <*>.<*> seconds to build instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] Deleting instance files /var/lib/nova/instances/<*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>_del
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] Deletion of <*>complete
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] Took <*>.<*> seconds to deallocate network for instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+Total usable vcpus: <*>, total allocated vcpus: <*>
+Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[]
+Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Base or swap file too young to remove: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] <*> limit not specified, defaulting to unlimited
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] <*> limit not specified, defaulting to unlimited
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>c<*>b-c<*>b-<*>c<*>-b<*>-<*>afe<*>f<*>ff<*>] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+While synchronizing instance power states, found <*> instances in the database and <*> instances on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] VM <*> (Lifecycle Event)
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] VM <*> (Lifecycle Event)
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] Instance <*> successfully.
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] VM <*> (Lifecycle Event)
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] Took <*>.<*> seconds to build instance.
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] Deleting instance files /var/lib/nova/instances/bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e_del
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] Deletion of <*>complete
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] Took <*>.<*> seconds to deallocate network for instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] <*> limit not specified, defaulting to unlimited
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] <*> limit not specified, defaulting to unlimited
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: bf<*>c<*>d-f<*>-<*>-a<*>e-e<*>da<*>e] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+Total usable vcpus: <*>, total allocated vcpus: <*>
+Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[]
+Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] VM <*> (Lifecycle Event)
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] VM <*> (Lifecycle Event)
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] VM <*> (Lifecycle Event)
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] Instance <*> successfully.
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] VM <*> (Lifecycle Event)
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] Took <*>.<*> seconds to build instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] Deleting instance files /var/lib/nova/instances/be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc_del
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] Deletion of <*>complete
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] Took <*>.<*> seconds to deallocate network for instance.
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] <*> limit not specified, defaulting to unlimited
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] <*> limit not specified, defaulting to unlimited
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: be<*>e<*>-<*>cc<*>-<*>f<*>-<*>-<*>c<*>a<*>a<*>bc] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] VM <*> (Lifecycle Event)
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] VM <*> (Lifecycle Event)
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] During sync_power_state the instance has a pending task (spawning). Skip.
+The instance sync for host 'cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us' did not match. Re-created its InstanceList.
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] VM <*> (Lifecycle Event)
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] Instance <*> successfully.
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] Took <*>.<*> seconds to build instance.
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] Deleting instance files /var/lib/nova/instances/a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d_del
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] Deletion of <*>complete
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] Took <*>.<*> seconds to deallocate network for instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Total usable vcpus: <*>, total allocated vcpus: <*>
+Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[]
+Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Base or swap file too young to remove: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] <*> limit not specified, defaulting to unlimited
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] <*> limit not specified, defaulting to unlimited
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: a<*>cf<*>-<*>bb-<*>-a<*>d-<*>c<*>ac<*>a<*>d] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] VM <*> (Lifecycle Event)
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] VM <*> (Lifecycle Event)
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] VM <*> (Lifecycle Event)
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] Instance <*> successfully.
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] VM <*> (Lifecycle Event)
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] Took <*>.<*> seconds to build instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] Deleting instance files /var/lib/nova/instances/d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d_del
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] Deletion of <*>complete
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] Took <*>.<*> seconds to deallocate network for instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+HTTP exception thrown: No instances found for any event
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Base or swap file too young to remove: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] <*> limit not specified, defaulting to unlimited
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] <*> limit not specified, defaulting to unlimited
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>a<*>b-<*>-<*>-bdcc-<*>b<*>d<*>d] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+Total usable vcpus: <*>, total allocated vcpus: <*>
+Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[]
+Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] VM <*> (Lifecycle Event)
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] VM <*> (Lifecycle Event)
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] VM <*> (Lifecycle Event)
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] Instance <*> successfully.
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] VM <*> (Lifecycle Event)
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] Took <*>.<*> seconds to build instance.
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] Deleting instance files /var/lib/nova/instances/d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e_del
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] Deletion of <*>complete
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] Took <*>.<*> seconds to deallocate network for instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] <*> limit not specified, defaulting to unlimited
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] <*> limit not specified, defaulting to unlimited
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: d<*>b<*>bd<*>-<*>-<*>-<*>-fffdd<*>ea<*>e] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] VM <*> (Lifecycle Event)
+The instance sync for host 'cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us' did not match. Re-created its InstanceList.
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] VM <*> (Lifecycle Event)
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] Instance <*> successfully.
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] VM <*> (Lifecycle Event)
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] Took <*>.<*> seconds to build instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] Deleting instance files /var/lib/nova/instances/<*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>_del
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] Deletion of <*>complete
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] Took <*>.<*> seconds to deallocate network for instance.
+Total usable vcpus: <*>, total allocated vcpus: <*>
+Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[]
+Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Base or swap file too young to remove: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] <*> limit not specified, defaulting to unlimited
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] <*> limit not specified, defaulting to unlimited
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: <*>e<*>a-<*>fe<*>-<*>-<*>b<*>-<*>ac<*>e<*>] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] VM <*> (Lifecycle Event)
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] VM <*> (Lifecycle Event)
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] VM <*> (Lifecycle Event)
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] Instance <*> successfully.
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] VM <*> (Lifecycle Event)
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] Took <*>.<*> seconds to build instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] <*> <*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] Deleting instance files /var/lib/nova/instances/c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf_del
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] Deletion of <*>complete
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] Took <*>.<*> seconds to <*> the instance on the hypervisor.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] Took <*>.<*> seconds to deallocate network for instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+HTTP exception thrown: No instances found for any event
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Base or swap file too young to remove: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] <*> <*> <*> MB, <*> <*>.<*> MB
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] <*> limit not specified, defaulting to unlimited
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] Total <*> <*> <*> used: <*>.<*> <*>
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] <*> limit not specified, defaulting to unlimited
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: c<*>f<*>f<*>-<*>c-<*>ea<*>-b<*>e<*>-<*>edfcfbf] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Total usable vcpus: <*>, total allocated vcpus: <*>
+Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[]
+Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] VM <*> (Lifecycle Event)
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] VM <*> (Lifecycle Event)
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] During sync_power_state the instance has a pending task (spawning). Skip.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Creating event <*> for instance <*>
+<*> "POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] VM <*> (Lifecycle Event)
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] Instance <*> successfully.
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] Took <*>.<*> seconds to spawn the instance on the hypervisor.
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] During sync_power_state the instance has a pending task (spawning). Skip.
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] VM <*> (Lifecycle Event)
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] Took <*>.<*> seconds to build instance.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking
+image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+<*> "DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] <*> <*>
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>
+[instance: faf<*>ea-cba<*>-<*>e<*>b-<*>f<*>-<*>a<*>bc<*>f] Instance <*> successfully.
+<*> "GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>

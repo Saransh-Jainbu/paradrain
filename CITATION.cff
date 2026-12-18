@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ParaDrain: Exact Parallel Log Template Mining on Multicore CPUs"
+type: software
+authors:
+  - family-names: Jain
+    given-names: Saransh
+  - family-names: Singh
+    given-names: Anousha
+abstract: >-
+  ParaDrain is a shared-memory parallel implementation of the Drain log parser whose
+  per-line output is byte-identical to the reference Python implementation on all 14
+  Loghub-2.0 datasets. It combines parallel preprocessing, exact partitioning by message
+  length, and speculative batch matching with per-leaf change logs.
+license: Apache-2.0
+repository-code: "https://github.com/Saransh-Jainbu/paradrain"
+date-released: "2026-12-18"
+keywords:
+  - log parsing
+  - Drain
+  - parallel computing
+  - OpenMP

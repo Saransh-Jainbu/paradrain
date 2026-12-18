@@ -1,0 +1,2000 @@
+onStandStepChanged <*>
+<*> <*> 0 <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7007##548365##8661##12361##27173954
+onStandStepChanged <*>
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+<*> <*> 0 <*>
+onStandStepChanged <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7008##548365##8661##12456##27174269
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7009##548365##8661##12551##27174951
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7011##548365##8661##12646##27175461
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7012##548365##8661##12741##27176464
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7013##548365##8661##12836##27176966
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7014##548365##8661##12931##27177463
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7015##548365##8661##13026##27177962
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+onReceive action: <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7017##548365##8661##13121##27179330
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+isScreenOn true
+screen status unknown,think screen on
+REPORT : <*> <*> <*> <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7017##548365##8661##13216##27179417
+onStandStepChanged <*>
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7018##548365##8661##13311##27179732
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7019##548365##8661##13406##27180468
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7020##548365##8661##13501##27180976
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7021##548365##8661##13596##27181971
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7022##548365##8661##13691##27182468
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7023##548365##8661##13786##27182973
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7024##548365##8661##13881##27183469
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7025##548365##8661##13976##27183974
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7026##548365##8661##14071##27184972
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7027##548365##8661##14166##27185467
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7028##548365##8661##14261##27185977
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7029##548365##8661##14356##27186469
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7030##548365##8661##14451##27187468
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7031##548365##8661##14546##27187968
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7032##548365##8661##14641##27188471
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7033##548365##8661##14736##27189469
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7034##548365##8661##14831##27189969
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7035##548365##8661##14926##27190469
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7036##548365##8661##15021##27190970
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7037##548365##8661##15116##27191969
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7038##548365##8661##15211##27192478
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7039##548365##8661##15306##27192971
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7040##548365##8661##15401##27193971
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7041##548365##8661##15496##27194480
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7042##548365##8661##15591##27195470
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7044##548365##8661##15686##27196480
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7045##548365##8661##15781##27196970
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7047##548365##8661##15876##27197972
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7048##548365##8661##15971##27198970
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7050##548365##8661##16066##27199969
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7052##548365##8661##16161##27200470
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038440000##7053##548365##8661##16256##27202475
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+processHandleBroadcastAction <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038500000##7054##548458##8661##16256##27204469
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038500000##7054##548551##8661##16256##27205469
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7054##548552##8661##16256##27283470
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7056##548553##8661##16256##27284971
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7058##548554##8661##16256##27285475
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7060##548555##8661##16256##27285968
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7062##548556##8661##16256##27286470
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7064##548557##8661##16256##27286970
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7066##548558##8661##16256##27287469
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7068##548559##8661##16256##27287972
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7070##548560##8661##16256##27288471
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7071##548561##8661##16256##27288973
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7074##548562##8661##16256##27289470
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7074##548563##8661##16256##27292475
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7075##548564##8661##16256##27309470
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7077##548565##8661##16256##27309969
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7079##548566##8661##16256##27310473
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7081##548567##8661##16256##27310970
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7083##548568##8661##16256##27311472
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7084##548569##8661##16256##27311970
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7086##548570##8661##16256##27312467
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7088##548571##8661##16256##27312967
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7090##548572##8661##16256##27313468
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7092##548573##8661##16256##27313974
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7094##548574##8661##16256##27314468
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7095##548575##8661##16256##27314968
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7097##548576##8661##16256##27315469
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7099##548577##8661##16256##27315983
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7101##548578##8661##16256##27316470
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7102##548579##8661##16256##27317468
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7103##548580##8661##16256##27318472
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7104##548581##8661##16256##27319473
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7105##548582##8661##16256##27319968
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7106##548583##8661##16256##27320969
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7107##548584##8661##16256##27321969
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038560000##7109##548585##8661##16256##27322469
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+processHandleBroadcastAction <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038620000##7111##548640##8661##16256##27324478
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038620000##7112##548695##8661##16256##27325968
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038620000##7113##548750##8661##16256##27326969
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038620000##7114##548805##8661##16256##27329972
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038620000##7114##548860##8661##16256##27330470
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7117##548865##8661##16256##27392475
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7122##548870##8661##16256##27392978
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7124##548875##8661##16256##27393470
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7126##548880##8661##16256##27393971
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7128##548885##8661##16256##27394469
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7130##548890##8661##16256##27394969
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7132##548895##8661##16256##27395468
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7135##548900##8661##16256##27395969
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7139##548905##8661##16256##27396473
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7140##548910##8661##16256##27396969
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7154##548915##8661##16256##27398975
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7154##548920##8661##16256##27400475
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onReceive action: <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7160##548925##8661##16256##27442097
+onStandStepChanged <*>
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7160##548930##8661##16256##27442416
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+flushTempCacheToDB by stand
+Alarm uploadStaticsToDB totalSteps=7163Calories:153367Floor:240Distance:5112
+writeDataToDB size 327
+upLoadOneMinuteDataToEngine <*>
+upLoadOneMinuteDataToEngine <*>
+upLoadOneMinuteDataToEngine <*>
+upLoadOneMinuteDataToEngine <*>
+upLoadOneMinuteDataToEngine <*>
+getBinderPackageName packageName = com.huawei.health
+getBinderPackageName packageName = com.huawei.health
+getAppContext() isAppValid health or wear, packageName = com.huawei.health
+<*> <*> 0 <*>
+getBinderPackageName packageName = com.huawei.health
+getBinderPackageName packageName = com.huawei.health
+insertHiHealthData() checkAppType 0 appID = 1
+insertHiHealthData() size = <*> = 1,One Data Type = <*> = com.huawei.health,writeStatType = 0
+saveHealthDetailData() deviceID = 2,clientID=1,id=1
+saveStatData() type <*> = 1513958400000,statClient = 2,who is 1
+new date =20171223, <*>
+saveStatData() type <*> = 1513958400000,statClient = 2,who is 1
+new date =20171223, <*>
+saveHealthDetailData() saveOneDetailData fail hiHealthData = 1513958400000,type = <*>
+saveStatData() type <*> = 1513958400000,statClient = 2,who is 1
+new date =20171223, <*>
+saveHealthDetailData() saveOneDetailData fail hiHealthData = 1513958400000,type = <*>
+saveStatData() type <*> = 1513958400000,statClient = 2,who is 1
+new date =20171223, <*>
+bulkSaveDetailHiHealthData() size = <*> = <*>
+startListenerChange subscribeList = [1]
+insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = 4,errorMessage = ERR_DATA_INSERT
+insertHiHealthData() end totalTime = <*>
+uploadStaticsToDB() onResult type = 4 obj=true
+uploadStaticsToDB failed message=true
+checkInsertStatus <*> or <*> is enough
+getBinderPackageName packageName = com.huawei.health
+getBinderPackageName packageName = com.huawei.health
+getAppContext() isAppValid health or wear, packageName = com.huawei.health
+checkInsertStatus <*> or <*> is enough
+stepSyncOrNot appSynTimes is 0, statsyncTimes is 0
+startInsertSportSync start auto sync,app is 1
+getBinderPackageName packageName = com.huawei.health
+checkFirstSyncByType no such data in db ,type is 1 deviceCode is 0
+startInsertSportSync first 500 steps sync,do all sync
+getBinderPackageName packageName = com.huawei.health
+startSync hiSyncOption = <*> syncMethod=2, syncScope=0, syncDataType=20000, syncModel=2, pushAction=0},app = 1 who = 1
+insertHiHealthData() checkAppType 0 appID = 1
+insertHiHealthData() size = <*> = 1,One Data Type = <*> = com.huawei.health,writeStatType = 0
+needAutoSync autoSyncSwitch is open
+saveHealthDetailData() deviceID = 2,clientID=1,id=1
+initDataPrivacy the dataPrivacy switch is open, start push health data!
+initDataPrivacy the dataPrivacy is true
+initUserPrivacy the userPrivacy switch is open, start push user data!
+initUserPrivacy the userPrivacy is true
+ifCanSync not! no cloud version
+sendSyncFailedBroadcast
+bulkSaveDetailHiHealthData() size = <*> = <*>
+new date =20171223, <*>
+new date =20171223, <*>
+new date =20171223, <*>
+new date =20171223, <*>
+new date =20171223, <*>
+new date =20171223, <*>
+new date =20171223, <*>
+new date =20171223, <*>
+new date =20171223, <*>
+new date =20171223, <*>
+new date =20171223, <*>
+new date =20171223, <*>
+new date =20171223, <*>
+saveRealTimeHealthDatasStat() size = 1,totalTime = 48
+startListenerChange subscribeList = [1]
+insertHiHealthData() end totalTime = <*>
+InsertCallBack() onSuccess type = 0 data=true
+InsertEvent success begin:25233975 end:25233979
+setWriteDBLastDataMinute=25233979
+setWriteDBLastDataMinute success
+flush2DB result success
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7163##548935##8661##16256##27442827
+checkInsertStatus <*> or <*> is enough
+calculateCaloriesWithCache <*>
+checkInsertStatus <*> or <*> is enough
+stepSyncOrNot appSynTimes is 0, statsyncTimes is 0
+startInsertSportSync start auto sync,app is 1
+checkFirstSyncByType no such data in db ,type is 1 deviceCode is 0
+startInsertSportSync first 500 steps sync,do all sync
+startSync hiSyncOption = <*> syncMethod=2, syncScope=0, syncDataType=20000, syncModel=2, pushAction=0},app = 1 who = 1
+needAutoSync autoSyncSwitch is open
+calculateAltitudeWithCache <*>
+initDataPrivacy the dataPrivacy switch is open, start push health data!
+initDataPrivacy the dataPrivacy is true
+initUserPrivacy the userPrivacy switch is open, start push user data!
+initUserPrivacy the userPrivacy is true
+ifCanSync not! no cloud version
+sendSyncFailedBroadcast
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7165##548940##8661##16256##27443484
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038680000##7167##548945##8661##16256##27443986
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+processHandleBroadcastAction <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038740000##7170##548996##8661##16256##27444484
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038740000##7173##549047##8661##16256##27444985
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038740000##7174##549098##8661##16256##27445485
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038740000##7176##549149##8661##16256##27445983
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038740000##7179##549200##8661##16256##27446483
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038740000##7181##549251##8661##16256##27446989
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038740000##7183##549302##8661##16256##27447483
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038740000##7185##549353##8661##16256##27448486
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038740000##7186##549404##8661##16256##27448983
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038740000##7187##549455##8661##16256##27449982
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038740000##7188##549506##8661##16256##27451985
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038740000##7189##549557##8661##16256##27452491
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038740000##7189##549608##8661##16256##27457484
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038740000##7189##549659##8661##16256##27460494
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038980000##7189##549659##8661##16256##27706526
+onStandStepChanged <*>
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+processHandleBroadcastAction <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038980000##7189##549659##8661##16256##27706835
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038980000##7189##549659##8661##16256##27736503
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038980000##7189##549659##8661##16256##27738504
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514038980000##7189##549659##8661##16256##27743510
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514039340000##7189##549659##8661##16256##28068346
+onStandStepChanged <*>
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514039340000##7189##549659##8661##16256##28068666
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514039400000##7189##549659##8661##16256##28136544
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onReceive action: <*>
+onStandStepChanged <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514039400000##7189##549659##8661##16256##28163940
+onStandStepChanged <*>
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+timeStamp <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514039400000##7189##549659##8661##16256##28164276
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+startTimer start autoSync
+startSync hiSyncOption = <*> syncMethod=2, syncScope=0, syncDataType=20000, syncModel=2, pushAction=0},app = 1 who = 1
+stepSyncOrNot appSynTimes is 0
+needAutoSync autoSyncSwitch is open
+initDataPrivacy the dataPrivacy switch is open, start push health data!
+initDataPrivacy the dataPrivacy is true
+initUserPrivacy the userPrivacy switch is open, start push user data!
+initUserPrivacy the userPrivacy is true
+ifCanSync not! no cloud version
+sendSyncFailedBroadcast
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514039520000##7189##549659##8661##16256##28234547
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onReceive action: <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514039520000##7189##549659##8661##16256##28270623
+onStandStepChanged <*>
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514039520000##7189##549659##8661##16256##28270935
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514039760000##7189##549659##8661##16256##28479559
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514039880000##7189##549659##8661##16256##28609620
+onStandStepChanged <*>
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+timeStamp <*>
+processHandleBroadcastAction <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514039880000##7189##549659##8661##16256##28609933
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040240000##7189##549659##8661##16256##28993578
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040240000##7189##549659##8661##16256##28999575
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040600000##7189##549659##8661##16256##29307585
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onReceive action: <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040600000##7189##549659##8661##16256##29341612
+onStandStepChanged <*>
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040600000##7189##549659##8661##16256##29341927
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040600000##7189##549659##8661##16256##29344951
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040600000##7189##549659##8661##16256##29353602
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onReceive action: <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040660000##7189##549659##8661##16256##29409806
+onStandStepChanged <*>
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040660000##7189##549659##8661##16256##29410120
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040660000##7189##549659##8661##16256##29410605
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040660000##7189##549659##8661##16256##29416607
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onReceive action: <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040720000##7189##549659##8661##16256##29425533
+onStandStepChanged <*>
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+timeStamp <*>
+processHandleBroadcastAction <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040720000##7189##549659##8661##16256##29425847
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040720000##7189##549659##8661##16256##29431618
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onReceive action: <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040720000##7189##549659##8661##16256##29437037
+onStandStepChanged <*>
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040720000##7189##549659##8661##16256##29437358
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040780000##7189##549659##8661##16256##29539649
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onReceive action: <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040840000##7189##549659##8661##16256##29600053
+onStandStepChanged <*>
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514040840000##7189##549659##8661##16256##29600372
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+onStandStepChanged <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041560000##7189##549659##8661##16256##30270445
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+processHandleBroadcastAction <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041560000##7189##549659##8661##16256##30270764
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041560000##7189##549659##8661##16256##30271693
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+getTodaySportData mStepsRecordManager=com.huawei.health.g.c@8a2a501
+REPORT : <*> <*> <*> <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041560000##7189##549659##8661##16256##30314585
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+getTodaySportData mStepsRecordManager=com.huawei.health.g.c@8a2a501
+getTodaySportData mStepsRecordManager=com.huawei.health.g.c@8a2a501
+REPORT : <*> <*> <*> <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041560000##7189##549659##8661##16256##30315546
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+getTodaySportData mStepsRecordManager=com.huawei.health.g.c@8a2a501
+processHandleBroadcastAction <*>
+getTodaySportData mStepsRecordManager=com.huawei.health.g.c@8a2a501
+REPORT : <*> <*> <*> <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041620000##7189##549659##8661##16256##30333554
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+getTodaySportData mStepsRecordManager=com.huawei.health.g.c@8a2a501
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041620000##7189##549659##8661##16256##30343722
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041980000##7189##549659##8661##16256##30708710
+onStandStepChanged <*>
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+timeStamp <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041980000##7189##549659##8661##16256##30709030
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041980000##7189##549659##8661##16256##30709727
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041980000##7191##549659##8661##16256##30727229
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041980000##7192##549659##8661##16256##30727733
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041980000##7193##549659##8661##16256##30728232
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041980000##7196##549659##8661##16256##30728728
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041980000##7198##549659##8661##16256##30729233
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041980000##7200##549659##8661##16256##30729733
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041980000##7202##549659##8661##16256##30730227
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041980000##7205##549659##8661##16256##30730728
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041980000##7208##549659##8661##16256##30731232
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041980000##7211##549659##8661##16256##30731730
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041980000##7212##549659##8661##16256##30732729
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041980000##7214##549659##8661##16256##30733226
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514041980000##7214##549659##8661##16256##30736730
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514042100000##7214##549659##8661##16256##30827730
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onReceive action: <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+<*> <*> 0 <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514042160000##7214##549659##8661##16256##30905315
+onStandStepChanged <*>
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+timeStamp <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514042160000##7214##549659##8661##16256##30905625
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+onReceive action: <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+flush sensor data
+onStandStepChanged <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514042160000##7214##549659##8661##16256##30906310
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514042160000##7214##549659##8661##16256##30906710
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514042280000##7214##549659##8661##16256##31004759
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514042280000##7214##549659##8661##16256##31005759
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514042520000##7214##549659##8661##16256##31239760
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514042520000##7214##549659##8661##16256##31243766
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514042880000##7214##549659##8661##16256##31588757
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514042880000##7214##549659##8661##16256##31589757
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+startTimer start autoSync
+startSync hiSyncOption = <*> syncMethod=2, syncScope=0, syncDataType=20000, syncModel=2, pushAction=0},app = 1 who = 1
+stepSyncOrNot appSynTimes is 0
+needAutoSync autoSyncSwitch is open
+initDataPrivacy the dataPrivacy switch is open, start push health data!
+initDataPrivacy the dataPrivacy is true
+initUserPrivacy the userPrivacy switch is open, start push user data!
+initUserPrivacy the userPrivacy is true
+ifCanSync not! no cloud version
+sendSyncFailedBroadcast
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514043360000##7214##549659##8661##16256##32078759
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514043360000##7214##549659##8661##16256##32080760
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514043540000##7214##549659##8661##16256##32254765
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514043540000##7214##549659##8661##16256##32258759
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514043660000##7214##549659##8661##16256##32403526
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514043900000##7214##549659##8661##16256##32611763
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514043900000##7214##549659##8661##16256##32618758
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044140000##7214##549659##8661##16256##32893026
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044260000##7214##549659##8661##16256##33021763
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044320000##7214##549659##8661##16256##33024761
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044320000##7214##549659##8661##16256##33039758
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044320000##7214##549659##8661##16256##33041763
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044320000##7214##549659##8661##16256##33049759
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044320000##7214##549659##8661##16256##33055760
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044320000##7214##549659##8661##16256##33064766
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044320000##7214##549659##8661##16256##33066759
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044320000##7214##549659##8661##16256##33075759
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044320000##7214##549659##8661##16256##33081765
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044380000##7214##549659##8661##16256##33112771
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044380000##7214##549659##8661##16256##33113758
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044380000##7214##549659##8661##16256##33118758
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044380000##7214##549659##8661##16256##33119761
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044380000##7214##549659##8661##16256##33129767
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044380000##7214##549659##8661##16256##33131773
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044380000##7214##549659##8661##16256##33138759
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044380000##7214##549659##8661##16256##33140770
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044440000##7214##549659##8661##16256##33168762
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044440000##7214##549659##8661##16256##33169760
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044500000##7214##549659##8661##16256##33216767
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044500000##7214##549659##8661##16256##33217764
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044500000##7214##549659##8661##16256##33232763
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044500000##7214##549659##8661##16256##33239758
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044560000##7214##549659##8661##16256##33298759
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044560000##7214##549659##8661##16256##33306763
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+theDayChanged 1514044800216
+initEnviroument
+getStepCounterStatus
+getStepCounterStatus= true
+reStartStepCounter
+onStandStepChanged <*>
+registersensorsuccess: true
+clear()
+getTodayBasicStandardSteps= <*>
+tryToRecordAsBasicStepData bWrite true
+getDiffTotalSteps= <*>
+setBasicStandardSteps basicStandardStep=3786 restartSteps=0
+setDiffTotalSteps=0
+getTodayTotalDetailSteps = <*>
+getTodayBasicStandardSteps= <*>
+getDiffTotalSteps= <*>
+tryToReloadTodayBasicSteps1514044800223|3786|0|0
+reload : 3786 restar 0
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044740000##0##549659##8661##16256##33444553
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+REPORT : <*> <*> <*> <*>
+next day:steps0mLastReport7214
+setGoalNotifiShownRecord 1514044800237 false
+closeNotification...
+deleteHealthNotification()
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044740000##0##549659##8661##16256##33444943
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044740000##0##549659##8661##16256##33449757
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514044740000##0##549659##8661##16256##33450764
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045040000##0##549659##8661##16256##33767093
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045100000##0##549659##8661##16256##33821183
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045160000##0##549659##8661##16256##33866758
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045160000##0##549659##8661##16256##33868758
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045160000##0##549659##8661##16256##33884757
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045160000##0##549659##8661##16256##33885759
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045280000##0##549659##8661##16256##33988760
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045280000##0##549659##8661##16256##33990761
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045280000##0##549659##8661##16256##34018758
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045280000##0##549659##8661##16256##34019759
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045340000##0##549659##8661##16256##34053757
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045340000##0##549659##8661##16256##34054759
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045340000##0##549659##8661##16256##34086757
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045340000##0##549659##8661##16256##34087759
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045400000##0##549659##8661##16256##34160765
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045400000##0##549659##8661##16256##34161762
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514045640000##0##549659##8661##16256##34397604
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514046240000##0##549659##8661##16256##34960758
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514046240000##0##549659##8661##16256##34961757
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+onStandStepChanged <*>
+<*> <*> 0 <*>
+getTodayTotalDetailSteps = <*>
+setTodayTotalDetailSteps=1514046420000##0##549659##8661##16256##35149773
+calculateCaloriesWithCache <*>
+calculateAltitudeWithCache <*>
+onReceive action: <*>
+processHandleBroadcastAction <*>
+startTimer start autoSync
+startSync hiSyncOption = <*> syncMethod=2, syncScope=0, syncDataType=20000, syncModel=2, pushAction=0},app = 1 who = 1
+checkCurrentDay a new day comes , reset basicSyncCondition, currentDay is 20171224 oldDay is 20171223
+stepSyncOrNot appSynTimes is 0
+needAutoSync autoSyncSwitch is open
+initDataPrivacy the dataPrivacy switch is open, start push health data!
+initDataPrivacy the dataPrivacy is true
+initUserPrivacy the userPrivacy switch is open, start push user data!
+initUserPrivacy the userPrivacy is true
+ifCanSync not! no cloud version
+sendSyncFailedBroadcast
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>
+processHandleBroadcastAction <*>

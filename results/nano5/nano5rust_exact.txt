@@ -1,0 +1,14 @@
+Linux differs
+Proxifier SHA-EQUAL
+Apache SHA-EQUAL
+Zookeeper SHA-EQUAL
+Mac SHA-EQUAL
+Hadoop SHA-EQUAL
+HealthApp SHA-EQUAL
+OpenStack SHA-EQUAL
+HPC SHA-EQUAL
+OpenSSH SHA-EQUAL
+BGL SHA-EQUAL
+HDFS SHA-EQUAL
+Thunderbird SHA-EQUAL
+Spark SHA-EQUAL
