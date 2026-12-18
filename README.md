@@ -70,6 +70,7 @@ the Loghub-2.0 benchmark; the header regex comes from the reference code itself)
 | Rust drain3 comparison | `cd baselines/rust_drain && cargo build --release` (see its README), `scripts/rust_agree.sh`, `python3 scripts/rust_bench.py` | `results/rust_bench.jsonl`, `results/nano5/nano5rust_*` |
 | Strict-threshold runs | `exp_tau/` (`bench_tau.py`, `ref_tau.py`, `commit_split.py`) | `results/tau_*` |
 | Rebuttal: adaptive speculation, slot cap vs chunk size, streaming | build `exp_rebuttal/`, run `exp_rebuttal/bench.py`, `bench2.py`, `results/rebuttal_bench.py`, `results/rebuttal_stream.py` | `results/rebuttal_*.jsonl` |
+| Exactness of adaptive speculation and streaming (14 datasets x 5 variants = 70 runs) | build `exp_rebuttal/`, `scripts/rebuttal_exact.sh` | `results/rebuttal_exact.tsv` |
 | Chunk-size variant exactness | build `exp_chunkfix/`, `scripts/chunkfix_exact.sh` | `results/chunkfix_exact.tsv` |
 
 The Slurm scripts are examples from one cluster: replace `--account=YOUR_ACCOUNT`, the partition
@@ -85,7 +86,7 @@ and measured on the laptop only. The main engine in `src/` is the one used for t
 
 ### Exactness records
 
-Files in `results/` named `verify_exact*.tsv`, `chunkfix_exact.tsv`, `rust_drain3_exact.tsv`
+Files in `results/` named `verify_exact*.tsv`, `rebuttal_exact.tsv`, `chunkfix_exact.tsv`, `rust_drain3_exact.tsv`
 and `tau_python_check.tsv` list dataset, configuration, `EXACT`/`DIFF` and the SHA-256 of the
 per-line template output. A run is `EXACT` when its digest equals the reference digest.
 Identical output means the same template for every line; cluster numbers are not compared.
